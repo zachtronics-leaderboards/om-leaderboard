@@ -1,0 +1,36 @@
+{
+    "puzzle": "CANISTER_SHOT",
+    "score": {
+        "cost": 785,
+        "instructions": 271,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 66,
+        "area": 72,
+        "height": 10,
+        "width": 8.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 8.0,
+        "areaINF": {
+            "level": 0,
+            "value": 72.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/CANISTER_SHOT/785g-66c-72a-271i-ad152430.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c0b6c1f4/P270/785g-271i-66c-72a-10h-8.5w-7b-8r-72a-10h-8.5w-7b-L",
+    "dataPath": "JOURNAL_CVIII_IV/CANISTER_SHOT/CANISTER_SHOT_785g-271i-66c-72a-10h-8.5w-7b-8r-72a-10h-8.5w-7b-L.solution",
+    "lastModified": "2026-11-28T23:24:01.354713292Z"
+}
