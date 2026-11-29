@@ -1,0 +1,36 @@
+{
+    "puzzle": "MARLSTONE",
+    "score": {
+        "cost": 2000,
+        "instructions": 536,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 51,
+        "area": 970,
+        "height": 38,
+        "width": 35.0,
+        "boundingHex": 21,
+        "looping": false,
+        "rate": 3.2,
+        "areaINF": {
+            "level": 0,
+            "value": 970.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 38.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 35.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 21.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MARLSTONE/2000g-51c-970a-536i-T-b447348f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/31939b9c/P288/2000g-536i-51c-970a-38h-35w-21b-3.2r-970a-38h-35w-21b-T",
+    "dataPath": "JOURNAL_CVIII_VII/MARLSTONE/MARLSTONE_2000g-536i-51c-970a-38h-35w-21b-3.2r-970a-38h-35w-21b-T.solution",
+    "lastModified": "2026-11-29T17:59:39.815579826Z"
+}
