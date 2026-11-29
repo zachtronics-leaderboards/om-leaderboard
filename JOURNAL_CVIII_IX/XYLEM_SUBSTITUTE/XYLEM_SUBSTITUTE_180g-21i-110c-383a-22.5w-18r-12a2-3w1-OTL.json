@@ -1,0 +1,30 @@
+{
+    "puzzle": "XYLEM_SUBSTITUTE",
+    "score": {
+        "cost": 180,
+        "instructions": 21,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 110,
+        "area": 383,
+        "height": null,
+        "width": 22.5,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 18.0,
+        "areaINF": {
+            "level": 2,
+            "value": 12.0
+        },
+        "heightINF": null,
+        "widthINF": {
+            "level": 1,
+            "value": 3.0
+        },
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/XYLEM_SUBSTITUTE/180g-110c-383a-21i-OT-06ef1e63.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/33f085d2/P297/180g-21i-110c-383a-22.5w-18r-12a2-3w1-OTL",
+    "dataPath": "JOURNAL_CVIII_IX/XYLEM_SUBSTITUTE/XYLEM_SUBSTITUTE_180g-21i-110c-383a-22.5w-18r-12a2-3w1-OTL.solution",
+    "lastModified": "2026-11-29T13:20:41.265315525Z"
+}
