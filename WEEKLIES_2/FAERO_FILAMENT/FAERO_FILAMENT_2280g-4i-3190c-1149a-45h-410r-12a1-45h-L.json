@@ -1,0 +1,30 @@
+{
+    "puzzle": "FAERO_FILAMENT",
+    "score": {
+        "cost": 2280,
+        "instructions": 4,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 3190,
+        "area": 1149,
+        "height": 45,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 410.0,
+        "areaINF": {
+            "level": 1,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 45.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/FAERO_FILAMENT/2280g-3190c-1149a-4i-867f9469.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/378b8d4d/w3817956797/2280g-4i-3190c-1149a-45h-410r-12a1-45h-L",
+    "dataPath": "WEEKLIES_2/FAERO_FILAMENT/FAERO_FILAMENT_2280g-4i-3190c-1149a-45h-410r-12a1-45h-L.solution",
+    "lastModified": "2026-11-29T20:46:28.546288306Z"
+}
