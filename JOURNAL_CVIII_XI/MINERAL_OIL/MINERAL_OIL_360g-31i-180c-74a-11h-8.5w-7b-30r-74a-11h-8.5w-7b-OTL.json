@@ -1,0 +1,36 @@
+{
+    "puzzle": "MINERAL_OIL",
+    "score": {
+        "cost": 360,
+        "instructions": 31,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 180,
+        "area": 74,
+        "height": 11,
+        "width": 8.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 74.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MINERAL_OIL/360g-180c-74a-31i-OT-4f9b2996.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5d25e4a3/P307/360g-31i-180c-74a-11h-8.5w-7b-30r-74a-11h-8.5w-7b-OTL",
+    "dataPath": "JOURNAL_CVIII_XI/MINERAL_OIL/MINERAL_OIL_360g-31i-180c-74a-11h-8.5w-7b-30r-74a-11h-8.5w-7b-OTL.solution",
+    "lastModified": "2026-11-29T12:48:48.505497614Z"
+}
