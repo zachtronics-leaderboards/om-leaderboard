@@ -2,7 +2,7 @@
     "puzzle": "MIST_OF_CLARIFICATION",
     "score": {
         "cost": 300,
-        "instructions": 32,
+        "instructions": 31,
         "overlap": true,
         "trackless": true,
         "cycles": 68,
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/300g-68c-70a-32i-OT-6966c6fb.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/26105fc7/P300/300g-32i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL",
-    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_300g-32i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL.solution",
-    "lastModified": "2026-11-29T09:03:20.808259787Z"
+    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/300g-68c-70a-31i-OT-adb8092c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7e6361bc/P300/300g-31i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL",
+    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_300g-31i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL.solution",
+    "lastModified": "2026-11-29T09:04:13.560783634Z"
 }
