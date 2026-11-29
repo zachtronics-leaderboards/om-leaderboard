@@ -1,7 +1,7 @@
 {
     "puzzle": "MIST_OF_CLARIFICATION",
     "score": {
-        "cost": 300,
+        "cost": 290,
         "instructions": 31,
         "overlap": true,
         "trackless": true,
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/300g-68c-70a-31i-OT-adb8092c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/7e6361bc/P300/300g-31i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL",
-    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_300g-31i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL.solution",
-    "lastModified": "2026-11-29T09:04:13.560783634Z"
+    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/290g-68c-70a-31i-OT-bfaa9092.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ab5099cd/P300/290g-31i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL",
+    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_290g-31i-68c-70a-9h-8.5w-7b-11r-70a-9h-8.5w-7b-OTL.solution",
+    "lastModified": "2026-11-29T09:05:29.415661959Z"
 }
