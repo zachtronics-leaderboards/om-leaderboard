@@ -1,0 +1,24 @@
+{
+    "puzzle": "ANIMISMUS_BUFFER",
+    "score": {
+        "cost": 95,
+        "instructions": 479,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 2659,
+        "area": 40,
+        "height": 3,
+        "width": 9.0,
+        "boundingHex": 9,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ANIMISMUS_BUFFER/95g-2659c-40a-479i-b060249e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0fe9c354/P104/95g-479i-2659c-40a-3h-9w-9b",
+    "dataPath": "JOURNAL_VIII/ANIMISMUS_BUFFER/ANIMISMUS_BUFFER_95g-479i-2659c-40a-3h-9w-9b.solution",
+    "lastModified": "2026-11-29T10:00:25.919425150Z"
+}
