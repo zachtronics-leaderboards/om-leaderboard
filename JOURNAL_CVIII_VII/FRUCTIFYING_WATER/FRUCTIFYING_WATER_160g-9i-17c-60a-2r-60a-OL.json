@@ -5,8 +5,8 @@
         "instructions": 9,
         "overlap": true,
         "trackless": false,
-        "cycles": 18,
-        "area": 64,
+        "cycles": 17,
+        "area": 60,
         "height": null,
         "width": null,
         "boundingHex": null,
@@ -14,14 +14,14 @@
         "rate": 2.0,
         "areaINF": {
             "level": 0,
-            "value": 64.0
+            "value": 60.0
         },
         "heightINF": null,
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/FRUCTIFYING_WATER/160g-18c-64a-9i-O-dcb7ee55.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/9b7692ea/P289/160g-9i-18c-64a-2r-64a-OL",
-    "dataPath": "JOURNAL_CVIII_VII/FRUCTIFYING_WATER/FRUCTIFYING_WATER_160g-9i-18c-64a-2r-64a-OL.solution",
-    "lastModified": "2026-11-29T21:36:51.764448192Z"
+    "displayLink": "https://files.mors.technology/FRUCTIFYING_WATER/160g-17c-60a-9i-O-4aeb8715.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/33566f6b/P289/160g-9i-17c-60a-2r-60a-OL",
+    "dataPath": "JOURNAL_CVIII_VII/FRUCTIFYING_WATER/FRUCTIFYING_WATER_160g-9i-17c-60a-2r-60a-OL.solution",
+    "lastModified": "2026-11-29T22:45:59.732740393Z"
 }
