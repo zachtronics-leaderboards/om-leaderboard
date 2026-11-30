@@ -1,8 +1,8 @@
 {
     "puzzle": "HYDROPHOBIC_WATER",
     "score": {
-        "cost": 260,
-        "instructions": 140,
+        "cost": 240,
+        "instructions": 72,
         "overlap": false,
         "trackless": false,
         "cycles": 165,
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/HYDROPHOBIC_WATER/260g-165c-36a-140i-e1ab283d.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3446275126/260g-140i-165c-36a-7h-7w-4b-27r-36a-7h-7w-4b-L",
-    "dataPath": "TOURNAMENT_2025/HYDROPHOBIC_WATER/HYDROPHOBIC_WATER_260g-140i-165c-36a-7h-7w-4b-27r-36a-7h-7w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/HYDROPHOBIC_WATER/240g-165c-36a-72i-bd87047c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cbef52a3/w3446275126/240g-72i-165c-36a-7h-7w-4b-27r-36a-7h-7w-4b-L",
+    "dataPath": "TOURNAMENT_2025/HYDROPHOBIC_WATER/HYDROPHOBIC_WATER_240g-72i-165c-36a-7h-7w-4b-27r-36a-7h-7w-4b-L.solution",
+    "lastModified": "2026-11-30T05:39:08.279440609Z"
 }
