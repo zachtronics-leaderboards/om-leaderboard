@@ -1,0 +1,37 @@
+{
+    "puzzle": "GLITRA_PAINT",
+    "score": {
+        "cost": 1055,
+        "instructions": 548,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 84,
+        "area": 482,
+        "height": 29,
+        "width": 25.5,
+        "boundingHex": 22,
+        "looping": true,
+        "rate": 4.8,
+        "areaINF": {
+            "level": 1,
+            "value": 3.2
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 29.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 0.8
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 0.8
+        }
+    },
+    "displayLink": "https://files.mors.technology/GLITRA_PAINT/1055g-84c-482a-548i-a51bb3c0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d9d69fb3/P275/1055g-548i-84c-482a-29h-25.5w-22b-4.8r-3.2a1-29h-0.8w1-0.8b1-L",
+    "dataPath": "JOURNAL_CVIII_V/GLITRA_PAINT/GLITRA_PAINT_1055g-548i-84c-482a-29h-25.5w-22b-4.8r-3.2a1-29h-0.8w1-0.8b1-L.solution",
+    "lastModified": "2026-11-30T02:14:18.114834065Z",
+    "comment": "Nothing stops partial multi-arm IG paretoes from swarming the leaderboard. Beware"
+}
