@@ -1,0 +1,37 @@
+{
+    "puzzle": "MIST_OF_HALLUCINATION",
+    "score": {
+        "cost": 290,
+        "instructions": 46,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 71,
+        "area": 23,
+        "height": 6,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 0,
+            "value": 23.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIST_OF_HALLUCINATION/290g-71c-23a-46i-T-45438dc6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/fa6f2f3d/P038/290g-46i-71c-23a-6h-5w-4b-10r-23a-6h-5w-4b-TL",
+    "dataPath": "CHAPTER_5/MIST_OF_HALLUCINATION/MIST_OF_HALLUCINATION_290g-46i-71c-23a-6h-5w-4b-10r-23a-6h-5w-4b-TL.solution",
+    "lastModified": "2026-11-30T05:55:49.091891914Z",
+    "comment": "The same solution but 1P"
+}
