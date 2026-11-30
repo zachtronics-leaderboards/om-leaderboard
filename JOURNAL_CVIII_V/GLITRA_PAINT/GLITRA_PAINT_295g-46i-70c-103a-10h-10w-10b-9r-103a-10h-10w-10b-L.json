@@ -1,0 +1,37 @@
+{
+    "puzzle": "GLITRA_PAINT",
+    "score": {
+        "cost": 295,
+        "instructions": 46,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 70,
+        "area": 103,
+        "height": 10,
+        "width": 10.0,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 9.0,
+        "areaINF": {
+            "level": 0,
+            "value": 103.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GLITRA_PAINT/295g-70c-103a-46i-06e2b101.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/40d93b72/P275/295g-46i-70c-103a-10h-10w-10b-9r-103a-10h-10w-10b-L",
+    "dataPath": "JOURNAL_CVIII_V/GLITRA_PAINT/GLITRA_PAINT_295g-46i-70c-103a-10h-10w-10b-9r-103a-10h-10w-10b-L.solution",
+    "lastModified": "2026-11-30T04:07:53.266518686Z",
+    "comment": "Some 9R for (CI)"
+}
