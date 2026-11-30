@@ -1,0 +1,37 @@
+{
+    "puzzle": "MARLSTONE",
+    "score": {
+        "cost": 210,
+        "instructions": 13,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 180,
+        "area": 94,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 32.0,
+        "areaINF": {
+            "level": 0,
+            "value": 94.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MARLSTONE/210g-180c-94a-13i-OT-497a35b1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a66b69a9/P288/210g-13i-180c-94a-11h-10w-8b-32r-94a-11h-10w-8b-OTL",
+    "dataPath": "JOURNAL_CVIII_VII/MARLSTONE/MARLSTONE_210g-13i-180c-94a-11h-10w-8b-32r-94a-11h-10w-8b-OTL.solution",
+    "lastModified": "2026-11-30T05:32:45.579730129Z",
+    "comment": "okay so surely this is so improvable. As a side note, I'm curious how the comment will render on the leaderboard if I make it really long, is there a character limit? Will it put on multiple lines? Or will the solution take up the entire width of the screen? Time to find out!"
+}
