@@ -1,0 +1,37 @@
+{
+    "puzzle": "MARLSTONE",
+    "score": {
+        "cost": 180,
+        "instructions": 12,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 72,
+        "area": 112,
+        "height": 12,
+        "width": 11.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 12.0,
+        "areaINF": {
+            "level": 0,
+            "value": 112.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MARLSTONE/180g-72c-112a-12i-OT-ce3222c9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2c93ac53/P288/180g-12i-72c-112a-12h-11w-8b-12r-112a-12h-11w-8b-OTL",
+    "dataPath": "JOURNAL_CVIII_VII/MARLSTONE/MARLSTONE_180g-12i-72c-112a-12h-11w-8b-12r-112a-12h-11w-8b-OTL.solution",
+    "lastModified": "2026-11-30T05:46:06.395854277Z",
+    "comment": "much cleaner now, citrusqol really does make overlap a lot less tedious"
+}
