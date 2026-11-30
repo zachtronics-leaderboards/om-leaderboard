@@ -1,0 +1,24 @@
+{
+    "puzzle": "SURVEYING_MAGNET",
+    "score": {
+        "cost": 1345,
+        "instructions": 545,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 47,
+        "area": 923,
+        "height": 38,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SURVEYING_MAGNET/1345g-47c-923a-545i-f80e8a78.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8b6d173a/P262/1345g-545i-47c-923a-38h",
+    "dataPath": "JOURNAL_CVIII_II/SURVEYING_MAGNET/SURVEYING_MAGNET_1345g-545i-47c-923a-38h.solution",
+    "lastModified": "2026-11-30T16:16:27.485818497Z"
+}
