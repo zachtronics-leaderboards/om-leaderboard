@@ -5,13 +5,13 @@
         "instructions": 53,
         "overlap": false,
         "trackless": true,
-        "cycles": 1168,
+        "cycles": 622,
         "area": 136,
         "height": 14,
         "width": 12.0,
         "boundingHex": 9,
         "looping": true,
-        "rate": 192.0,
+        "rate": 102.0,
         "areaINF": {
             "level": 0,
             "value": 136.0
@@ -29,8 +29,8 @@
             "value": 9.0
         }
     },
-    "displayLink": "https://files.mors.technology/PATTERN_METAL/370g-1168c-136a-53i-T-6a5924eb.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/78d18d5d/P221/370g-53i-1168c-136a-14h-12w-9b-192r-136a-14h-12w-9b-TL",
-    "dataPath": "DRM_CHAPTER_3/PATTERN_METAL/PATTERN_METAL_370g-53i-1168c-136a-14h-12w-9b-192r-136a-14h-12w-9b-TL.solution",
-    "lastModified": "2026-11-28T23:19:05.971944643Z"
+    "displayLink": "https://files.mors.technology/PATTERN_METAL/370g-622c-136a-53i-T-1ca34ca5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cf210c44/P221/370g-53i-622c-136a-14h-12w-9b-102r-136a-14h-12w-9b-TL",
+    "dataPath": "DRM_CHAPTER_3/PATTERN_METAL/PATTERN_METAL_370g-53i-622c-136a-14h-12w-9b-102r-136a-14h-12w-9b-TL.solution",
+    "lastModified": "2026-11-30T08:03:25.600558300Z"
 }
