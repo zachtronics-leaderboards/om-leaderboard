@@ -2,16 +2,16 @@
     "puzzle": "PROSPECTOR_S_SOLVENT",
     "score": {
         "cost": 70,
-        "instructions": 161,
+        "instructions": 153,
         "overlap": false,
         "trackless": false,
-        "cycles": 962,
+        "cycles": 914,
         "area": 20,
         "height": 4,
         "width": 4.5,
         "boundingHex": 5,
         "looping": true,
-        "rate": 161.0,
+        "rate": 153.0,
         "areaINF": {
             "level": 0,
             "value": 20.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-962c-20a-161i-f016dffd.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P261/70g-161i-962c-20a-4h-4.5w-5b-161r-20a-4h-4.5w-5b-L",
-    "dataPath": "JOURNAL_CVIII_II/PROSPECTOR_S_SOLVENT/PROSPECTOR_S_SOLVENT_70g-161i-962c-20a-4h-4.5w-5b-161r-20a-4h-4.5w-5b-L.solution"
+    "displayLink": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/70g-914c-20a-153i-08ae7c6e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a6ac3e5c/P261/70g-153i-914c-20a-4h-4.5w-5b-153r-20a-4h-4.5w-5b-L",
+    "dataPath": "JOURNAL_CVIII_II/PROSPECTOR_S_SOLVENT/PROSPECTOR_S_SOLVENT_70g-153i-914c-20a-4h-4.5w-5b-153r-20a-4h-4.5w-5b-L.solution",
+    "lastModified": "2026-11-30T03:51:37.120074276Z"
 }
