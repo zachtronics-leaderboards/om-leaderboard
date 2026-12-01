@@ -1,0 +1,36 @@
+{
+    "puzzle": "GRENADE_PELLET",
+    "score": {
+        "cost": 805,
+        "instructions": 466,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 69,
+        "area": 86,
+        "height": 11,
+        "width": 9.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 3.6,
+        "areaINF": {
+            "level": 0,
+            "value": 87.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GRENADE_PELLET/805g-69c-86a-466i-826a262a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6cc5ccee/P259/805g-466i-69c-86a-11h-9.5w-7b-3.6r-87a-11h-9.5w-7b-L",
+    "dataPath": "JOURNAL_CVIII_I/GRENADE_PELLET/GRENADE_PELLET_805g-466i-69c-86a-11h-9.5w-7b-3.6r-87a-11h-9.5w-7b-L.solution",
+    "lastModified": "2026-12-01T06:28:34.630474973Z"
+}
