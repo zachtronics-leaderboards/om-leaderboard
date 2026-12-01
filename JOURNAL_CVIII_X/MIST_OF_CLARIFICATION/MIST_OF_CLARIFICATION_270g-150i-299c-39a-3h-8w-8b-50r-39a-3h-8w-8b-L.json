@@ -1,0 +1,37 @@
+{
+    "puzzle": "MIST_OF_CLARIFICATION",
+    "score": {
+        "cost": 270,
+        "instructions": 150,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 299,
+        "area": 39,
+        "height": 3,
+        "width": 8.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 50.0,
+        "areaINF": {
+            "level": 0,
+            "value": 39.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/270g-299c-39a-150i-e7fa64bf.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f3e6883b/P300/270g-150i-299c-39a-3h-8w-8b-50r-39a-3h-8w-8b-L",
+    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_270g-150i-299c-39a-3h-8w-8b-50r-39a-3h-8w-8b-L.solution",
+    "lastModified": "2026-12-01T00:40:31.535672364Z",
+    "comment": "A basic refinement of the existing HC solve, with more arms for better multitasking. At the time of submitting this is also the HR solve, but is nowhere near optimal for rate."
+}
