@@ -1,12 +1,12 @@
 {
     "puzzle": "SHIMMERING_CHAIN",
     "score": {
-        "cost": 1100,
-        "instructions": 206,
+        "cost": 1090,
+        "instructions": 204,
         "overlap": false,
         "trackless": false,
         "cycles": 68,
-        "area": 438,
+        "area": 432,
         "height": null,
         "width": 27.0,
         "boundingHex": null,
@@ -23,8 +23,8 @@
         },
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/SHIMMERING_CHAIN/1100g-68c-438a-206i-3233e53b.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/68d13f14/P295/1100g-206i-68c-438a-27w-10r-12a2-3w1-L",
-    "dataPath": "JOURNAL_CVIII_IX/SHIMMERING_CHAIN/SHIMMERING_CHAIN_1100g-206i-68c-438a-27w-10r-12a2-3w1-L.solution",
-    "lastModified": "2026-12-01T08:36:11.283218095Z"
+    "displayLink": "https://files.mors.technology/SHIMMERING_CHAIN/1090g-68c-432a-204i-56109ef4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/28d1613c/P295/1090g-204i-68c-432a-27w-10r-12a2-3w1-L",
+    "dataPath": "JOURNAL_CVIII_IX/SHIMMERING_CHAIN/SHIMMERING_CHAIN_1090g-204i-68c-432a-27w-10r-12a2-3w1-L.solution",
+    "lastModified": "2026-12-01T08:52:21.300415597Z"
 }
