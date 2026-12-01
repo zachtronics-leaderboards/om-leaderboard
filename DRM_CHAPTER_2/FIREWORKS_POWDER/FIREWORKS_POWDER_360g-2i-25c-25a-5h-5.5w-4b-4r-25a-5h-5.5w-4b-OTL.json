@@ -1,0 +1,36 @@
+{
+    "puzzle": "FIREWORKS_POWDER",
+    "score": {
+        "cost": 360,
+        "instructions": 2,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 25,
+        "area": 25,
+        "height": 5,
+        "width": 5.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 0,
+            "value": 25.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/FIREWORKS_POWDER/360g-25c-25a-2i-OT-25a5ae90.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cd662c5a/P211/360g-2i-25c-25a-5h-5.5w-4b-4r-25a-5h-5.5w-4b-OTL",
+    "dataPath": "DRM_CHAPTER_2/FIREWORKS_POWDER/FIREWORKS_POWDER_360g-2i-25c-25a-5h-5.5w-4b-4r-25a-5h-5.5w-4b-OTL.solution",
+    "lastModified": "2026-12-01T21:57:48.567525508Z"
+}
