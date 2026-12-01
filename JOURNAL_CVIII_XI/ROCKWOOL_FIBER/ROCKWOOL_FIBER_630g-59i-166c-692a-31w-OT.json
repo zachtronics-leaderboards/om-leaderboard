@@ -1,0 +1,25 @@
+{
+    "puzzle": "ROCKWOOL_FIBER",
+    "score": {
+        "cost": 630,
+        "instructions": 59,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 166,
+        "area": 692,
+        "height": null,
+        "width": 31.0,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ROCKWOOL_FIBER/630g-166c-692a-59i-OT-123acd4e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/62eed591/P306/630g-59i-166c-692a-31w-OT",
+    "dataPath": "JOURNAL_CVIII_XI/ROCKWOOL_FIBER/ROCKWOOL_FIBER_630g-59i-166c-692a-31w-OT.solution",
+    "lastModified": "2026-12-01T12:25:43.073031406Z",
+    "comment": "of note, I was in an OTI mood but the TI record also looks super improvable"
+}
