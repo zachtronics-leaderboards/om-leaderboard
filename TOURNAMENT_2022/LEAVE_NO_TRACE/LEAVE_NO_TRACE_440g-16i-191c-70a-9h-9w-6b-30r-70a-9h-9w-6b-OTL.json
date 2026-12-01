@@ -1,0 +1,36 @@
+{
+    "puzzle": "LEAVE_NO_TRACE",
+    "score": {
+        "cost": 440,
+        "instructions": 16,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 191,
+        "area": 70,
+        "height": 9,
+        "width": 9.0,
+        "boundingHex": 6,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 70.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 6.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LEAVE_NO_TRACE/440g-191c-70a-16i-OT-206d28b7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/20aeac09/w2788066279/440g-16i-191c-70a-9h-9w-6b-30r-70a-9h-9w-6b-OTL",
+    "dataPath": "TOURNAMENT_2022/LEAVE_NO_TRACE/LEAVE_NO_TRACE_440g-16i-191c-70a-9h-9w-6b-30r-70a-9h-9w-6b-OTL.solution",
+    "lastModified": "2026-12-01T12:00:55.418901258Z"
+}
