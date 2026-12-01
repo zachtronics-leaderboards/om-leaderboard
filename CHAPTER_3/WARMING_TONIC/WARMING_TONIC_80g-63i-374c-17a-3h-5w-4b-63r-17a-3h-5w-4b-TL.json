@@ -1,17 +1,17 @@
 {
     "puzzle": "WARMING_TONIC",
     "score": {
-        "cost": 90,
-        "instructions": 65,
+        "cost": 80,
+        "instructions": 63,
         "overlap": false,
         "trackless": true,
-        "cycles": 386,
+        "cycles": 374,
         "area": 17,
         "height": 3,
         "width": 5.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 65.0,
+        "rate": 63.0,
         "areaINF": {
             "level": 0,
             "value": 17.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/WARMING_TONIC/90g-386c-17a-65i-T-5a269219.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P028/90g-65i-386c-17a-3h-5w-4b-65r-17a-3h-5w-4b-TL",
-    "dataPath": "CHAPTER_3/WARMING_TONIC/WARMING_TONIC_90g-65i-386c-17a-3h-5w-4b-65r-17a-3h-5w-4b-TL.solution"
+    "displayLink": "https://files.mors.technology/WARMING_TONIC/80g-374c-17a-63i-T-dec98c70.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0fc470c7/P028/80g-63i-374c-17a-3h-5w-4b-63r-17a-3h-5w-4b-TL",
+    "dataPath": "CHAPTER_3/WARMING_TONIC/WARMING_TONIC_80g-63i-374c-17a-3h-5w-4b-63r-17a-3h-5w-4b-TL.solution",
+    "lastModified": "2026-12-01T07:08:28.483637214Z"
 }
