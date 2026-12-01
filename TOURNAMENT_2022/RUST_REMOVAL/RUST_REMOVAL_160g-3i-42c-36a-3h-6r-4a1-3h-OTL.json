@@ -5,9 +5,9 @@
         "instructions": 3,
         "overlap": true,
         "trackless": true,
-        "cycles": 43,
-        "area": 38,
-        "height": 4,
+        "cycles": 42,
+        "area": 36,
+        "height": 3,
         "width": null,
         "boundingHex": null,
         "looping": true,
@@ -18,13 +18,13 @@
         },
         "heightINF": {
             "level": 0,
-            "value": 4.0
+            "value": 3.0
         },
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/RUST_REMOVAL/160g-43c-38a-3i-OT-10387ad9.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/513d54ba/w2788066771/160g-3i-43c-38a-4h-6r-4a1-4h-OTL",
-    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_160g-3i-43c-38a-4h-6r-4a1-4h-OTL.solution",
-    "lastModified": "2026-12-01T11:23:27.955418318Z"
+    "displayLink": "https://files.mors.technology/RUST_REMOVAL/160g-42c-36a-3i-OT-c7c0160e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/49324318/w2788066771/160g-3i-42c-36a-3h-6r-4a1-3h-OTL",
+    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_160g-3i-42c-36a-3h-6r-4a1-3h-OTL.solution",
+    "lastModified": "2026-12-01T11:54:16.737048631Z"
 }
