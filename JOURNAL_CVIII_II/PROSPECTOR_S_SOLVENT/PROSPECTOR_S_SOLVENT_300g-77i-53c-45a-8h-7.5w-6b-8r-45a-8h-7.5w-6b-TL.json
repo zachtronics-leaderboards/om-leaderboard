@@ -1,7 +1,7 @@
 {
     "puzzle": "PROSPECTOR_S_SOLVENT",
     "score": {
-        "cost": 320,
+        "cost": 300,
         "instructions": 77,
         "overlap": false,
         "trackless": true,
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/320g-53c-45a-77i-T-0e3d280f.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P261/320g-77i-53c-45a-8h-7.5w-6b-8r-45a-8h-7.5w-6b-TL",
-    "dataPath": "JOURNAL_CVIII_II/PROSPECTOR_S_SOLVENT/PROSPECTOR_S_SOLVENT_320g-77i-53c-45a-8h-7.5w-6b-8r-45a-8h-7.5w-6b-TL.solution"
+    "displayLink": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/300g-53c-45a-77i-T-869892b1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/bf8e6e69/P261/300g-77i-53c-45a-8h-7.5w-6b-8r-45a-8h-7.5w-6b-TL",
+    "dataPath": "JOURNAL_CVIII_II/PROSPECTOR_S_SOLVENT/PROSPECTOR_S_SOLVENT_300g-77i-53c-45a-8h-7.5w-6b-8r-45a-8h-7.5w-6b-TL.solution",
+    "lastModified": "2026-12-01T23:14:57.704308849Z"
 }
