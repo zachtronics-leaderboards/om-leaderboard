@@ -1,0 +1,36 @@
+{
+    "puzzle": "INTUMESCENT_LEAD",
+    "score": {
+        "cost": 270,
+        "instructions": 13,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 76,
+        "area": 96,
+        "height": 13,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 12.0,
+        "areaINF": {
+            "level": 0,
+            "value": 96.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/INTUMESCENT_LEAD/270g-76c-96a-13i-OT-8d3849aa.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/55c866e9/w3728200437/270g-13i-76c-96a-13h-10w-8b-12r-96a-13h-10w-8b-OTL",
+    "dataPath": "TOURNAMENT_2026/INTUMESCENT_LEAD/INTUMESCENT_LEAD_270g-13i-76c-96a-13h-10w-8b-12r-96a-13h-10w-8b-OTL.solution",
+    "lastModified": "2026-12-01T15:16:27.266889346Z"
+}
