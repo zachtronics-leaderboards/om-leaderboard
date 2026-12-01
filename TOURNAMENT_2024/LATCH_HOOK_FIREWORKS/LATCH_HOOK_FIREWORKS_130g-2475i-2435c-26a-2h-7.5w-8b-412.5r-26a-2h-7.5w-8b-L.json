@@ -2,16 +2,16 @@
     "puzzle": "LATCH_HOOK_FIREWORKS",
     "score": {
         "cost": 130,
-        "instructions": 2578,
+        "instructions": 2475,
         "overlap": false,
         "trackless": false,
-        "cycles": 2552,
+        "cycles": 2435,
         "area": 26,
         "height": 2,
         "width": 7.5,
         "boundingHex": 8,
         "looping": true,
-        "rate": 429.67,
+        "rate": 412.5,
         "areaINF": {
             "level": 0,
             "value": 26.0
@@ -29,7 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/LATCH_HOOK_FIREWORKS/130g-2552c-26a-2578i-0713c2ff.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3210177679/130g-2578i-2552c-26a-2h-7.5w-8b-429.67r-26a-2h-7.5w-8b-L",
-    "dataPath": "TOURNAMENT_2024/LATCH_HOOK_FIREWORKS/LATCH_HOOK_FIREWORKS_130g-2578i-2552c-26a-2h-7.5w-8b-429.67r-26a-2h-7.5w-8b-L.solution"
+    "displayLink": "https://od.lk/s/MV8zNjY3NzA0ODdfUmRRZXA/855_Latch-Hook%20Fire_B_H2G_6T_130G_2435C_26A_2493I_12P.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8916105d/w3210177679/130g-2475i-2435c-26a-2h-7.5w-8b-412.5r-26a-2h-7.5w-8b-L",
+    "dataPath": "TOURNAMENT_2024/LATCH_HOOK_FIREWORKS/LATCH_HOOK_FIREWORKS_130g-2475i-2435c-26a-2h-7.5w-8b-412.5r-26a-2h-7.5w-8b-L.solution",
+    "lastModified": "2026-12-01T04:14:14.010624814Z"
 }
