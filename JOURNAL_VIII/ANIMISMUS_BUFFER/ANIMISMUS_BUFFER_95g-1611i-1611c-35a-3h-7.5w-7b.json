@@ -1,0 +1,24 @@
+{
+    "puzzle": "ANIMISMUS_BUFFER",
+    "score": {
+        "cost": 95,
+        "instructions": 1611,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1611,
+        "area": 35,
+        "height": 3,
+        "width": 7.5,
+        "boundingHex": 7,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://od.lk/s/MV8zNjY3NzE5NzJfdWp0WXo/784_Animismus%20Buffer_B_H3G_NL_95G_1611C_35A_1611I_9P.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4da5cfc3/P104/95g-1611i-1611c-35a-3h-7.5w-7b",
+    "dataPath": "JOURNAL_VIII/ANIMISMUS_BUFFER/ANIMISMUS_BUFFER_95g-1611i-1611c-35a-3h-7.5w-7b.solution",
+    "lastModified": "2026-12-01T07:16:37.658814838Z"
+}
