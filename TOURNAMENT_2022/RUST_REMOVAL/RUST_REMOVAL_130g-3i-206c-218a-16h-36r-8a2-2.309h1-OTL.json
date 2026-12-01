@@ -1,0 +1,31 @@
+{
+    "puzzle": "RUST_REMOVAL",
+    "score": {
+        "cost": 130,
+        "instructions": 3,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 206,
+        "area": 218,
+        "height": 16,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 2,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.309401076758503
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/RUST_REMOVAL/130g-206c-218a-3i-OT-659e6473.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/23bc906c/w2788066771/130g-3i-206c-218a-16h-36r-8a2-2.309h1-OTL",
+    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_130g-3i-206c-218a-16h-36r-8a2-2.309h1-OTL.solution",
+    "lastModified": "2026-12-01T11:20:44.157572892Z",
+    "comment": "The FAE invasion continues"
+}
