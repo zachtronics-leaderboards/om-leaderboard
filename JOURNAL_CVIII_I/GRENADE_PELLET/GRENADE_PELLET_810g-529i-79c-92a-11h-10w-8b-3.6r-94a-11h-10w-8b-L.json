@@ -1,0 +1,37 @@
+{
+    "puzzle": "GRENADE_PELLET",
+    "score": {
+        "cost": 810,
+        "instructions": 529,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 79,
+        "area": 92,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 3.6,
+        "areaINF": {
+            "level": 0,
+            "value": 94.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GRENADE_PELLET/810g-79c-92a-529i-2d1f3248.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6110ebfc/P259/810g-529i-79c-92a-11h-10w-8b-3.6r-94a-11h-10w-8b-L",
+    "dataPath": "JOURNAL_CVIII_I/GRENADE_PELLET/GRENADE_PELLET_810g-529i-79c-92a-11h-10w-8b-3.6r-94a-11h-10w-8b-L.solution",
+    "lastModified": "2026-12-01T01:11:11.153685427Z",
+    "comment": "Can likely be a fair bit smaller with a better fast pipeline."
+}
