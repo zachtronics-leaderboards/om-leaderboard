@@ -1,0 +1,37 @@
+{
+    "puzzle": "MIST_OF_CLARIFICATION",
+    "score": {
+        "cost": 185,
+        "instructions": 83,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 496,
+        "area": 14,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 83.0,
+        "areaINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/185g-496c-14a-83i-O-60b4dba5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1db86be6/P300/185g-83i-496c-14a-4h-4w-4b-83r-14a-4h-4w-4b-OL",
+    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_185g-83i-496c-14a-4h-4w-4b-83r-14a-4h-4w-4b-OL.solution",
+    "lastModified": "2026-12-01T01:18:56.932642026Z",
+    "comment": "An initial OA solve for the leaderboards. The product's center being an input atom (tin) makes the true minimum area tricky to work with."
+}
