@@ -1,8 +1,8 @@
 {
     "puzzle": "INTUMESCENT_LEAD",
     "score": {
-        "cost": 310,
-        "instructions": 17,
+        "cost": 270,
+        "instructions": 15,
         "overlap": true,
         "trackless": true,
         "cycles": 73,
@@ -29,8 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/INTUMESCENT_LEAD/310g-73c-98a-17i-OT-3ea1b2b0.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/c441eecc/w3728200437/310g-17i-73c-98a-13h-10.5w-8b-12r-98a-13h-10.5w-8b-OTL",
-    "dataPath": "TOURNAMENT_2026/INTUMESCENT_LEAD/INTUMESCENT_LEAD_310g-17i-73c-98a-13h-10.5w-8b-12r-98a-13h-10.5w-8b-OTL.solution",
-    "lastModified": "2026-12-01T13:07:56.953164508Z"
+    "displayLink": "https://files.mors.technology/INTUMESCENT_LEAD/270g-73c-98a-15i-OT-846edade.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/bf24e078/w3728200437/270g-15i-73c-98a-13h-10.5w-8b-12r-98a-13h-10.5w-8b-OTL",
+    "dataPath": "TOURNAMENT_2026/INTUMESCENT_LEAD/INTUMESCENT_LEAD_270g-15i-73c-98a-13h-10.5w-8b-12r-98a-13h-10.5w-8b-OTL.solution",
+    "lastModified": "2026-12-01T13:10:20.871718133Z"
 }
