@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": false,
         "cycles": 91,
-        "area": 37,
+        "area": 36,
         "height": 7,
-        "width": 7.0,
+        "width": 6.5,
         "boundingHex": 4,
         "looping": true,
         "rate": 16.0,
         "areaINF": {
             "level": 0,
-            "value": 37.0
+            "value": 36.0
         },
         "heightINF": {
             "level": 0,
@@ -22,16 +22,16 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 7.0
+            "value": 6.5
         },
         "boundingHexINF": {
             "level": 0,
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/SURRENDER_FLARE/165g-91c-37a-15i-de475594.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/2406bb7a/P022/165g-15i-91c-37a-7h-7w-4b-16r-37a-7h-7w-4b-L",
-    "dataPath": "CHAPTER_2/SURRENDER_FLARE/SURRENDER_FLARE_165g-15i-91c-37a-7h-7w-4b-16r-37a-7h-7w-4b-L.solution",
-    "lastModified": "2026-12-01T06:01:18.968164889Z",
-    "comment": "triarm more optimal"
+    "displayLink": "https://files.mors.technology/SURRENDER_FLARE/165g-91c-36a-15i-183be24e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f38812b4/P022/165g-15i-91c-36a-7h-6.5w-4b-16r-36a-7h-6.5w-4b-L",
+    "dataPath": "CHAPTER_2/SURRENDER_FLARE/SURRENDER_FLARE_165g-15i-91c-36a-7h-6.5w-4b-16r-36a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-01T06:06:52.052557464Z",
+    "comment": "half a width shave :)"
 }
