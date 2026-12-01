@@ -1,0 +1,25 @@
+{
+    "puzzle": "WIRE_FORMING_AND_UNFORMING",
+    "score": {
+        "cost": 760,
+        "instructions": 24,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 571,
+        "area": 3494,
+        "height": 58,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/WIRE_FORMING_AND_UNFORMING/760g-571c-3494a-24i-T-2cc4e495.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/386911fb/w1698784331/760g-24i-571c-3494a-58h-T",
+    "dataPath": "TOURNAMENT_2019/WIRE_FORMING_AND_UNFORMING/WIRE_FORMING_AND_UNFORMING_760g-24i-571c-3494a-58h-T.solution",
+    "lastModified": "2026-12-01T04:50:03.758111783Z",
+    "comment": "The polymers can be shortened, for those who want to tinker."
+}
