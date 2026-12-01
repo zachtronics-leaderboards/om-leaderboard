@@ -1,0 +1,36 @@
+{
+    "puzzle": "ONE_LAST_FAVOR",
+    "score": {
+        "cost": 300,
+        "instructions": 15,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 23,
+        "area": 39,
+        "height": 7,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 0,
+            "value": 39.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ONE_LAST_FAVOR/300g-23c-39a-15i-OT-7458225a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2391a138/w3728200519/300g-15i-23c-39a-7h-6.5w-5b-4r-39a-7h-6.5w-5b-OTL",
+    "dataPath": "TOURNAMENT_2026/ONE_LAST_FAVOR/ONE_LAST_FAVOR_300g-15i-23c-39a-7h-6.5w-5b-4r-39a-7h-6.5w-5b-OTL.solution",
+    "lastModified": "2026-12-01T09:05:06.228237020Z"
+}
