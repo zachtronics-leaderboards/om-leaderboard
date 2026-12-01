@@ -1,0 +1,30 @@
+{
+    "puzzle": "RUST_REMOVAL",
+    "score": {
+        "cost": 140,
+        "instructions": 3,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 36,
+        "area": 35,
+        "height": 4,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 1,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/RUST_REMOVAL/140g-36c-35a-3i-OT-59b43249.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1528d847/w2788066771/140g-3i-36c-35a-4h-6r-4a1-4h-OTL",
+    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_140g-3i-36c-35a-4h-6r-4a1-4h-OTL.solution",
+    "lastModified": "2026-12-01T12:15:13.283768420Z"
+}
