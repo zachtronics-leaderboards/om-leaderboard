@@ -1,0 +1,27 @@
+{
+    "puzzle": "PAINT_PRESERVER",
+    "score": {
+        "cost": 110,
+        "instructions": 158,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 334,
+        "area": 43,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 55.0,
+        "areaINF": {
+            "level": 0,
+            "value": 43.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.catbox.moe/udp00u.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/dd65feb9/w3817955175/110g-158i-334c-43a-55r-43a-L",
+    "dataPath": "WEEKLIES_2/PAINT_PRESERVER/PAINT_PRESERVER_110g-158i-334c-43a-55r-43a-L.solution",
+    "lastModified": "2026-12-01T02:23:37.894503865Z"
+}
