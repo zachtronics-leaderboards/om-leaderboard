@@ -2,7 +2,7 @@
     "puzzle": "RUST_REMOVAL",
     "score": {
         "cost": 145,
-        "instructions": 18,
+        "instructions": 15,
         "overlap": false,
         "trackless": false,
         "cycles": 74,
@@ -17,8 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/RUST_REMOVAL/145g-74c-44a-18i-ed7c5039.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/f1178703/w2788066771/145g-18i-74c-44a-3h",
-    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_145g-18i-74c-44a-3h.solution",
-    "lastModified": "2026-12-01T09:59:03.184591820Z"
+    "displayLink": "https://files.mors.technology/RUST_REMOVAL/145g-74c-44a-15i-91bae8c5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ef0ed4a2/w2788066771/145g-15i-74c-44a-3h",
+    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_145g-15i-74c-44a-3h.solution",
+    "lastModified": "2026-12-01T10:42:30.969772669Z"
 }
