@@ -1,0 +1,36 @@
+{
+    "puzzle": "UNIVERSAL_OINTMENT",
+    "score": {
+        "cost": 540,
+        "instructions": 46,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 678,
+        "area": 265,
+        "height": 18,
+        "width": 16.5,
+        "boundingHex": 12,
+        "looping": true,
+        "rate": 90.0,
+        "areaINF": {
+            "level": 0,
+            "value": 265.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 18.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 16.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 12.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/UNIVERSAL_OINTMENT/540g-678c-265a-46i-T-32effbf4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a298d013/P314/540g-46i-678c-265a-18h-16.5w-12b-90r-265a-18h-16.5w-12b-TL",
+    "dataPath": "JOURNAL_CVIII_XII/UNIVERSAL_OINTMENT/UNIVERSAL_OINTMENT_540g-46i-678c-265a-18h-16.5w-12b-90r-265a-18h-16.5w-12b-TL.solution",
+    "lastModified": "2026-12-01T01:53:37.011538513Z"
+}
