@@ -1,0 +1,37 @@
+{
+    "puzzle": "SURRENDER_FLARE",
+    "score": {
+        "cost": 150,
+        "instructions": 18,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 48,
+        "area": 29,
+        "height": 6,
+        "width": 6.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 8.0,
+        "areaINF": {
+            "level": 0,
+            "value": 29.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SURRENDER_FLARE/150g-48c-29a-18i-e22c1e6c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b8526c8f/P022/150g-18i-48c-29a-6h-6w-4b-8r-29a-6h-6w-4b-L",
+    "dataPath": "CHAPTER_2/SURRENDER_FLARE/SURRENDER_FLARE_150g-18i-48c-29a-6h-6w-4b-8r-29a-6h-6w-4b-L.solution",
+    "lastModified": "2026-12-01T03:56:19.291460058Z",
+    "comment": "BI: It's the next BIg thing"
+}
