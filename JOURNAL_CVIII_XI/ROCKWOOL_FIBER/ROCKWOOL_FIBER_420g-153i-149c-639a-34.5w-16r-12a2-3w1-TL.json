@@ -1,0 +1,30 @@
+{
+    "puzzle": "ROCKWOOL_FIBER",
+    "score": {
+        "cost": 420,
+        "instructions": 153,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 149,
+        "area": 639,
+        "height": null,
+        "width": 34.5,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 16.0,
+        "areaINF": {
+            "level": 2,
+            "value": 12.0
+        },
+        "heightINF": null,
+        "widthINF": {
+            "level": 1,
+            "value": 3.0
+        },
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ROCKWOOL_FIBER/420g-149c-639a-153i-T-b1fb88b9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/50303f5f/P306/420g-153i-149c-639a-34.5w-16r-12a2-3w1-TL",
+    "dataPath": "JOURNAL_CVIII_XI/ROCKWOOL_FIBER/ROCKWOOL_FIBER_420g-153i-149c-639a-34.5w-16r-12a2-3w1-TL.solution",
+    "lastModified": "2026-12-02T04:14:22.354707498Z"
+}
