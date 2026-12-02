@@ -1,0 +1,24 @@
+{
+    "puzzle": "WIRE_FORMING_AND_UNFORMING",
+    "score": {
+        "cost": 400,
+        "instructions": 24,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 396,
+        "area": 763,
+        "height": 36,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/WIRE_FORMING_AND_UNFORMING/400g-396c-763a-24i-T-188ec651.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ad94ccf0/w1698784331/400g-24i-396c-763a-36h-T",
+    "dataPath": "TOURNAMENT_2019/WIRE_FORMING_AND_UNFORMING/WIRE_FORMING_AND_UNFORMING_400g-24i-396c-763a-36h-T.solution",
+    "lastModified": "2026-12-02T04:37:48.222703625Z"
+}
