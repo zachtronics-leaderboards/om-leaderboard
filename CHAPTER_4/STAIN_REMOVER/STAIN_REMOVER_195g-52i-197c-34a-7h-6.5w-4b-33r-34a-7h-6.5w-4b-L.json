@@ -1,0 +1,36 @@
+{
+    "puzzle": "STAIN_REMOVER",
+    "score": {
+        "cost": 195,
+        "instructions": 52,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 197,
+        "area": 34,
+        "height": 7,
+        "width": 6.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 33.0,
+        "areaINF": {
+            "level": 0,
+            "value": 34.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/STAIN_REMOVER/195g-197c-34a-52i-81496f98.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a443ba64/P034/195g-52i-197c-34a-7h-6.5w-4b-33r-34a-7h-6.5w-4b-L",
+    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_195g-52i-197c-34a-7h-6.5w-4b-33r-34a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-02T10:00:39.663578116Z"
+}
