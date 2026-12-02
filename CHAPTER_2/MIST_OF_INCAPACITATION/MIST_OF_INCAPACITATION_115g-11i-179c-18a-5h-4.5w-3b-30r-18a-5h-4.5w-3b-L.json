@@ -5,7 +5,7 @@
         "instructions": 11,
         "overlap": false,
         "trackless": false,
-        "cycles": 184,
+        "cycles": 179,
         "area": 18,
         "height": 5,
         "width": 4.5,
@@ -29,8 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIST_OF_INCAPACITATION/115g-184c-18a-11i-89950c95.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/07561e98/P018/115g-11i-184c-18a-5h-4.5w-3b-30r-18a-5h-4.5w-3b-L",
-    "dataPath": "CHAPTER_2/MIST_OF_INCAPACITATION/MIST_OF_INCAPACITATION_115g-11i-184c-18a-5h-4.5w-3b-30r-18a-5h-4.5w-3b-L.solution",
-    "lastModified": "2026-12-02T22:53:56.462780225Z"
+    "displayLink": "https://files.mors.technology/MIST_OF_INCAPACITATION/115g-179c-18a-11i-df112e3b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7348bf09/P018/115g-11i-179c-18a-5h-4.5w-3b-30r-18a-5h-4.5w-3b-L",
+    "dataPath": "CHAPTER_2/MIST_OF_INCAPACITATION/MIST_OF_INCAPACITATION_115g-11i-179c-18a-5h-4.5w-3b-30r-18a-5h-4.5w-3b-L.solution",
+    "lastModified": "2026-12-02T23:22:02.350061780Z"
 }
