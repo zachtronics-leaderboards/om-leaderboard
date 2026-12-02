@@ -1,0 +1,24 @@
+{
+    "puzzle": "CURIOUS_LIPSTICK",
+    "score": {
+        "cost": 125,
+        "instructions": 762,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 4543,
+        "area": 143,
+        "height": 4,
+        "width": 38.0,
+        "boundingHex": 38,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/CURIOUS_LIPSTICK/125g-4543c-143a-762i-065fbac1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/eb38a45d/P041/125g-762i-4543c-143a-4h-38w-38b",
+    "dataPath": "CHAPTER_5/CURIOUS_LIPSTICK/CURIOUS_LIPSTICK_125g-762i-4543c-143a-4h-38w-38b.solution",
+    "lastModified": "2026-12-02T07:43:01.276825957Z"
+}
