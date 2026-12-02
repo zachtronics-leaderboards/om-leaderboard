@@ -1,0 +1,37 @@
+{
+    "puzzle": "PRISMATIC_CATALYST",
+    "score": {
+        "cost": 820,
+        "instructions": 156,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 42,
+        "area": 141,
+        "height": 14,
+        "width": 14.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 141.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PRISMATIC_CATALYST/820g-42c-141a-156i-O-49c2dac8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7bb0d32b/w3817955190/820g-156i-42c-141a-14h-14w-9b-6r-141a-14h-14w-9b-OL",
+    "dataPath": "WEEKLIES_2/PRISMATIC_CATALYST/PRISMATIC_CATALYST_820g-156i-42c-141a-14h-14w-9b-6r-141a-14h-14w-9b-OL.solution",
+    "lastModified": "2026-12-02T12:40:31.918931150Z",
+    "comment": "Welcome to use: https://om.akias.asia"
+}
