@@ -1,0 +1,36 @@
+{
+    "puzzle": "PIG_IRON",
+    "score": {
+        "cost": 190,
+        "instructions": 8,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 106,
+        "area": 55,
+        "height": 7,
+        "width": 10.5,
+        "boundingHex": 11,
+        "looping": true,
+        "rate": 18.0,
+        "areaINF": {
+            "level": 1,
+            "value": 6.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 1.5
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 1.5
+        }
+    },
+    "displayLink": "https://files.mors.technology/PIG_IRON/190g-106c-55a-8i-OT-fe2fd981.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/023682c9/P260/190g-8i-106c-55a-7h-10.5w-11b-18r-6a1-7h-1.5w1-1.5b1-OTL",
+    "dataPath": "JOURNAL_CVIII_II/PIG_IRON/PIG_IRON_190g-8i-106c-55a-7h-10.5w-11b-18r-6a1-7h-1.5w1-1.5b1-OTL.solution",
+    "lastModified": "2026-12-02T00:36:01.752364394Z"
+}
