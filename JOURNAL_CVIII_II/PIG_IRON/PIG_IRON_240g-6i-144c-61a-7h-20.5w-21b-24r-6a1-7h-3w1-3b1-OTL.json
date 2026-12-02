@@ -1,17 +1,17 @@
 {
     "puzzle": "PIG_IRON",
     "score": {
-        "cost": 250,
+        "cost": 240,
         "instructions": 6,
         "overlap": true,
         "trackless": true,
-        "cycles": 181,
+        "cycles": 144,
         "area": 61,
         "height": 7,
         "width": 20.5,
         "boundingHex": 21,
         "looping": true,
-        "rate": 30.0,
+        "rate": 24.0,
         "areaINF": {
             "level": 1,
             "value": 6.0
@@ -29,8 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/PIG_IRON/250g-181c-61a-6i-OT-5430aa71.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/b8b3decc/P260/250g-6i-181c-61a-7h-20.5w-21b-30r-6a1-7h-3w1-3b1-OTL",
-    "dataPath": "JOURNAL_CVIII_II/PIG_IRON/PIG_IRON_250g-6i-181c-61a-7h-20.5w-21b-30r-6a1-7h-3w1-3b1-OTL.solution",
-    "lastModified": "2026-12-02T07:25:11.734124861Z"
+    "displayLink": "https://files.mors.technology/PIG_IRON/240g-144c-61a-6i-OT-25d41f9d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e162f231/P260/240g-6i-144c-61a-7h-20.5w-21b-24r-6a1-7h-3w1-3b1-OTL",
+    "dataPath": "JOURNAL_CVIII_II/PIG_IRON/PIG_IRON_240g-6i-144c-61a-7h-20.5w-21b-24r-6a1-7h-3w1-3b1-OTL.solution",
+    "lastModified": "2026-12-02T10:34:28.131616930Z"
 }
