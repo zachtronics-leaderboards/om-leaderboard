@@ -1,0 +1,36 @@
+{
+    "puzzle": "BLOOD_STANCHING_POWDER",
+    "score": {
+        "cost": 130,
+        "instructions": 10,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 569,
+        "area": 159,
+        "height": 13,
+        "width": 12.5,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 96.0,
+        "areaINF": {
+            "level": 0,
+            "value": 159.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 12.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/BLOOD_STANCHING_POWDER/130g-569c-159a-10i-OT-7c4c6435.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2a5a5d86/P087/130g-10i-569c-159a-13h-12.5w-10b-96r-159a-13h-12.5w-10b-OTL",
+    "dataPath": "JOURNAL_V/BLOOD_STANCHING_POWDER/BLOOD_STANCHING_POWDER_130g-10i-569c-159a-13h-12.5w-10b-96r-159a-13h-12.5w-10b-OTL.solution",
+    "lastModified": "2026-12-02T22:27:20.476847915Z"
+}
