@@ -5,13 +5,13 @@
         "instructions": 116,
         "overlap": false,
         "trackless": false,
-        "cycles": 364,
+        "cycles": 358,
         "area": 91,
         "height": 11,
         "width": 10.5,
         "boundingHex": 7,
         "looping": true,
-        "rate": 59.0,
+        "rate": 58.0,
         "areaINF": {
             "level": 0,
             "value": 91.0
@@ -29,7 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/LAMBENT_II_IX/140g-364c-91a-116i-fc619c5a.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P058/140g-116i-364c-91a-11h-10.5w-7b-59r-91a-11h-10.5w-7b-L",
-    "dataPath": "JOURNAL_I/LAMBENT_II_IX/LAMBENT_II_IX_140g-116i-364c-91a-11h-10.5w-7b-59r-91a-11h-10.5w-7b-L.solution"
+    "displayLink": "https://files.mors.technology/LAMBENT_II_IX/140g-358c-91a-116i-b4dc3839.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b3d94993/P058/140g-116i-358c-91a-11h-10.5w-7b-58r-91a-11h-10.5w-7b-L",
+    "dataPath": "JOURNAL_I/LAMBENT_II_IX/LAMBENT_II_IX_140g-116i-358c-91a-11h-10.5w-7b-58r-91a-11h-10.5w-7b-L.solution",
+    "lastModified": "2026-12-03T20:50:05.202065252Z"
 }
