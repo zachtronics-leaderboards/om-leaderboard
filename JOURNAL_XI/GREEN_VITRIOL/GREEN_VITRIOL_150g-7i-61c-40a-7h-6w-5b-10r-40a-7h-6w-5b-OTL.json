@@ -8,7 +8,7 @@
         "cycles": 61,
         "area": 40,
         "height": 7,
-        "width": 6.5,
+        "width": 6.0,
         "boundingHex": 5,
         "looping": true,
         "rate": 10.0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 6.5
+            "value": 6.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/GREEN_VITRIOL/150g-61c-40a-7i-OT-2b1842ed.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/4aee3cdf/P240/150g-7i-61c-40a-7h-6.5w-5b-10r-40a-7h-6.5w-5b-OTL",
-    "dataPath": "JOURNAL_XI/GREEN_VITRIOL/GREEN_VITRIOL_150g-7i-61c-40a-7h-6.5w-5b-10r-40a-7h-6.5w-5b-OTL.solution",
-    "lastModified": "2026-12-03T07:26:41.053373062Z"
+    "displayLink": "https://files.mors.technology/GREEN_VITRIOL/150g-61c-40a-7i-OT-4b6a2764.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/539b1a6f/P240/150g-7i-61c-40a-7h-6w-5b-10r-40a-7h-6w-5b-OTL",
+    "dataPath": "JOURNAL_XI/GREEN_VITRIOL/GREEN_VITRIOL_150g-7i-61c-40a-7h-6w-5b-10r-40a-7h-6w-5b-OTL.solution",
+    "lastModified": "2026-12-03T07:29:18.001411911Z"
 }
