@@ -1,0 +1,36 @@
+{
+    "puzzle": "VAN_BERLO_S_WHEEL",
+    "score": {
+        "cost": 170,
+        "instructions": 16,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 183,
+        "area": 33,
+        "height": 7,
+        "width": 6.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 33.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VAN_BERLO_S_WHEEL/170g-183c-33a-16i-338d4004.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d7944175/P054/170g-16i-183c-33a-7h-6w-4b-30r-33a-7h-6w-4b-L",
+    "dataPath": "JOURNAL_I/VAN_BERLO_S_WHEEL/VAN_BERLO_S_WHEEL_170g-16i-183c-33a-7h-6w-4b-30r-33a-7h-6w-4b-L.solution",
+    "lastModified": "2026-12-03T04:50:13.045150351Z"
+}
