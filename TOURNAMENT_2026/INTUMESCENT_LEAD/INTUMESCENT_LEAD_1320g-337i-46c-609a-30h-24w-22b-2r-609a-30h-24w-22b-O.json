@@ -6,15 +6,15 @@
         "overlap": true,
         "trackless": false,
         "cycles": 46,
-        "area": 626,
+        "area": 609,
         "height": 30,
-        "width": 24.5,
+        "width": 24.0,
         "boundingHex": 22,
         "looping": false,
         "rate": 2.0,
         "areaINF": {
             "level": 0,
-            "value": 626.0
+            "value": 609.0
         },
         "heightINF": {
             "level": 0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 24.5
+            "value": 24.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 22.0
         }
     },
-    "displayLink": "https://files.mors.technology/INTUMESCENT_LEAD/1320g-46c-626a-337i-O-d7a3c4e4.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/e68c775a/w3728200437/1320g-337i-46c-626a-30h-24.5w-22b-2r-626a-30h-24.5w-22b-O",
-    "dataPath": "TOURNAMENT_2026/INTUMESCENT_LEAD/INTUMESCENT_LEAD_1320g-337i-46c-626a-30h-24.5w-22b-2r-626a-30h-24.5w-22b-O.solution",
-    "lastModified": "2026-12-03T05:48:18.804395391Z"
+    "displayLink": "https://files.mors.technology/INTUMESCENT_LEAD/1320g-46c-609a-337i-O-48355926.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9db40235/w3728200437/1320g-337i-46c-609a-30h-24w-22b-2r-609a-30h-24w-22b-O",
+    "dataPath": "TOURNAMENT_2026/INTUMESCENT_LEAD/INTUMESCENT_LEAD_1320g-337i-46c-609a-30h-24w-22b-2r-609a-30h-24w-22b-O.solution",
+    "lastModified": "2026-12-03T05:57:35.290828391Z"
 }
