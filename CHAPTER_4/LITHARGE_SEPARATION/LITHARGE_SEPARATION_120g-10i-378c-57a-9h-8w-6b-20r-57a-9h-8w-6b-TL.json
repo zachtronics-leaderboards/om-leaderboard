@@ -1,7 +1,7 @@
 {
     "puzzle": "LITHARGE_SEPARATION",
     "score": {
-        "cost": 160,
+        "cost": 120,
         "instructions": 10,
         "overlap": false,
         "trackless": true,
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/LITHARGE_SEPARATION/160g-378c-57a-10i-T-2b96a9da.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/d770a0f2/P031b/160g-10i-378c-57a-9h-8w-6b-20r-57a-9h-8w-6b-TL",
-    "dataPath": "CHAPTER_4/LITHARGE_SEPARATION/LITHARGE_SEPARATION_160g-10i-378c-57a-9h-8w-6b-20r-57a-9h-8w-6b-TL.solution",
-    "lastModified": "2026-12-03T14:19:42.643968459Z"
+    "displayLink": "https://files.mors.technology/LITHARGE_SEPARATION/120g-378c-57a-10i-T-ecaddae1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/713549c3/P031b/120g-10i-378c-57a-9h-8w-6b-20r-57a-9h-8w-6b-TL",
+    "dataPath": "CHAPTER_4/LITHARGE_SEPARATION/LITHARGE_SEPARATION_120g-10i-378c-57a-9h-8w-6b-20r-57a-9h-8w-6b-TL.solution",
+    "lastModified": "2026-12-03T14:29:04.094211860Z"
 }
