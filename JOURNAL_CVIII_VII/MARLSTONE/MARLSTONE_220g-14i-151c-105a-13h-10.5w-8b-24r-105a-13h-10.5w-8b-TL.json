@@ -1,0 +1,37 @@
+{
+    "puzzle": "MARLSTONE",
+    "score": {
+        "cost": 220,
+        "instructions": 14,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 151,
+        "area": 105,
+        "height": 13,
+        "width": 10.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 24.0,
+        "areaINF": {
+            "level": 0,
+            "value": 105.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MARLSTONE/220g-151c-105a-14i-T-df04fd67.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ff9829d8/P288/220g-14i-151c-105a-13h-10.5w-8b-24r-105a-13h-10.5w-8b-TL",
+    "dataPath": "JOURNAL_CVIII_VII/MARLSTONE/MARLSTONE_220g-14i-151c-105a-13h-10.5w-8b-24r-105a-13h-10.5w-8b-TL.solution",
+    "lastModified": "2026-12-03T21:30:58.807923142Z",
+    "comment": "just an area improvement"
+}
