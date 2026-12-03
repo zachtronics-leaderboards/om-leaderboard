@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": false,
         "cycles": 263,
-        "area": 90,
+        "area": 89,
         "height": 12,
-        "width": 9.5,
+        "width": 9.0,
         "boundingHex": 8,
         "looping": true,
         "rate": 40.0,
         "areaINF": {
             "level": 0,
-            "value": 90.0
+            "value": 89.0
         },
         "heightINF": {
             "level": 0,
@@ -22,14 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 9.5
+            "value": 9.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/LAPIS_SOLARIS/305g-263c-90a-183i-efbbc269.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P313/305g-183i-263c-90a-12h-9.5w-8b-40r-90a-12h-9.5w-8b-L",
-    "dataPath": "JOURNAL_CVIII_XII/LAPIS_SOLARIS/LAPIS_SOLARIS_305g-183i-263c-90a-12h-9.5w-8b-40r-90a-12h-9.5w-8b-L.solution"
+    "displayLink": "https://files.mors.technology/LAPIS_SOLARIS/305g-263c-89a-183i-9192b1a0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/85ee42ae/P313/305g-183i-263c-89a-12h-9w-8b-40r-89a-12h-9w-8b-L",
+    "dataPath": "JOURNAL_CVIII_XII/LAPIS_SOLARIS/LAPIS_SOLARIS_305g-183i-263c-89a-12h-9w-8b-40r-89a-12h-9w-8b-L.solution",
+    "lastModified": "2026-12-03T06:05:46.104272951Z"
 }
