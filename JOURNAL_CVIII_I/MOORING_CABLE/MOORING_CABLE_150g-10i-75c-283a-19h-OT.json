@@ -1,0 +1,24 @@
+{
+    "puzzle": "MOORING_CABLE",
+    "score": {
+        "cost": 150,
+        "instructions": 10,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 75,
+        "area": 283,
+        "height": 19,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/MOORING_CABLE/150g-75c-283a-10i-OT-89d431b4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b165651d/P255/150g-10i-75c-283a-19h-OT",
+    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_150g-10i-75c-283a-19h-OT.solution",
+    "lastModified": "2026-12-03T15:48:55.468247344Z"
+}
