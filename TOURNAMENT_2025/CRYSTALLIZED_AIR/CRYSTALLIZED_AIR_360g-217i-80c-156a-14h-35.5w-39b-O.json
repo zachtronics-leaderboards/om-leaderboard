@@ -1,0 +1,24 @@
+{
+    "puzzle": "CRYSTALLIZED_AIR",
+    "score": {
+        "cost": 360,
+        "instructions": 217,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 80,
+        "area": 156,
+        "height": 14,
+        "width": 35.5,
+        "boundingHex": 39,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/CRYSTALLIZED_AIR/360g-80c-156a-217i-O-38377a47.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f915e9c7/w3446278612/360g-217i-80c-156a-14h-35.5w-39b-O",
+    "dataPath": "TOURNAMENT_2025/CRYSTALLIZED_AIR/CRYSTALLIZED_AIR_360g-217i-80c-156a-14h-35.5w-39b-O.solution",
+    "lastModified": "2026-12-03T04:44:05.193776092Z"
+}
