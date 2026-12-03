@@ -1,0 +1,36 @@
+{
+    "puzzle": "ESSENCE_OF_CITRUS",
+    "score": {
+        "cost": 465,
+        "instructions": 83,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 62,
+        "area": 78,
+        "height": 11,
+        "width": 8.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 0,
+            "value": 78.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ESSENCE_OF_CITRUS/465g-62c-78a-83i-1ac5b058.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2074215a/P257/465g-83i-62c-78a-11h-8.5w-8b-10r-78a-11h-8.5w-8b-L",
+    "dataPath": "JOURNAL_CVIII_I/ESSENCE_OF_CITRUS/ESSENCE_OF_CITRUS_465g-83i-62c-78a-11h-8.5w-8b-10r-78a-11h-8.5w-8b-L.solution",
+    "lastModified": "2026-12-03T10:18:24.567110639Z"
+}
