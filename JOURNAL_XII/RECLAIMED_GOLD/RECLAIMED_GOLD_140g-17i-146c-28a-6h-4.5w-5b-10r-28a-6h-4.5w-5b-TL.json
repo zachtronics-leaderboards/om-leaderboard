@@ -1,17 +1,17 @@
 {
     "puzzle": "RECLAIMED_GOLD",
     "score": {
-        "cost": 160,
-        "instructions": 30,
+        "cost": 140,
+        "instructions": 17,
         "overlap": false,
         "trackless": true,
-        "cycles": 147,
+        "cycles": 146,
         "area": 28,
         "height": 6,
         "width": 4.5,
         "boundingHex": 5,
         "looping": true,
-        "rate": 12.0,
+        "rate": 10.0,
         "areaINF": {
             "level": 0,
             "value": 28.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/RECLAIMED_GOLD/160g-147c-28a-30i-T-24c54ddd.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P254/160g-30i-147c-28a-6h-4.5w-5b-12r-28a-6h-4.5w-5b-TL",
-    "dataPath": "JOURNAL_XII/RECLAIMED_GOLD/RECLAIMED_GOLD_160g-30i-147c-28a-6h-4.5w-5b-12r-28a-6h-4.5w-5b-TL.solution"
+    "displayLink": "https://files.mors.technology/RECLAIMED_GOLD/140g-146c-28a-17i-T-ef9edeba.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c3cb3e30/P254/140g-17i-146c-28a-6h-4.5w-5b-10r-28a-6h-4.5w-5b-TL",
+    "dataPath": "JOURNAL_XII/RECLAIMED_GOLD/RECLAIMED_GOLD_140g-17i-146c-28a-6h-4.5w-5b-10r-28a-6h-4.5w-5b-TL.solution",
+    "lastModified": "2026-12-03T21:30:16.686128723Z"
 }
