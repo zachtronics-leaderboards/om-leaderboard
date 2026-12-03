@@ -2,19 +2,19 @@
     "puzzle": "EXPLOSIVE_PHIAL",
     "score": {
         "cost": 100,
-        "instructions": 20,
+        "instructions": 18,
         "overlap": false,
         "trackless": true,
         "cycles": 60,
-        "area": 18,
+        "area": 17,
         "height": 5,
         "width": 4.5,
-        "boundingHex": 4,
+        "boundingHex": 3,
         "looping": true,
         "rate": 10.0,
         "areaINF": {
             "level": 0,
-            "value": 18.0
+            "value": 17.0
         },
         "heightINF": {
             "level": 0,
@@ -26,10 +26,11 @@
         },
         "boundingHexINF": {
             "level": 0,
-            "value": 4.0
+            "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/Explosive-Phial-100g-60c-18a-20i-5h-4.5w-10r-T-dd3908.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P017/100g-20i-60c-18a-5h-4.5w-4b-10r-18a-5h-4.5w-4b-TL",
-    "dataPath": "CHAPTER_2/EXPLOSIVE_PHIAL/EXPLOSIVE_PHIAL_100g-20i-60c-18a-5h-4.5w-4b-10r-18a-5h-4.5w-4b-TL.solution"
+    "displayLink": "https://files.mors.technology/EXPLOSIVE_PHIAL/100g-60c-17a-18i-T-ed9394e1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/96fed3f4/P017/100g-18i-60c-17a-5h-4.5w-3b-10r-17a-5h-4.5w-3b-TL",
+    "dataPath": "CHAPTER_2/EXPLOSIVE_PHIAL/EXPLOSIVE_PHIAL_100g-18i-60c-17a-5h-4.5w-3b-10r-17a-5h-4.5w-3b-TL.solution",
+    "lastModified": "2026-12-03T03:06:46.280739424Z"
 }
