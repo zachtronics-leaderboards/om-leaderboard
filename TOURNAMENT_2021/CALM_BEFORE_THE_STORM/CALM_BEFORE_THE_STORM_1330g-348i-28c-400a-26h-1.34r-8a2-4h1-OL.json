@@ -2,11 +2,11 @@
     "puzzle": "CALM_BEFORE_THE_STORM",
     "score": {
         "cost": 1330,
-        "instructions": 350,
+        "instructions": 348,
         "overlap": true,
         "trackless": false,
         "cycles": 28,
-        "area": 410,
+        "area": 400,
         "height": 26,
         "width": null,
         "boundingHex": null,
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/CALM_BEFORE_THE_STORM/1330g-28c-410a-350i-O-a9b49d28.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/853193c3/w2450512434/1330g-350i-28c-410a-26h-1.34r-8a2-4h1-OL",
-    "dataPath": "TOURNAMENT_2021/CALM_BEFORE_THE_STORM/CALM_BEFORE_THE_STORM_1330g-350i-28c-410a-26h-1.34r-8a2-4h1-OL.solution",
-    "lastModified": "2026-12-02T21:11:28.850881531Z"
+    "displayLink": "https://files.mors.technology/CALM_BEFORE_THE_STORM/1330g-28c-400a-348i-O-8d806597.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/22fcc196/w2450512434/1330g-348i-28c-400a-26h-1.34r-8a2-4h1-OL",
+    "dataPath": "TOURNAMENT_2021/CALM_BEFORE_THE_STORM/CALM_BEFORE_THE_STORM_1330g-348i-28c-400a-26h-1.34r-8a2-4h1-OL.solution",
+    "lastModified": "2026-12-03T08:15:48.980378843Z"
 }
