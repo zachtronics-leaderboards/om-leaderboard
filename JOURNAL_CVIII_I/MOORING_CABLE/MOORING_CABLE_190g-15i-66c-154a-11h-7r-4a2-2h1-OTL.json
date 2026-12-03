@@ -1,12 +1,12 @@
 {
     "puzzle": "MOORING_CABLE",
     "score": {
-        "cost": 230,
+        "cost": 190,
         "instructions": 15,
         "overlap": true,
         "trackless": true,
         "cycles": 66,
-        "area": 155,
+        "area": 154,
         "height": 11,
         "width": null,
         "boundingHex": null,
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/MOORING_CABLE/230g-66c-155a-15i-OT-ce908e3c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/1bb1a442/P255/230g-15i-66c-155a-11h-7r-4a2-2h1-OTL",
-    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_230g-15i-66c-155a-11h-7r-4a2-2h1-OTL.solution",
-    "lastModified": "2026-12-03T13:30:58.998729958Z"
+    "displayLink": "https://files.mors.technology/MOORING_CABLE/190g-66c-154a-15i-OT-9a692522.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9d2153ee/P255/190g-15i-66c-154a-11h-7r-4a2-2h1-OTL",
+    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_190g-15i-66c-154a-11h-7r-4a2-2h1-OTL.solution",
+    "lastModified": "2026-12-03T13:33:29.128330274Z"
 }
