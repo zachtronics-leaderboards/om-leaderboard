@@ -1,0 +1,36 @@
+{
+    "puzzle": "COURAGE_POTION",
+    "score": {
+        "cost": 115,
+        "instructions": 15,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 112,
+        "area": 17,
+        "height": 5,
+        "width": 4.5,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 18.0,
+        "areaINF": {
+            "level": 0,
+            "value": 17.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/COURAGE_POTION/115g-112c-17a-15i-e3c2cea6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d96b58e3/P021/115g-15i-112c-17a-5h-4.5w-3b-18r-17a-5h-4.5w-3b-L",
+    "dataPath": "CHAPTER_2/COURAGE_POTION/COURAGE_POTION_115g-15i-112c-17a-5h-4.5w-3b-18r-17a-5h-4.5w-3b-L.solution",
+    "lastModified": "2026-12-03T03:18:09.045968895Z"
+}
