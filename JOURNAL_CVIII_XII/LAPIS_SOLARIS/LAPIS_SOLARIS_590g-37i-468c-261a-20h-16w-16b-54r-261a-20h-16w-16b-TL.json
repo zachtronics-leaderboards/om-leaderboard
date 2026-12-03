@@ -1,0 +1,36 @@
+{
+    "puzzle": "LAPIS_SOLARIS",
+    "score": {
+        "cost": 590,
+        "instructions": 37,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 468,
+        "area": 261,
+        "height": 20,
+        "width": 16.0,
+        "boundingHex": 16,
+        "looping": true,
+        "rate": 54.0,
+        "areaINF": {
+            "level": 0,
+            "value": 261.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 20.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 16.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 16.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LAPIS_SOLARIS/590g-468c-261a-37i-T-04e65093.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5f7ec58d/P313/590g-37i-468c-261a-20h-16w-16b-54r-261a-20h-16w-16b-TL",
+    "dataPath": "JOURNAL_CVIII_XII/LAPIS_SOLARIS/LAPIS_SOLARIS_590g-37i-468c-261a-20h-16w-16b-54r-261a-20h-16w-16b-TL.solution",
+    "lastModified": "2026-12-03T05:21:21.915995739Z"
+}
