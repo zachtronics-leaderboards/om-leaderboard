@@ -2,16 +2,16 @@
     "puzzle": "SMOG_NEUTRALIZATION",
     "score": {
         "cost": 50,
-        "instructions": 107,
+        "instructions": 98,
         "overlap": false,
         "trackless": false,
-        "cycles": 639,
+        "cycles": 579,
         "area": 35,
         "height": 7,
         "width": 6.5,
         "boundingHex": 4,
         "looping": true,
-        "rate": 107.0,
+        "rate": 98.0,
         "areaINF": {
             "level": 0,
             "value": 35.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/SMOG_NEUTRALIZATION/50g-639c-35a-107i-5c76b085.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3584644954/50g-107i-639c-35a-7h-6.5w-4b-107r-35a-7h-6.5w-4b-L",
-    "dataPath": "WEEKLIES_2/SMOG_NEUTRALIZATION/SMOG_NEUTRALIZATION_50g-107i-639c-35a-7h-6.5w-4b-107r-35a-7h-6.5w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/SMOG_NEUTRALIZATION/50g-579c-35a-98i-57934dfb.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4e38aab1/w3584644954/50g-98i-579c-35a-7h-6.5w-4b-98r-35a-7h-6.5w-4b-L",
+    "dataPath": "WEEKLIES_2/SMOG_NEUTRALIZATION/SMOG_NEUTRALIZATION_50g-98i-579c-35a-7h-6.5w-4b-98r-35a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-03T18:17:36.571875908Z"
 }
