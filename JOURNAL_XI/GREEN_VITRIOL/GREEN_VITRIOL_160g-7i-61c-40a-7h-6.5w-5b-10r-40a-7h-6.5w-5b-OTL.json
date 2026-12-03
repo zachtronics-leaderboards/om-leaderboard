@@ -1,0 +1,36 @@
+{
+    "puzzle": "GREEN_VITRIOL",
+    "score": {
+        "cost": 160,
+        "instructions": 7,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 61,
+        "area": 40,
+        "height": 7,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 0,
+            "value": 40.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GREEN_VITRIOL/160g-61c-40a-7i-OT-cd8f03db.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/821de929/P240/160g-7i-61c-40a-7h-6.5w-5b-10r-40a-7h-6.5w-5b-OTL",
+    "dataPath": "JOURNAL_XI/GREEN_VITRIOL/GREEN_VITRIOL_160g-7i-61c-40a-7h-6.5w-5b-10r-40a-7h-6.5w-5b-OTL.solution",
+    "lastModified": "2026-12-03T07:23:01.984419705Z"
+}
