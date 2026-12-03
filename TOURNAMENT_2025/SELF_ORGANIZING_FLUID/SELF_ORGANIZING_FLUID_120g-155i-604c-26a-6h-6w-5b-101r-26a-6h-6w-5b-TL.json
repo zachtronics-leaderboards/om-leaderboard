@@ -1,0 +1,36 @@
+{
+    "puzzle": "SELF_ORGANIZING_FLUID",
+    "score": {
+        "cost": 120,
+        "instructions": 155,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 604,
+        "area": 26,
+        "height": 6,
+        "width": 6.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 101.0,
+        "areaINF": {
+            "level": 0,
+            "value": 26.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SELF_ORGANIZING_FLUID/120g-604c-26a-155i-T-1c0308a7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cabc782e/w3446276105/120g-155i-604c-26a-6h-6w-5b-101r-26a-6h-6w-5b-TL",
+    "dataPath": "TOURNAMENT_2025/SELF_ORGANIZING_FLUID/SELF_ORGANIZING_FLUID_120g-155i-604c-26a-6h-6w-5b-101r-26a-6h-6w-5b-TL.solution",
+    "lastModified": "2026-12-03T04:42:10.460582168Z"
+}
