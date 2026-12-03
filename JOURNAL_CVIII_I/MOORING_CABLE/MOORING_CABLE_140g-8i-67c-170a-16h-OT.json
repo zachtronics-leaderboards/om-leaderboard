@@ -5,8 +5,8 @@
         "instructions": 8,
         "overlap": true,
         "trackless": true,
-        "cycles": 69,
-        "area": 190,
+        "cycles": 67,
+        "area": 170,
         "height": 16,
         "width": null,
         "boundingHex": null,
@@ -17,8 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/MOORING_CABLE/140g-69c-190a-8i-OT-1c8441c0.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/bc49e96f/P255/140g-8i-69c-190a-16h-OT",
-    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_140g-8i-69c-190a-16h-OT.solution",
-    "lastModified": "2026-12-03T16:13:33.210566942Z"
+    "displayLink": "https://files.mors.technology/MOORING_CABLE/140g-67c-170a-8i-OT-14caeb89.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/274d9676/P255/140g-8i-67c-170a-16h-OT",
+    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_140g-8i-67c-170a-16h-OT.solution",
+    "lastModified": "2026-12-03T16:18:16.069327120Z"
 }
