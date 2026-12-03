@@ -1,0 +1,31 @@
+{
+    "puzzle": "MOORING_CABLE",
+    "score": {
+        "cost": 160,
+        "instructions": 10,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 87,
+        "area": 191,
+        "height": 18,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/MOORING_CABLE/160g-87c-191a-10i-OT-ed85ace7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0a76ba25/P255/160g-10i-87c-191a-18h-10r-4a2-2h1-OTL",
+    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_160g-10i-87c-191a-18h-10r-4a2-2h1-OTL.solution",
+    "lastModified": "2026-12-03T19:12:23.252608757Z",
+    "comment": "LOTI by building the polymer forwards.OTI record builds it backwards and is therefore not considered looping"
+}
