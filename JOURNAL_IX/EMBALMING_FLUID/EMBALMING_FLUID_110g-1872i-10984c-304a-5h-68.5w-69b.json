@@ -1,0 +1,24 @@
+{
+    "puzzle": "EMBALMING_FLUID",
+    "score": {
+        "cost": 110,
+        "instructions": 1872,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 10984,
+        "area": 304,
+        "height": 5,
+        "width": 68.5,
+        "boundingHex": 69,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/EMBALMING_FLUID/110g-10984c-304a-1872i-eed7c24a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/56b7e994/P108/110g-1872i-10984c-304a-5h-68.5w-69b",
+    "dataPath": "JOURNAL_IX/EMBALMING_FLUID/EMBALMING_FLUID_110g-1872i-10984c-304a-5h-68.5w-69b.solution",
+    "lastModified": "2026-12-03T02:30:39.429864032Z"
+}
