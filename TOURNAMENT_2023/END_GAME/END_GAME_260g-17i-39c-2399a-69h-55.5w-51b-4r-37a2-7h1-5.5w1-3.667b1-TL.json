@@ -1,0 +1,36 @@
+{
+    "puzzle": "END_GAME",
+    "score": {
+        "cost": 260,
+        "instructions": 17,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 39,
+        "area": 2399,
+        "height": 69,
+        "width": 55.5,
+        "boundingHex": 51,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 2,
+            "value": 37.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 5.5
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 3.6666666666666665
+        }
+    },
+    "displayLink": "https://files.mors.technology/END_GAME/260g-39c-2399a-17i-T-4c6902a8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f28d624d/w2946682691/260g-17i-39c-2399a-69h-55.5w-51b-4r-37a2-7h1-5.5w1-3.667b1-TL",
+    "dataPath": "TOURNAMENT_2023/END_GAME/END_GAME_260g-17i-39c-2399a-69h-55.5w-51b-4r-37a2-7h1-5.5w1-3.667b1-TL.solution",
+    "lastModified": "2026-12-04T17:13:05.021326067Z"
+}
