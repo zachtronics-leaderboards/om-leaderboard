@@ -1,7 +1,7 @@
 {
     "puzzle": "ALCHEMICAL_JEWEL",
     "score": {
-        "cost": 950,
+        "cost": 940,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
@@ -29,7 +29,8 @@
             "value": 16.0
         }
     },
-    "displayLink": "https://files.mors.technology/ALCHEMICAL_JEWEL/950g-1571c-465a-4i-55da5016.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P035/950g-4i-1571c-465a-22h-22w-16b-264r-465a-22h-22w-16b-L",
-    "dataPath": "CHAPTER_4/ALCHEMICAL_JEWEL/ALCHEMICAL_JEWEL_950g-4i-1571c-465a-22h-22w-16b-264r-465a-22h-22w-16b-L.solution"
+    "displayLink": "https://files.mors.technology/ALCHEMICAL_JEWEL/940g-1571c-465a-4i-600a6a02.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/43d295fa/P035/940g-4i-1571c-465a-22h-22w-16b-264r-465a-22h-22w-16b-L",
+    "dataPath": "CHAPTER_4/ALCHEMICAL_JEWEL/ALCHEMICAL_JEWEL_940g-4i-1571c-465a-22h-22w-16b-264r-465a-22h-22w-16b-L.solution",
+    "lastModified": "2026-12-04T20:57:11.413147626Z"
 }
