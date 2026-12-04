@@ -1,0 +1,36 @@
+{
+    "puzzle": "AMALGAMATED_GOLD_RING",
+    "score": {
+        "cost": 110,
+        "instructions": 103,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1230,
+        "area": 22,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 206.0,
+        "areaINF": {
+            "level": 0,
+            "value": 22.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/AMALGAMATED_GOLD_RING/110g-1230c-22a-103i-ac22187b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e10cda0f/w2501727808/110g-103i-1230c-22a-5h-5w-4b-206r-22a-5h-5w-4b-L",
+    "dataPath": "TOURNAMENT_2020/AMALGAMATED_GOLD_RING/AMALGAMATED_GOLD_RING_110g-103i-1230c-22a-5h-5w-4b-206r-22a-5h-5w-4b-L.solution",
+    "lastModified": "2026-12-04T17:11:19.977655428Z"
+}
