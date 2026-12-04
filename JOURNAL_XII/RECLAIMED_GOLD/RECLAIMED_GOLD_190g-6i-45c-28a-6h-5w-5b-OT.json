@@ -1,0 +1,24 @@
+{
+    "puzzle": "RECLAIMED_GOLD",
+    "score": {
+        "cost": 190,
+        "instructions": 6,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 45,
+        "area": 28,
+        "height": 6,
+        "width": 5.0,
+        "boundingHex": 5,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/RECLAIMED_GOLD/190g-45c-28a-6i-OT-82b0a911.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f1fd95f3/P254/190g-6i-45c-28a-6h-5w-5b-OT",
+    "dataPath": "JOURNAL_XII/RECLAIMED_GOLD/RECLAIMED_GOLD_190g-6i-45c-28a-6h-5w-5b-OT.solution",
+    "lastModified": "2026-12-04T01:06:55.762852706Z"
+}
