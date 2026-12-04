@@ -1,0 +1,36 @@
+{
+    "puzzle": "POTENT_POTABLES",
+    "score": {
+        "cost": 60,
+        "instructions": 132,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 790,
+        "area": 22,
+        "height": 5,
+        "width": 4.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 132.0,
+        "areaINF": {
+            "level": 0,
+            "value": 22.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/POTENT_POTABLES/60g-790c-22a-132i-T-7180868e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ddf5dbc3/w2501727721/60g-132i-790c-22a-5h-4.5w-4b-132r-22a-5h-4.5w-4b-TL",
+    "dataPath": "TOURNAMENT_2020/POTENT_POTABLES/POTENT_POTABLES_60g-132i-790c-22a-5h-4.5w-4b-132r-22a-5h-4.5w-4b-TL.solution",
+    "lastModified": "2026-12-04T17:10:56.526946432Z"
+}
