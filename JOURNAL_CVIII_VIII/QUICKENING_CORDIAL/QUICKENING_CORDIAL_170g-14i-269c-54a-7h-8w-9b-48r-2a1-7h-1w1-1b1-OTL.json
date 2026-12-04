@@ -1,0 +1,36 @@
+{
+    "puzzle": "QUICKENING_CORDIAL",
+    "score": {
+        "cost": 170,
+        "instructions": 14,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 269,
+        "area": 54,
+        "height": 7,
+        "width": 8.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 48.0,
+        "areaINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 1.0
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 1.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/QUICKENING_CORDIAL/170g-269c-54a-14i-OT-b9a0adc7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0549688a/P290/170g-14i-269c-54a-7h-8w-9b-48r-2a1-7h-1w1-1b1-OTL",
+    "dataPath": "JOURNAL_CVIII_VIII/QUICKENING_CORDIAL/QUICKENING_CORDIAL_170g-14i-269c-54a-7h-8w-9b-48r-2a1-7h-1w1-1b1-OTL.solution",
+    "lastModified": "2026-12-04T16:10:13.625381198Z"
+}
