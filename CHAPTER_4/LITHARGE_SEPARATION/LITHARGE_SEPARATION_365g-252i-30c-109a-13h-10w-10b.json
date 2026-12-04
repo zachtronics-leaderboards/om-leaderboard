@@ -1,0 +1,24 @@
+{
+    "puzzle": "LITHARGE_SEPARATION",
+    "score": {
+        "cost": 365,
+        "instructions": 252,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 30,
+        "area": 109,
+        "height": 13,
+        "width": 10.0,
+        "boundingHex": 10,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/LITHARGE_SEPARATION/365g-30c-109a-252i-a4ce52eb.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b1375eaa/P031b/365g-252i-30c-109a-13h-10w-10b",
+    "dataPath": "CHAPTER_4/LITHARGE_SEPARATION/LITHARGE_SEPARATION_365g-252i-30c-109a-13h-10w-10b.solution",
+    "lastModified": "2026-12-04T17:07:12.194155982Z"
+}
