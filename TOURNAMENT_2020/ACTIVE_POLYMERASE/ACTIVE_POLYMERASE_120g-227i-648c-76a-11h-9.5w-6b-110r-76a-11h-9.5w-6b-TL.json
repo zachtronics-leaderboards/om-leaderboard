@@ -5,13 +5,13 @@
         "instructions": 227,
         "overlap": false,
         "trackless": true,
-        "cycles": 654,
+        "cycles": 648,
         "area": 76,
         "height": 11,
         "width": 9.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 111.0,
+        "rate": 110.0,
         "areaINF": {
             "level": 0,
             "value": 76.0
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://i.imgur.com/2aR88Jf.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2501728219/120g-227i-654c-76a-11h-9.5w-6b-111r-76a-11h-9.5w-6b-TL",
-    "dataPath": "TOURNAMENT_2020/ACTIVE_POLYMERASE/ACTIVE_POLYMERASE_120g-227i-654c-76a-11h-9.5w-6b-111r-76a-11h-9.5w-6b-TL.solution"
+    "displayLink": "https://files.mors.technology/ACTIVE_POLYMERASE/120g-648c-76a-227i-T-b0a250d9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3463b0cb/w2501728219/120g-227i-648c-76a-11h-9.5w-6b-110r-76a-11h-9.5w-6b-TL",
+    "dataPath": "TOURNAMENT_2020/ACTIVE_POLYMERASE/ACTIVE_POLYMERASE_120g-227i-648c-76a-11h-9.5w-6b-110r-76a-11h-9.5w-6b-TL.solution",
+    "lastModified": "2026-12-04T21:02:53.425811164Z"
 }
