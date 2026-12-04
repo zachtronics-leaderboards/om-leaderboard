@@ -1,0 +1,36 @@
+{
+    "puzzle": "RECLAIMED_GOLD",
+    "score": {
+        "cost": 80,
+        "instructions": 3,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 108,
+        "area": 7,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 2,
+        "looping": true,
+        "rate": 9.0,
+        "areaINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 2.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/RECLAIMED_GOLD/80g-108c-7a-3i-OT-a9cffce6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/df7db81e/P254/80g-3i-108c-7a-3h-3w-2b-9r-7a-3h-3w-2b-OTL",
+    "dataPath": "JOURNAL_XII/RECLAIMED_GOLD/RECLAIMED_GOLD_80g-3i-108c-7a-3h-3w-2b-9r-7a-3h-3w-2b-OTL.solution",
+    "lastModified": "2026-12-04T01:30:02.127031709Z"
+}
