@@ -1,0 +1,36 @@
+{
+    "puzzle": "VIA_MEDIA",
+    "score": {
+        "cost": 520,
+        "instructions": 41,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 345,
+        "area": 178,
+        "height": 14,
+        "width": 14.5,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 54.0,
+        "areaINF": {
+            "level": 0,
+            "value": 178.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 14.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VIA_MEDIA/520g-345c-178a-41i-T-81bf9f88.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/579ee362/P284/520g-41i-345c-178a-14h-14.5w-10b-54r-178a-14h-14.5w-10b-TL",
+    "dataPath": "JOURNAL_CVIII_VI/VIA_MEDIA/VIA_MEDIA_520g-41i-345c-178a-14h-14.5w-10b-54r-178a-14h-14.5w-10b-TL.solution",
+    "lastModified": "2026-12-04T14:28:35.693696400Z"
+}
