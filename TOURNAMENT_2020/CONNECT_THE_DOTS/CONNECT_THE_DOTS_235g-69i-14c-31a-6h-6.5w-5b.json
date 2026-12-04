@@ -1,0 +1,24 @@
+{
+    "puzzle": "CONNECT_THE_DOTS",
+    "score": {
+        "cost": 235,
+        "instructions": 69,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 14,
+        "area": 31,
+        "height": 6,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/CONNECT_THE_DOTS/235g-14c-31a-69i-567b0bf0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ead6fbca/w3101135731/235g-69i-14c-31a-6h-6.5w-5b",
+    "dataPath": "TOURNAMENT_2020/CONNECT_THE_DOTS/CONNECT_THE_DOTS_235g-69i-14c-31a-6h-6.5w-5b.solution",
+    "lastModified": "2026-12-04T17:15:09.050880519Z"
+}
