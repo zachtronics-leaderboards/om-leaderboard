@@ -5,13 +5,13 @@
         "instructions": 124,
         "overlap": false,
         "trackless": true,
-        "cycles": 126,
+        "cycles": 123,
         "area": 44,
         "height": null,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 20.5,
+        "rate": 20.0,
         "areaINF": {
             "level": 0,
             "value": 44.0
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/ARTIFICIAL_ORE/220g-126c-44a-124i-T-f76a711e.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2591419339/220g-124i-126c-44a-20.5r-44a-TL",
-    "dataPath": "WEEKLIES_1/ARTIFICIAL_ORE/ARTIFICIAL_ORE_220g-124i-126c-44a-20.5r-44a-TL.solution"
+    "displayLink": "https://files.mors.technology/ARTIFICIAL_ORE/220g-123c-44a-124i-T-d0eccc90.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/63508233/w2591419339/220g-124i-123c-44a-20r-44a-TL",
+    "dataPath": "WEEKLIES_1/ARTIFICIAL_ORE/ARTIFICIAL_ORE_220g-124i-123c-44a-20r-44a-TL.solution",
+    "lastModified": "2026-12-04T21:04:11.856799388Z"
 }
