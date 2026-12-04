@@ -1,0 +1,30 @@
+{
+    "puzzle": "STEEL_WOOL",
+    "score": {
+        "cost": 340,
+        "instructions": 16,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 83,
+        "area": 149,
+        "height": 13,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/STEEL_WOOL/340g-83c-149a-16i-OT-0b7b6475.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/96468251/P268/340g-16i-83c-149a-13h-10r-4a2-2h1-OTL",
+    "dataPath": "JOURNAL_CVIII_III/STEEL_WOOL/STEEL_WOOL_340g-16i-83c-149a-13h-10r-4a2-2h1-OTL.solution",
+    "lastModified": "2026-12-04T00:46:03.346892256Z"
+}
