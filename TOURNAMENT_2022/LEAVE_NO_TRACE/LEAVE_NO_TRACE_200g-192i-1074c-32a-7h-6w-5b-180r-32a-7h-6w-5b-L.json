@@ -2,7 +2,7 @@
     "puzzle": "LEAVE_NO_TRACE",
     "score": {
         "cost": 200,
-        "instructions": 194,
+        "instructions": 192,
         "overlap": false,
         "trackless": false,
         "cycles": 1074,
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/Leave-no-Trace-200g-1074c-32a-194i-7h-6w-180r-8be2d7.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2788066279/200g-194i-1074c-32a-7h-6w-5b-180r-32a-7h-6w-5b-L",
-    "dataPath": "TOURNAMENT_2022/LEAVE_NO_TRACE/LEAVE_NO_TRACE_200g-194i-1074c-32a-7h-6w-5b-180r-32a-7h-6w-5b-L.solution"
+    "displayLink": "https://files.mors.technology/LEAVE_NO_TRACE/200g-1074c-32a-192i-19071295.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/62f0f7a0/w2788066279/200g-192i-1074c-32a-7h-6w-5b-180r-32a-7h-6w-5b-L",
+    "dataPath": "TOURNAMENT_2022/LEAVE_NO_TRACE/LEAVE_NO_TRACE_200g-192i-1074c-32a-7h-6w-5b-180r-32a-7h-6w-5b-L.solution",
+    "lastModified": "2026-12-04T21:04:39.414564914Z"
 }
