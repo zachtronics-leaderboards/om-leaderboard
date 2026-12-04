@@ -1,0 +1,30 @@
+{
+    "puzzle": "MIRACULOUS_DENTIFRICE",
+    "score": {
+        "cost": 140,
+        "instructions": 255,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1422,
+        "area": 439,
+        "height": 26,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 239.0,
+        "areaINF": {
+            "level": 2,
+            "value": 16.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 4.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/MIRACULOUS_DENTIFRICE/140g-1422c-439a-255i-O-6f092ec3.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/febcb1c4/P266/140g-255i-1422c-439a-26h-239r-16a2-4h1-OL",
+    "dataPath": "JOURNAL_CVIII_III/MIRACULOUS_DENTIFRICE/MIRACULOUS_DENTIFRICE_140g-255i-1422c-439a-26h-239r-16a2-4h1-OL.solution",
+    "lastModified": "2026-12-04T12:25:25.783049417Z"
+}
