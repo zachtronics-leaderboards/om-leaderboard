@@ -1,0 +1,30 @@
+{
+    "puzzle": "SWAMP_FIBER",
+    "score": {
+        "cost": 80,
+        "instructions": 102,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1730,
+        "area": 804,
+        "height": 32,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 306.0,
+        "areaINF": {
+            "level": 2,
+            "value": 32.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 4.618802153517006
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SWAMP_FIBER/80g-1730c-804a-102i-5d14baa3.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/73c95171/w2501727889/80g-102i-1730c-804a-32h-306r-32a2-4.619h1-L",
+    "dataPath": "TOURNAMENT_2020/SWAMP_FIBER/SWAMP_FIBER_80g-102i-1730c-804a-32h-306r-32a2-4.619h1-L.solution",
+    "lastModified": "2026-12-04T21:01:59.027528016Z"
+}
