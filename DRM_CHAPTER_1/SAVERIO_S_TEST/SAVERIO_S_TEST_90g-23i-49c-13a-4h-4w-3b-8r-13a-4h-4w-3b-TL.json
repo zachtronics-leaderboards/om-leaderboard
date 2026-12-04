@@ -1,0 +1,37 @@
+{
+    "puzzle": "SAVERIO_S_TEST",
+    "score": {
+        "cost": 90,
+        "instructions": 23,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 49,
+        "area": 13,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 8.0,
+        "areaINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SAVERIO_S_TEST/90g-49c-13a-23i-T-df04daa8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/14bef2be/P201/90g-23i-49c-13a-4h-4w-3b-8r-13a-4h-4w-3b-TL",
+    "dataPath": "DRM_CHAPTER_1/SAVERIO_S_TEST/SAVERIO_S_TEST_90g-23i-49c-13a-4h-4w-3b-8r-13a-4h-4w-3b-TL.solution",
+    "lastModified": "2026-12-04T18:10:39.881126459Z",
+    "comment": "First ever upload, hopefully I'm doing it right! Big thanks to Serenity for showing me this site, and for all of the \"How in the HECK did you achieve that?!?\" moments!"
+}
