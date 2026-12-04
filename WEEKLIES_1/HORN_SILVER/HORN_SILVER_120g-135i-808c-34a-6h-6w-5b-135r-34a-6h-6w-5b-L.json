@@ -1,0 +1,36 @@
+{
+    "puzzle": "HORN_SILVER",
+    "score": {
+        "cost": 120,
+        "instructions": 135,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 808,
+        "area": 34,
+        "height": 6,
+        "width": 6.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 135.0,
+        "areaINF": {
+            "level": 0,
+            "value": 34.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/HORN_SILVER/120g-808c-34a-135i-ac3f744e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cb467184/w2513871683/120g-135i-808c-34a-6h-6w-5b-135r-34a-6h-6w-5b-L",
+    "dataPath": "WEEKLIES_1/HORN_SILVER/HORN_SILVER_120g-135i-808c-34a-6h-6w-5b-135r-34a-6h-6w-5b-L.solution",
+    "lastModified": "2026-12-04T17:11:45.062114903Z"
+}
