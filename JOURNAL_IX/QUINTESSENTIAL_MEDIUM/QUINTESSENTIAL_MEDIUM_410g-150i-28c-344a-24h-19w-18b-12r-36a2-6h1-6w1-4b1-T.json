@@ -1,8 +1,8 @@
 {
     "puzzle": "QUINTESSENTIAL_MEDIUM",
     "score": {
-        "cost": 420,
-        "instructions": 151,
+        "cost": 410,
+        "instructions": 150,
         "overlap": false,
         "trackless": true,
         "cycles": 28,
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/420g-28c-344a-151i-T-9bfb2243.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P107/420g-151i-28c-344a-24h-19w-18b-12r-36a2-6h1-6w1-4b1-T",
-    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_420g-151i-28c-344a-24h-19w-18b-12r-36a2-6h1-6w1-4b1-T.solution"
+    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/410g-28c-344a-150i-T-a905cdc1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d8af01f9/P107/410g-150i-28c-344a-24h-19w-18b-12r-36a2-6h1-6w1-4b1-T",
+    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_410g-150i-28c-344a-24h-19w-18b-12r-36a2-6h1-6w1-4b1-T.solution",
+    "lastModified": "2026-12-04T20:59:39.422558628Z"
 }
