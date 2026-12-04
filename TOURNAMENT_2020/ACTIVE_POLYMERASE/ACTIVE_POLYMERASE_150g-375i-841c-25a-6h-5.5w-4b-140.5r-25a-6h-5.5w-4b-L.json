@@ -2,7 +2,7 @@
     "puzzle": "ACTIVE_POLYMERASE",
     "score": {
         "cost": 150,
-        "instructions": 376,
+        "instructions": 375,
         "overlap": false,
         "trackless": false,
         "cycles": 841,
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/ACTIVE_POLYMERASE/150g-841c-25a-376i-6e0291d3.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2501728219/150g-376i-841c-25a-6h-5.5w-4b-140.5r-25a-6h-5.5w-4b-L",
-    "dataPath": "TOURNAMENT_2020/ACTIVE_POLYMERASE/ACTIVE_POLYMERASE_150g-376i-841c-25a-6h-5.5w-4b-140.5r-25a-6h-5.5w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/ACTIVE_POLYMERASE/150g-841c-25a-375i-96edac1c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c23fc4e6/w2501728219/150g-375i-841c-25a-6h-5.5w-4b-140.5r-25a-6h-5.5w-4b-L",
+    "dataPath": "TOURNAMENT_2020/ACTIVE_POLYMERASE/ACTIVE_POLYMERASE_150g-375i-841c-25a-6h-5.5w-4b-140.5r-25a-6h-5.5w-4b-L.solution",
+    "lastModified": "2026-12-04T21:02:32.617857641Z"
 }
