@@ -5,7 +5,7 @@
         "instructions": 12,
         "overlap": false,
         "trackless": true,
-        "cycles": 699,
+        "cycles": 698,
         "area": 160,
         "height": 13,
         "width": 12.5,
@@ -29,7 +29,8 @@
             "value": 10.0
         }
     },
-    "displayLink": "https://files.mors.technology/TIMING_CRYSTAL/210g-699c-160a-12i-T-b38eb577.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P042/210g-12i-699c-160a-13h-12.5w-10b-108r-160a-13h-12.5w-10b-TL",
-    "dataPath": "CHAPTER_5/TIMING_CRYSTAL/TIMING_CRYSTAL_210g-12i-699c-160a-13h-12.5w-10b-108r-160a-13h-12.5w-10b-TL.solution"
+    "displayLink": "https://files.mors.technology/TIMING_CRYSTAL/210g-698c-160a-12i-T-93890d1e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b90c82ae/P042/210g-12i-698c-160a-13h-12.5w-10b-108r-160a-13h-12.5w-10b-TL",
+    "dataPath": "CHAPTER_5/TIMING_CRYSTAL/TIMING_CRYSTAL_210g-12i-698c-160a-13h-12.5w-10b-108r-160a-13h-12.5w-10b-TL.solution",
+    "lastModified": "2026-12-04T20:57:47.082341842Z"
 }
