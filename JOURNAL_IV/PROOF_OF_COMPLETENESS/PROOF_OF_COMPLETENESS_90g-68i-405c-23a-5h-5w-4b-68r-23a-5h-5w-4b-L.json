@@ -1,0 +1,36 @@
+{
+    "puzzle": "PROOF_OF_COMPLETENESS",
+    "score": {
+        "cost": 90,
+        "instructions": 68,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 405,
+        "area": 23,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 68.0,
+        "areaINF": {
+            "level": 0,
+            "value": 23.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PROOF_OF_COMPLETENESS/90g-405c-23a-68i-c1fdc313.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/df59c547/P069/90g-68i-405c-23a-5h-5w-4b-68r-23a-5h-5w-4b-L",
+    "dataPath": "JOURNAL_IV/PROOF_OF_COMPLETENESS/PROOF_OF_COMPLETENESS_90g-68i-405c-23a-5h-5w-4b-68r-23a-5h-5w-4b-L.solution",
+    "lastModified": "2026-12-04T17:07:57.264299726Z"
+}
