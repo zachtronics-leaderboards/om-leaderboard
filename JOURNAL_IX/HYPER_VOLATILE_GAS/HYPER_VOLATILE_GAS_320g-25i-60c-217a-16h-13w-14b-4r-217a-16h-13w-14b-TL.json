@@ -1,0 +1,36 @@
+{
+    "puzzle": "HYPER_VOLATILE_GAS",
+    "score": {
+        "cost": 320,
+        "instructions": 25,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 60,
+        "area": 217,
+        "height": 16,
+        "width": 13.0,
+        "boundingHex": 14,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 0,
+            "value": 217.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 16.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 14.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/HYPER_VOLATILE_GAS/320g-60c-217a-25i-T-4f8499d2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/19585ca7/P106/320g-25i-60c-217a-16h-13w-14b-4r-217a-16h-13w-14b-TL",
+    "dataPath": "JOURNAL_IX/HYPER_VOLATILE_GAS/HYPER_VOLATILE_GAS_320g-25i-60c-217a-16h-13w-14b-4r-217a-16h-13w-14b-TL.solution",
+    "lastModified": "2026-12-04T17:09:01.547152379Z"
+}
