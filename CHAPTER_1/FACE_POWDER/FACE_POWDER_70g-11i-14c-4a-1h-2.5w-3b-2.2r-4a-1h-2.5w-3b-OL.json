@@ -1,0 +1,36 @@
+{
+    "puzzle": "FACE_POWDER",
+    "score": {
+        "cost": 70,
+        "instructions": 11,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 14,
+        "area": 4,
+        "height": 1,
+        "width": 2.5,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 2.2,
+        "areaINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 1.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 2.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/FACE_POWDER/70g-14c-4a-11i-O-c8dbdeb2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8c49ff07/P009/70g-11i-14c-4a-1h-2.5w-3b-2.2r-4a-1h-2.5w-3b-OL",
+    "dataPath": "CHAPTER_1/FACE_POWDER/FACE_POWDER_70g-11i-14c-4a-1h-2.5w-3b-2.2r-4a-1h-2.5w-3b-OL.solution",
+    "lastModified": "2026-12-04T23:51:35.703974862Z"
+}
