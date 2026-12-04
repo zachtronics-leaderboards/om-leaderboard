@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": true,
         "cycles": 288,
-        "area": 342,
+        "area": 332,
         "height": 23,
-        "width": 20.0,
+        "width": 19.0,
         "boundingHex": 15,
         "looping": true,
         "rate": 36.0,
         "areaINF": {
             "level": 0,
-            "value": 342.0
+            "value": 332.0
         },
         "heightINF": {
             "level": 0,
@@ -22,14 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 20.0
+            "value": 19.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 15.0
         }
     },
-    "displayLink": "https://files.mors.technology/ACTIVE_POLYMERASE/740g-288c-342a-46i-T-9ebe44af.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2501728219/740g-46i-288c-342a-23h-20w-15b-36r-342a-23h-20w-15b-TL",
-    "dataPath": "TOURNAMENT_2020/ACTIVE_POLYMERASE/ACTIVE_POLYMERASE_740g-46i-288c-342a-23h-20w-15b-36r-342a-23h-20w-15b-TL.solution"
+    "displayLink": "https://files.mors.technology/ACTIVE_POLYMERASE/740g-288c-332a-46i-T-7fe2fa90.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3c9b81a6/w2501728219/740g-46i-288c-332a-23h-19w-15b-36r-332a-23h-19w-15b-TL",
+    "dataPath": "TOURNAMENT_2020/ACTIVE_POLYMERASE/ACTIVE_POLYMERASE_740g-46i-288c-332a-23h-19w-15b-36r-332a-23h-19w-15b-TL.solution",
+    "lastModified": "2026-12-04T21:03:48.626380435Z"
 }
