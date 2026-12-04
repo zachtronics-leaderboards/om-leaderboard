@@ -1,0 +1,36 @@
+{
+    "puzzle": "SNOW_AMPUTATION",
+    "score": {
+        "cost": 50,
+        "instructions": 124,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 740,
+        "area": 46,
+        "height": 8,
+        "width": 5.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 62.0,
+        "areaINF": {
+            "level": 0,
+            "value": 46.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SNOW_AMPUTATION/50g-740c-46a-124i-23eae8ae.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2b7d291a/w3728198961/50g-124i-740c-46a-8h-5w-7b-62r-46a-8h-5w-7b-L",
+    "dataPath": "TOURNAMENT_2026/SNOW_AMPUTATION/SNOW_AMPUTATION_50g-124i-740c-46a-8h-5w-7b-62r-46a-8h-5w-7b-L.solution",
+    "lastModified": "2026-12-04T03:36:45.792316503Z"
+}
