@@ -2,16 +2,16 @@
     "puzzle": "EMBALMING_FLUID",
     "score": {
         "cost": 100,
-        "instructions": 139,
+        "instructions": 135,
         "overlap": false,
         "trackless": false,
-        "cycles": 2499,
+        "cycles": 2427,
         "area": 110,
         "height": 13,
         "width": 11.0,
         "boundingHex": 8,
         "looping": true,
-        "rate": 417.0,
+        "rate": 405.0,
         "areaINF": {
             "level": 0,
             "value": 110.0
@@ -29,7 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/EMBALMING_FLUID/100g-2499c-110a-139i-5603a35e.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P108/100g-139i-2499c-110a-13h-11w-8b-417r-110a-13h-11w-8b-L",
-    "dataPath": "JOURNAL_IX/EMBALMING_FLUID/EMBALMING_FLUID_100g-139i-2499c-110a-13h-11w-8b-417r-110a-13h-11w-8b-L.solution"
+    "displayLink": "https://files.mors.technology/EMBALMING_FLUID/100g-2427c-110a-135i-0bf25624.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7ab13d96/P108/100g-135i-2427c-110a-13h-11w-8b-405r-110a-13h-11w-8b-L",
+    "dataPath": "JOURNAL_IX/EMBALMING_FLUID/EMBALMING_FLUID_100g-135i-2427c-110a-13h-11w-8b-405r-110a-13h-11w-8b-L.solution",
+    "lastModified": "2026-12-04T17:09:27.127248727Z"
 }
