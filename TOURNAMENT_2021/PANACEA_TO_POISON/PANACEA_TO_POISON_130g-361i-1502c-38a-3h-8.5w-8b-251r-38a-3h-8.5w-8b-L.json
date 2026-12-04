@@ -1,0 +1,36 @@
+{
+    "puzzle": "PANACEA_TO_POISON",
+    "score": {
+        "cost": 130,
+        "instructions": 361,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1502,
+        "area": 38,
+        "height": 3,
+        "width": 8.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 251.0,
+        "areaINF": {
+            "level": 0,
+            "value": 38.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PANACEA_TO_POISON/130g-1502c-38a-361i-7ddb0176.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/774058d8/w2450511665/130g-361i-1502c-38a-3h-8.5w-8b-251r-38a-3h-8.5w-8b-L",
+    "dataPath": "TOURNAMENT_2021/PANACEA_TO_POISON/PANACEA_TO_POISON_130g-361i-1502c-38a-3h-8.5w-8b-251r-38a-3h-8.5w-8b-L.solution",
+    "lastModified": "2026-12-04T11:12:35.922697755Z"
+}
