@@ -1,0 +1,24 @@
+{
+    "puzzle": "SWORD_ALLOY",
+    "score": {
+        "cost": 100,
+        "instructions": 65,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 3117,
+        "area": 50,
+        "height": 5,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SWORD_ALLOY/100g-3117c-50a-65i-9dcfb84f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a77725f3/P033/100g-65i-3117c-50a-5h",
+    "dataPath": "CHAPTER_4/SWORD_ALLOY/SWORD_ALLOY_100g-65i-3117c-50a-5h.solution",
+    "lastModified": "2026-12-04T17:07:29.712374898Z"
+}
