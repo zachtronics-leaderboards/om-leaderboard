@@ -1,0 +1,28 @@
+{
+    "puzzle": "SILVER_PAINT",
+    "score": {
+        "cost": 160,
+        "instructions": 48,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 286,
+        "area": 75,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 45.0,
+        "areaINF": {
+            "level": 0,
+            "value": 75.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SILVER_PAINT/160g-286c-75a-48i-61516338.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1815b951/P076/160g-48i-286c-75a-45r-75a-L",
+    "dataPath": "CHAPTER_PRODUCTION/SILVER_PAINT/SILVER_PAINT_160g-48i-286c-75a-45r-75a-L.solution",
+    "lastModified": "2026-12-04T06:44:51.156459508Z",
+    "comment": "winter1703: found this when our group testing astra's capability targeting sum metric, well production sum is not real sum though, and the search space is smaller than free space, some low hanging fruits I guess."
+}
