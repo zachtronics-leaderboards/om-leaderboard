@@ -1,7 +1,7 @@
 {
     "puzzle": "PASS_THROUGH_ALLOY",
     "score": {
-        "cost": 2950,
+        "cost": 2910,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
@@ -29,7 +29,8 @@
             "value": 29.0
         }
     },
-    "displayLink": "https://files.mors.technology/PASS_THROUGH_ALLOY/2950g-18051c-1421a-4i-9cfba9c2.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3446279881/2950g-4i-18051c-1421a-47h-36w-29b-3012r-1421a-47h-36w-29b-L",
-    "dataPath": "TOURNAMENT_2025/PASS_THROUGH_ALLOY/PASS_THROUGH_ALLOY_2950g-4i-18051c-1421a-47h-36w-29b-3012r-1421a-47h-36w-29b-L.solution"
+    "displayLink": "https://files.mors.technology/PASS_THROUGH_ALLOY/2910g-18051c-1421a-4i-0a1d021d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ed3c6c92/w3446279881/2910g-4i-18051c-1421a-47h-36w-29b-3012r-1421a-47h-36w-29b-L",
+    "dataPath": "TOURNAMENT_2025/PASS_THROUGH_ALLOY/PASS_THROUGH_ALLOY_2910g-4i-18051c-1421a-47h-36w-29b-3012r-1421a-47h-36w-29b-L.solution",
+    "lastModified": "2026-12-04T17:15:31.982568170Z"
 }
