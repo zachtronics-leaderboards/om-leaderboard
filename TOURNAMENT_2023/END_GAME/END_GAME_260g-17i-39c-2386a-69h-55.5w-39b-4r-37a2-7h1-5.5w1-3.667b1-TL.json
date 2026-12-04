@@ -6,10 +6,10 @@
         "overlap": false,
         "trackless": true,
         "cycles": 39,
-        "area": 2399,
+        "area": 2386,
         "height": 69,
         "width": 55.5,
-        "boundingHex": 51,
+        "boundingHex": 39,
         "looping": true,
         "rate": 4.0,
         "areaINF": {
@@ -29,8 +29,8 @@
             "value": 3.6666666666666665
         }
     },
-    "displayLink": "https://files.mors.technology/END_GAME/260g-39c-2399a-17i-T-4c6902a8.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/f28d624d/w2946682691/260g-17i-39c-2399a-69h-55.5w-51b-4r-37a2-7h1-5.5w1-3.667b1-TL",
-    "dataPath": "TOURNAMENT_2023/END_GAME/END_GAME_260g-17i-39c-2399a-69h-55.5w-51b-4r-37a2-7h1-5.5w1-3.667b1-TL.solution",
-    "lastModified": "2026-12-04T17:13:05.021326067Z"
+    "displayLink": "https://files.mors.technology/END_GAME/260g-39c-2386a-17i-T-1a848a2e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c12ec21b/w2946682691/260g-17i-39c-2386a-69h-55.5w-39b-4r-37a2-7h1-5.5w1-3.667b1-TL",
+    "dataPath": "TOURNAMENT_2023/END_GAME/END_GAME_260g-17i-39c-2386a-69h-55.5w-39b-4r-37a2-7h1-5.5w1-3.667b1-TL.solution",
+    "lastModified": "2026-12-04T18:03:16.481638495Z"
 }
