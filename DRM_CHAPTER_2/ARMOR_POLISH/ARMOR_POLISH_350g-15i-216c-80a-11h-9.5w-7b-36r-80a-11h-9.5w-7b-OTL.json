@@ -1,0 +1,36 @@
+{
+    "puzzle": "ARMOR_POLISH",
+    "score": {
+        "cost": 350,
+        "instructions": 15,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 216,
+        "area": 80,
+        "height": 11,
+        "width": 9.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 0,
+            "value": 80.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ARMOR_POLISH/350g-216c-80a-15i-OT-bf68b2f7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/503ff8e2/P213/350g-15i-216c-80a-11h-9.5w-7b-36r-80a-11h-9.5w-7b-OTL",
+    "dataPath": "DRM_CHAPTER_2/ARMOR_POLISH/ARMOR_POLISH_350g-15i-216c-80a-11h-9.5w-7b-36r-80a-11h-9.5w-7b-OTL.solution",
+    "lastModified": "2026-12-04T09:05:52.593400239Z"
+}
