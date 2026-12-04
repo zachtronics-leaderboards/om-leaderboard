@@ -1,0 +1,27 @@
+{
+    "puzzle": "PROBE_MODULE",
+    "score": {
+        "cost": 270,
+        "instructions": 22,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 285,
+        "area": 91,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 42.0,
+        "areaINF": {
+            "level": 0,
+            "value": 91.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/PROBE_MODULE/270g-285c-91a-22i-4dfec94a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/dbeb7e94/w2946684660/270g-22i-285c-91a-42r-91a-L",
+    "dataPath": "TOURNAMENT_2023/PROBE_MODULE/PROBE_MODULE_270g-22i-285c-91a-42r-91a-L.solution",
+    "lastModified": "2026-12-04T17:14:51.006110863Z"
+}
