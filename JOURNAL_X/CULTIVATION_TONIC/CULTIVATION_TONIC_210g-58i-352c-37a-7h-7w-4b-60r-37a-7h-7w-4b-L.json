@@ -1,0 +1,36 @@
+{
+    "puzzle": "CULTIVATION_TONIC",
+    "score": {
+        "cost": 210,
+        "instructions": 58,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 352,
+        "area": 37,
+        "height": 7,
+        "width": 7.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 60.0,
+        "areaINF": {
+            "level": 0,
+            "value": 37.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/CULTIVATION_TONIC/210g-352c-37a-58i-d6453187.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3a4aa839/P249/210g-58i-352c-37a-7h-7w-4b-60r-37a-7h-7w-4b-L",
+    "dataPath": "JOURNAL_X/CULTIVATION_TONIC/CULTIVATION_TONIC_210g-58i-352c-37a-7h-7w-4b-60r-37a-7h-7w-4b-L.solution",
+    "lastModified": "2026-12-04T00:38:53.338123084Z"
+}
