@@ -2,10 +2,10 @@
     "puzzle": "OVERLOADED",
     "score": {
         "cost": 75,
-        "instructions": 161,
+        "instructions": 159,
         "overlap": false,
         "trackless": false,
-        "cycles": 960,
+        "cycles": 948,
         "area": 101,
         "height": null,
         "width": null,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/Overloaded-75g-960c-101a-161i-9h-12w-dfea95.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2501728107/75g-161i-960c-101a",
-    "dataPath": "TOURNAMENT_2020/OVERLOADED/OVERLOADED_75g-161i-960c-101a.solution"
+    "displayLink": "https://files.mors.technology/OVERLOADED/75g-948c-101a-159i-d9051123.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/57ec5bc3/w2501728107/75g-159i-948c-101a",
+    "dataPath": "TOURNAMENT_2020/OVERLOADED/OVERLOADED_75g-159i-948c-101a.solution",
+    "lastModified": "2026-12-04T21:02:14.729842452Z"
 }
