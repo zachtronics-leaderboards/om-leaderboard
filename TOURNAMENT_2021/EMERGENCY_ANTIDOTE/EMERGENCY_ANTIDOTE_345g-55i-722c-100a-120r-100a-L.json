@@ -5,13 +5,13 @@
         "instructions": 55,
         "overlap": false,
         "trackless": false,
-        "cycles": 769,
+        "cycles": 722,
         "area": 100,
         "height": null,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 128.0,
+        "rate": 120.0,
         "areaINF": {
             "level": 0,
             "value": 100.0
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/EMERGENCY_ANTIDOTE/345g-769c-100a-55i-ac4c9fc5.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2450512232/345g-55i-769c-100a-128r-100a-L",
-    "dataPath": "TOURNAMENT_2021/EMERGENCY_ANTIDOTE/EMERGENCY_ANTIDOTE_345g-55i-769c-100a-128r-100a-L.solution"
+    "displayLink": "https://files.mors.technology/EMERGENCY_ANTIDOTE/345g-722c-100a-55i-bb1eb038.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4c714e38/w2450512232/345g-55i-722c-100a-120r-100a-L",
+    "dataPath": "TOURNAMENT_2021/EMERGENCY_ANTIDOTE/EMERGENCY_ANTIDOTE_345g-55i-722c-100a-120r-100a-L.solution",
+    "lastModified": "2026-12-04T21:01:00.570384445Z"
 }
