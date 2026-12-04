@@ -2,16 +2,16 @@
     "puzzle": "SNOW_AMPUTATION",
     "score": {
         "cost": 60,
-        "instructions": 99,
+        "instructions": 95,
         "overlap": false,
         "trackless": false,
-        "cycles": 592,
+        "cycles": 568,
         "area": 28,
         "height": 6,
         "width": 5.5,
         "boundingHex": 4,
         "looping": true,
-        "rate": 49.5,
+        "rate": 47.5,
         "areaINF": {
             "level": 0,
             "value": 28.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/SNOW_AMPUTATION/60g-592c-28a-99i-52f51376.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728198961/60g-99i-592c-28a-6h-5.5w-4b-49.5r-28a-6h-5.5w-4b-L",
-    "dataPath": "TOURNAMENT_2026/SNOW_AMPUTATION/SNOW_AMPUTATION_60g-99i-592c-28a-6h-5.5w-4b-49.5r-28a-6h-5.5w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/SNOW_AMPUTATION/60g-568c-28a-95i-befc89be.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3a8ac2f9/w3728198961/60g-95i-568c-28a-6h-5.5w-4b-47.5r-28a-6h-5.5w-4b-L",
+    "dataPath": "TOURNAMENT_2026/SNOW_AMPUTATION/SNOW_AMPUTATION_60g-95i-568c-28a-6h-5.5w-4b-47.5r-28a-6h-5.5w-4b-L.solution",
+    "lastModified": "2026-12-04T03:34:52.022926367Z"
 }
