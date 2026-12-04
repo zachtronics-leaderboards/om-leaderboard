@@ -1,12 +1,12 @@
 {
     "puzzle": "SILVER_CAUSTIC",
     "score": {
-        "cost": 320,
+        "cost": 310,
         "instructions": 18,
         "overlap": false,
         "trackless": true,
         "cycles": 272,
-        "area": 156,
+        "area": 154,
         "height": 17,
         "width": 13.5,
         "boundingHex": 11,
@@ -14,7 +14,7 @@
         "rate": 36.0,
         "areaINF": {
             "level": 0,
-            "value": 156.0
+            "value": 154.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 11.0
         }
     },
-    "displayLink": "https://files.mors.technology/SILVER_CAUSTIC/320g-272c-156a-18i-T-92b90b95.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/e47fded7/P057/320g-18i-272c-156a-17h-13.5w-11b-36r-156a-17h-13.5w-11b-TL",
-    "dataPath": "JOURNAL_I/SILVER_CAUSTIC/SILVER_CAUSTIC_320g-18i-272c-156a-17h-13.5w-11b-36r-156a-17h-13.5w-11b-TL.solution",
-    "lastModified": "2026-10-24T00:54:32.337020050Z"
+    "displayLink": "https://files.mors.technology/SILVER_CAUSTIC/310g-272c-154a-18i-T-39bccd8a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0b6dc65b/P057/310g-18i-272c-154a-17h-13.5w-11b-36r-154a-17h-13.5w-11b-TL",
+    "dataPath": "JOURNAL_I/SILVER_CAUSTIC/SILVER_CAUSTIC_310g-18i-272c-154a-17h-13.5w-11b-36r-154a-17h-13.5w-11b-TL.solution",
+    "lastModified": "2026-12-04T20:58:06.257874599Z"
 }
