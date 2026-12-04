@@ -2,16 +2,16 @@
     "puzzle": "UNSTABLE_COMPOUND",
     "score": {
         "cost": 60,
-        "instructions": 105,
+        "instructions": 103,
         "overlap": false,
         "trackless": true,
-        "cycles": 628,
+        "cycles": 616,
         "area": 41,
         "height": 7,
         "width": 7.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 105.0,
+        "rate": 103.0,
         "areaINF": {
             "level": 0,
             "value": 41.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/Unstable-Compound-60g-628c-41a-105i-7h-7w-105r-T-b6ff40.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P040/60g-105i-628c-41a-7h-7w-5b-105r-41a-7h-7w-5b-TL",
-    "dataPath": "CHAPTER_5/UNSTABLE_COMPOUND/UNSTABLE_COMPOUND_60g-105i-628c-41a-7h-7w-5b-105r-41a-7h-7w-5b-TL.solution"
+    "displayLink": "https://files.mors.technology/UNSTABLE_COMPOUND/60g-616c-41a-103i-T-e2b9ba65.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7c022fc0/P040/60g-103i-616c-41a-7h-7w-5b-103r-41a-7h-7w-5b-TL",
+    "dataPath": "CHAPTER_5/UNSTABLE_COMPOUND/UNSTABLE_COMPOUND_60g-103i-616c-41a-7h-7w-5b-103r-41a-7h-7w-5b-TL.solution",
+    "lastModified": "2026-12-04T20:57:26.288282658Z"
 }
