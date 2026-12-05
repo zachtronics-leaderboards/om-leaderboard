@@ -8,7 +8,7 @@
         "cycles": 130,
         "area": 90,
         "height": 11,
-        "width": 10.5,
+        "width": 10.0,
         "boundingHex": 7,
         "looping": true,
         "rate": 21.0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 10.5
+            "value": 10.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/ARMOR_POLISH/330g-130c-90a-11i-OT-6479f9d6.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5b87d0e4/P213/330g-11i-130c-90a-11h-10.5w-7b-21r-90a-11h-10.5w-7b-OTL",
-    "dataPath": "DRM_CHAPTER_2/ARMOR_POLISH/ARMOR_POLISH_330g-11i-130c-90a-11h-10.5w-7b-21r-90a-11h-10.5w-7b-OTL.solution",
-    "lastModified": "2026-12-04T11:44:15.145164992Z"
+    "displayLink": "https://files.mors.technology/ARMOR_POLISH/330g-130c-90a-11i-OT-bd0eb33c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cdfe988a/P213/330g-11i-130c-90a-11h-10w-7b-21r-90a-11h-10w-7b-OTL",
+    "dataPath": "DRM_CHAPTER_2/ARMOR_POLISH/ARMOR_POLISH_330g-11i-130c-90a-11h-10w-7b-21r-90a-11h-10w-7b-OTL.solution",
+    "lastModified": "2026-12-05T02:25:14.723130762Z"
 }
