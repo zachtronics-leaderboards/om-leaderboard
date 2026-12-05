@@ -1,7 +1,7 @@
 {
     "puzzle": "QUICKENING_CORDIAL",
     "score": {
-        "cost": 160,
+        "cost": 150,
         "instructions": 13,
         "overlap": true,
         "trackless": true,
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/QUICKENING_CORDIAL/160g-252c-67a-13i-OT-c4f43d18.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/15a70f8c/P290/160g-13i-252c-67a-9h-8w-6b-36r-67a-9h-8w-6b-OTL",
-    "dataPath": "JOURNAL_CVIII_VIII/QUICKENING_CORDIAL/QUICKENING_CORDIAL_160g-13i-252c-67a-9h-8w-6b-36r-67a-9h-8w-6b-OTL.solution",
-    "lastModified": "2026-12-04T16:52:48.244096008Z"
+    "displayLink": "https://files.mors.technology/QUICKENING_CORDIAL/150g-252c-67a-13i-OT-56ca2e12.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5ef5fd89/P290/150g-13i-252c-67a-9h-8w-6b-36r-67a-9h-8w-6b-OTL",
+    "dataPath": "JOURNAL_CVIII_VIII/QUICKENING_CORDIAL/QUICKENING_CORDIAL_150g-13i-252c-67a-9h-8w-6b-36r-67a-9h-8w-6b-OTL.solution",
+    "lastModified": "2026-12-05T10:31:44.932926315Z"
 }
