@@ -2,10 +2,10 @@
     "puzzle": "A_WELCOME_TO_HOUSE_COLVAN",
     "score": {
         "cost": 130,
-        "instructions": 86,
+        "instructions": 85,
         "overlap": false,
         "trackless": true,
-        "cycles": 2352,
+        "cycles": 2351,
         "area": 18,
         "height": 5,
         "width": 4.0,
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/A_WELCOME_TO_HOUSE_COLVAN/130g-2352c-18a-86i-T-d2042625.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/12aa75d7/w2450560971/130g-86i-2352c-18a-5h-4w-4b-98r-18a-5h-4w-4b-TL",
-    "dataPath": "TOURNAMENT_2021/A_WELCOME_TO_HOUSE_COLVAN/A_WELCOME_TO_HOUSE_COLVAN_130g-86i-2352c-18a-5h-4w-4b-98r-18a-5h-4w-4b-TL.solution",
-    "lastModified": "2026-12-04T22:42:11.374648040Z"
+    "displayLink": "https://files.mors.technology/A_WELCOME_TO_HOUSE_COLVAN/130g-2351c-18a-85i-T-5f0e9462.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5c778a00/w2450560971/130g-85i-2351c-18a-5h-4w-4b-98r-18a-5h-4w-4b-TL",
+    "dataPath": "TOURNAMENT_2021/A_WELCOME_TO_HOUSE_COLVAN/A_WELCOME_TO_HOUSE_COLVAN_130g-85i-2351c-18a-5h-4w-4b-98r-18a-5h-4w-4b-TL.solution",
+    "lastModified": "2026-12-05T10:32:55.936090428Z"
 }
