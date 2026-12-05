@@ -1,0 +1,27 @@
+{
+    "puzzle": "FRUCTIFYING_WATER",
+    "score": {
+        "cost": 145,
+        "instructions": 50,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 296,
+        "area": 55,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 50.0,
+        "areaINF": {
+            "level": 0,
+            "value": 55.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/FRUCTIFYING_WATER/145g-296c-55a-50i-O-49aef221.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/eefbbf36/P289/145g-50i-296c-55a-50r-55a-OL",
+    "dataPath": "JOURNAL_CVIII_VII/FRUCTIFYING_WATER/FRUCTIFYING_WATER_145g-50i-296c-55a-50r-55a-OL.solution",
+    "lastModified": "2026-12-05T07:49:22.840652001Z"
+}
