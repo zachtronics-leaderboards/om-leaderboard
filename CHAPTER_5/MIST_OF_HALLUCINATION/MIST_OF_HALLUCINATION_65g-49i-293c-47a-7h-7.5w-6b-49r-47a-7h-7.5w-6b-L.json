@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": false,
         "cycles": 293,
-        "area": 49,
+        "area": 47,
         "height": 7,
-        "width": 8.0,
+        "width": 7.5,
         "boundingHex": 6,
         "looping": true,
         "rate": 49.0,
         "areaINF": {
             "level": 0,
-            "value": 49.0
+            "value": 47.0
         },
         "heightINF": {
             "level": 0,
@@ -22,14 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 8.0
+            "value": 7.5
         },
         "boundingHexINF": {
             "level": 0,
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIST_OF_HALLUCINATION/65g-293c-49a-49i-eea0f669.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P038/65g-49i-293c-49a-7h-8w-6b-49r-49a-7h-8w-6b-L",
-    "dataPath": "CHAPTER_5/MIST_OF_HALLUCINATION/MIST_OF_HALLUCINATION_65g-49i-293c-49a-7h-8w-6b-49r-49a-7h-8w-6b-L.solution"
+    "displayLink": "https://files.mors.technology/MIST_OF_HALLUCINATION/65g-293c-47a-49i-bba1df21.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/75c1d195/P038/65g-49i-293c-47a-7h-7.5w-6b-49r-47a-7h-7.5w-6b-L",
+    "dataPath": "CHAPTER_5/MIST_OF_HALLUCINATION/MIST_OF_HALLUCINATION_65g-49i-293c-47a-7h-7.5w-6b-49r-47a-7h-7.5w-6b-L.solution",
+    "lastModified": "2026-12-05T01:47:39.595419414Z"
 }
