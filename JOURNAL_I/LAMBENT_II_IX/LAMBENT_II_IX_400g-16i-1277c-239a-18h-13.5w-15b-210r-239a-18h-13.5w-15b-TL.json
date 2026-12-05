@@ -5,13 +5,13 @@
         "instructions": 16,
         "overlap": false,
         "trackless": true,
-        "cycles": 1532,
+        "cycles": 1277,
         "area": 239,
         "height": 18,
         "width": 13.5,
         "boundingHex": 15,
         "looping": true,
-        "rate": 252.0,
+        "rate": 210.0,
         "areaINF": {
             "level": 0,
             "value": 239.0
@@ -29,8 +29,8 @@
             "value": 15.0
         }
     },
-    "displayLink": "https://files.mors.technology/LAMBENT_II_IX/400g-1532c-239a-16i-T-fbc462c7.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/2193c874/P058/400g-16i-1532c-239a-18h-13.5w-15b-252r-239a-18h-13.5w-15b-TL",
-    "dataPath": "JOURNAL_I/LAMBENT_II_IX/LAMBENT_II_IX_400g-16i-1532c-239a-18h-13.5w-15b-252r-239a-18h-13.5w-15b-TL.solution",
-    "lastModified": "2026-11-09T01:51:24.764824821Z"
+    "displayLink": "https://files.mors.technology/LAMBENT_II_IX/400g-1277c-239a-16i-T-92f3cfb9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d454d06c/P058/400g-16i-1277c-239a-18h-13.5w-15b-210r-239a-18h-13.5w-15b-TL",
+    "dataPath": "JOURNAL_I/LAMBENT_II_IX/LAMBENT_II_IX_400g-16i-1277c-239a-18h-13.5w-15b-210r-239a-18h-13.5w-15b-TL.solution",
+    "lastModified": "2026-12-05T01:48:16.311809906Z"
 }
