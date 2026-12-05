@@ -1,0 +1,36 @@
+{
+    "puzzle": "A_WELCOME_TO_HOUSE_COLVAN",
+    "score": {
+        "cost": 120,
+        "instructions": 14,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 723,
+        "area": 111,
+        "height": 11,
+        "width": 11.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 111.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/A_WELCOME_TO_HOUSE_COLVAN/120g-723c-111a-14i-T-791348db.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8b9141a3/w2450560971/120g-14i-723c-111a-11h-11w-8b-30r-111a-11h-11w-8b-TL",
+    "dataPath": "TOURNAMENT_2021/A_WELCOME_TO_HOUSE_COLVAN/A_WELCOME_TO_HOUSE_COLVAN_120g-14i-723c-111a-11h-11w-8b-30r-111a-11h-11w-8b-TL.solution",
+    "lastModified": "2026-12-05T13:37:17.332338693Z"
+}
