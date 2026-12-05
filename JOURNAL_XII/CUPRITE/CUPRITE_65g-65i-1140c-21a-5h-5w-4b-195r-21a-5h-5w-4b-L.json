@@ -2,16 +2,16 @@
     "puzzle": "CUPRITE",
     "score": {
         "cost": 65,
-        "instructions": 67,
+        "instructions": 65,
         "overlap": false,
         "trackless": false,
-        "cycles": 1176,
+        "cycles": 1140,
         "area": 21,
         "height": 5,
         "width": 5.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 201.0,
+        "rate": 195.0,
         "areaINF": {
             "level": 0,
             "value": 21.0
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/CUPRITE/65g-1176c-21a-67i-293e7990.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/e15c077a/P253/65g-67i-1176c-21a-5h-5w-4b-201r-21a-5h-5w-4b-L",
-    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_65g-67i-1176c-21a-5h-5w-4b-201r-21a-5h-5w-4b-L.solution",
-    "lastModified": "2026-12-04T22:48:17.528560045Z"
+    "displayLink": "https://files.mors.technology/CUPRITE/65g-1140c-21a-65i-294d018a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/edd254dc/P253/65g-65i-1140c-21a-5h-5w-4b-195r-21a-5h-5w-4b-L",
+    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_65g-65i-1140c-21a-5h-5w-4b-195r-21a-5h-5w-4b-L.solution",
+    "lastModified": "2026-12-05T04:44:38.563214253Z"
 }
