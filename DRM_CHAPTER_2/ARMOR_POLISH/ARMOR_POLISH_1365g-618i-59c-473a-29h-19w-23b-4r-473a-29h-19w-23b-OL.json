@@ -2,23 +2,23 @@
     "puzzle": "ARMOR_POLISH",
     "score": {
         "cost": 1365,
-        "instructions": 624,
+        "instructions": 618,
         "overlap": true,
         "trackless": false,
         "cycles": 59,
-        "area": 478,
-        "height": 30,
+        "area": 473,
+        "height": 29,
         "width": 19.0,
         "boundingHex": 23,
         "looping": true,
         "rate": 4.0,
         "areaINF": {
             "level": 0,
-            "value": 478.0
+            "value": 473.0
         },
         "heightINF": {
             "level": 0,
-            "value": 30.0
+            "value": 29.0
         },
         "widthINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 23.0
         }
     },
-    "displayLink": "https://files.mors.technology/ARMOR_POLISH/1365g-59c-478a-624i-O-3e00d898.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/d41e1f87/P213/1365g-624i-59c-478a-30h-19w-23b-4r-478a-30h-19w-23b-OL",
-    "dataPath": "DRM_CHAPTER_2/ARMOR_POLISH/ARMOR_POLISH_1365g-624i-59c-478a-30h-19w-23b-4r-478a-30h-19w-23b-OL.solution",
-    "lastModified": "2026-12-04T08:15:34.064396886Z"
+    "displayLink": "https://files.mors.technology/ARMOR_POLISH/1365g-59c-473a-618i-O-36aba35e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f4c89eb4/P213/1365g-618i-59c-473a-29h-19w-23b-4r-473a-29h-19w-23b-OL",
+    "dataPath": "DRM_CHAPTER_2/ARMOR_POLISH/ARMOR_POLISH_1365g-618i-59c-473a-29h-19w-23b-4r-473a-29h-19w-23b-OL.solution",
+    "lastModified": "2026-12-05T02:26:34.395178332Z"
 }
