@@ -1,0 +1,30 @@
+{
+    "puzzle": "MOORING_CABLE",
+    "score": {
+        "cost": 1740,
+        "instructions": 383,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 68,
+        "area": 532,
+        "height": 36,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 2.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/MOORING_CABLE/1740g-68c-532a-383i-O-fa0530e3.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/dfb713f3/P255/1740g-383i-68c-532a-36h-2r-4a2-2h1-OL",
+    "dataPath": "JOURNAL_CVIII_I/MOORING_CABLE/MOORING_CABLE_1740g-383i-68c-532a-36h-2r-4a2-2h1-OL.solution",
+    "lastModified": "2026-12-05T20:06:33.858552945Z"
+}
