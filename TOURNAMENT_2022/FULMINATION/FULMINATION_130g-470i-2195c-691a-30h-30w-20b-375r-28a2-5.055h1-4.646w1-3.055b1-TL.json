@@ -1,0 +1,36 @@
+{
+    "puzzle": "FULMINATION",
+    "score": {
+        "cost": 130,
+        "instructions": 470,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 2195,
+        "area": 691,
+        "height": 30,
+        "width": 30.0,
+        "boundingHex": 20,
+        "looping": true,
+        "rate": 375.0,
+        "areaINF": {
+            "level": 2,
+            "value": 28.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 5.0550504633038935
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 4.645751311064591
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 3.055050463303893
+        }
+    },
+    "displayLink": "https://files.mors.technology/FULMINATION/130g-2195c-691a-470i-T-0ab8460c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7d8253ea/w2788067677/130g-470i-2195c-691a-30h-30w-20b-375r-28a2-5.055h1-4.646w1-3.055b1-TL",
+    "dataPath": "TOURNAMENT_2022/FULMINATION/FULMINATION_130g-470i-2195c-691a-30h-30w-20b-375r-28a2-5.055h1-4.646w1-3.055b1-TL.solution",
+    "lastModified": "2026-12-05T01:50:31.633952327Z"
+}
