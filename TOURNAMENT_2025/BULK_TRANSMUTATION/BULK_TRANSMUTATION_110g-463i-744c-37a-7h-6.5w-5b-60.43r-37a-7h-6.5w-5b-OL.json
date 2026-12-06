@@ -1,0 +1,36 @@
+{
+    "puzzle": "BULK_TRANSMUTATION",
+    "score": {
+        "cost": 110,
+        "instructions": 463,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 744,
+        "area": 37,
+        "height": 7,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 60.43,
+        "areaINF": {
+            "level": 0,
+            "value": 37.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/BULK_TRANSMUTATION/110g-744c-37a-463i-O-7d79209e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/601e3d69/w3446278995/110g-463i-744c-37a-7h-6.5w-5b-60.43r-37a-7h-6.5w-5b-OL",
+    "dataPath": "TOURNAMENT_2025/BULK_TRANSMUTATION/BULK_TRANSMUTATION_110g-463i-744c-37a-7h-6.5w-5b-60.43r-37a-7h-6.5w-5b-OL.solution",
+    "lastModified": "2026-12-06T15:47:58.914904309Z"
+}
