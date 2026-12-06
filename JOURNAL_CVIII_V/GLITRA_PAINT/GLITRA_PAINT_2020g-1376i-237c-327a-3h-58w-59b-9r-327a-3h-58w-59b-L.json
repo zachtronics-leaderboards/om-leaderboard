@@ -1,0 +1,36 @@
+{
+    "puzzle": "GLITRA_PAINT",
+    "score": {
+        "cost": 2020,
+        "instructions": 1376,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 237,
+        "area": 327,
+        "height": 3,
+        "width": 58.0,
+        "boundingHex": 59,
+        "looping": true,
+        "rate": 9.0,
+        "areaINF": {
+            "level": 0,
+            "value": 327.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 58.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 59.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GLITRA_PAINT/2020g-237c-327a-1376i-ab984d10.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/98a03078/P275/2020g-1376i-237c-327a-3h-58w-59b-9r-327a-3h-58w-59b-L",
+    "dataPath": "JOURNAL_CVIII_V/GLITRA_PAINT/GLITRA_PAINT_2020g-1376i-237c-327a-3h-58w-59b-9r-327a-3h-58w-59b-L.solution",
+    "lastModified": "2026-12-06T05:46:05.970162214Z"
+}
