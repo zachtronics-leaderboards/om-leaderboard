@@ -1,0 +1,36 @@
+{
+    "puzzle": "CUPRITE",
+    "score": {
+        "cost": 95,
+        "instructions": 14,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 3427,
+        "area": 30,
+        "height": 7,
+        "width": 6.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 576.0,
+        "areaINF": {
+            "level": 0,
+            "value": 30.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/CUPRITE/95g-3427c-30a-14i-2d97aaf0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e9b846cc/P253/95g-14i-3427c-30a-7h-6.5w-4b-576r-30a-7h-6.5w-4b-L",
+    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_95g-14i-3427c-30a-7h-6.5w-4b-576r-30a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-06T23:55:06.699973634Z"
+}
