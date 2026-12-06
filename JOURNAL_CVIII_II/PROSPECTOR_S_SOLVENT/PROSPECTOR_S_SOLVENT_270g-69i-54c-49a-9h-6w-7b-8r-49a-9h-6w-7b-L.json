@@ -1,0 +1,36 @@
+{
+    "puzzle": "PROSPECTOR_S_SOLVENT",
+    "score": {
+        "cost": 270,
+        "instructions": 69,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 54,
+        "area": 49,
+        "height": 9,
+        "width": 6.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 8.0,
+        "areaINF": {
+            "level": 0,
+            "value": 49.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PROSPECTOR_S_SOLVENT/270g-54c-49a-69i-f0609235.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/336f2d0e/P261/270g-69i-54c-49a-9h-6w-7b-8r-49a-9h-6w-7b-L",
+    "dataPath": "JOURNAL_CVIII_II/PROSPECTOR_S_SOLVENT/PROSPECTOR_S_SOLVENT_270g-69i-54c-49a-9h-6w-7b-8r-49a-9h-6w-7b-L.solution",
+    "lastModified": "2026-12-06T19:51:55.463802102Z"
+}
