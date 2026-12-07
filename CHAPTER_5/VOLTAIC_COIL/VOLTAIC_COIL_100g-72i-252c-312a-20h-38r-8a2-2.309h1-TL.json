@@ -5,9 +5,9 @@
         "instructions": 72,
         "overlap": false,
         "trackless": true,
-        "cycles": 271,
-        "area": 350,
-        "height": 21,
+        "cycles": 252,
+        "area": 312,
+        "height": 20,
         "width": null,
         "boundingHex": null,
         "looping": true,
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/100g-271c-350a-72i-T-e0c819e8.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/33f6635d/P039/100g-72i-271c-350a-21h-38r-8a2-2.309h1-TL",
-    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_100g-72i-271c-350a-21h-38r-8a2-2.309h1-TL.solution",
-    "lastModified": "2026-12-07T03:55:27.513554159Z"
+    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/100g-252c-312a-72i-T-727c52c2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ede4c5cb/P039/100g-72i-252c-312a-20h-38r-8a2-2.309h1-TL",
+    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_100g-72i-252c-312a-20h-38r-8a2-2.309h1-TL.solution",
+    "lastModified": "2026-12-07T04:43:15.509653483Z"
 }
