@@ -1,0 +1,36 @@
+{
+    "puzzle": "UNSTABLE_COMPOUND",
+    "score": {
+        "cost": 150,
+        "instructions": 72,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 233,
+        "area": 90,
+        "height": 10,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 38.0,
+        "areaINF": {
+            "level": 0,
+            "value": 90.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/UNSTABLE_COMPOUND/150g-233c-90a-72i-T-900b548a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/313453c9/P040/150g-72i-233c-90a-10h-10w-8b-38r-90a-10h-10w-8b-TL",
+    "dataPath": "CHAPTER_5/UNSTABLE_COMPOUND/UNSTABLE_COMPOUND_150g-72i-233c-90a-10h-10w-8b-38r-90a-10h-10w-8b-TL.solution",
+    "lastModified": "2026-12-07T10:31:19.437990346Z"
+}
