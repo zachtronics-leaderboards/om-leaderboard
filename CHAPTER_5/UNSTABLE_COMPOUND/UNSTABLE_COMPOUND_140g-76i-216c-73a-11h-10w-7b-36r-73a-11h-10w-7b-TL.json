@@ -5,13 +5,13 @@
         "instructions": 76,
         "overlap": false,
         "trackless": true,
-        "cycles": 228,
+        "cycles": 216,
         "area": 73,
         "height": 11,
         "width": 10.0,
         "boundingHex": 7,
         "looping": true,
-        "rate": 38.0,
+        "rate": 36.0,
         "areaINF": {
             "level": 0,
             "value": 73.0
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNSTABLE_COMPOUND/140g-228c-73a-76i-T-16b87d5d.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/00df1442/P040/140g-76i-228c-73a-11h-10w-7b-38r-73a-11h-10w-7b-TL",
-    "dataPath": "CHAPTER_5/UNSTABLE_COMPOUND/UNSTABLE_COMPOUND_140g-76i-228c-73a-11h-10w-7b-38r-73a-11h-10w-7b-TL.solution",
-    "lastModified": "2026-12-07T06:32:36.050645382Z"
+    "displayLink": "https://files.mors.technology/UNSTABLE_COMPOUND/140g-216c-73a-76i-T-ceaff99a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8039b78d/P040/140g-76i-216c-73a-11h-10w-7b-36r-73a-11h-10w-7b-TL",
+    "dataPath": "CHAPTER_5/UNSTABLE_COMPOUND/UNSTABLE_COMPOUND_140g-76i-216c-73a-11h-10w-7b-36r-73a-11h-10w-7b-TL.solution",
+    "lastModified": "2026-12-07T10:50:43.879333619Z"
 }
