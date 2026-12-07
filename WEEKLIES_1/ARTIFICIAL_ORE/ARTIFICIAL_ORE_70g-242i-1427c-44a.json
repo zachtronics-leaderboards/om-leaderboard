@@ -2,10 +2,10 @@
     "puzzle": "ARTIFICIAL_ORE",
     "score": {
         "cost": 70,
-        "instructions": 243,
+        "instructions": 242,
         "overlap": false,
         "trackless": false,
-        "cycles": 1433,
+        "cycles": 1427,
         "area": 44,
         "height": null,
         "width": null,
@@ -17,8 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/ARTIFICIAL_ORE/70g-1433c-44a-243i-535b723c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/710a5e1f/w2591419339/70g-243i-1433c-44a",
-    "dataPath": "WEEKLIES_1/ARTIFICIAL_ORE/ARTIFICIAL_ORE_70g-243i-1433c-44a.solution",
-    "lastModified": "2026-12-05T01:49:55.719029425Z"
+    "displayLink": "https://files.mors.technology/ARTIFICIAL_ORE/70g-1427c-44a-242i-cae6122d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0cd0021d/w2591419339/70g-242i-1427c-44a",
+    "dataPath": "WEEKLIES_1/ARTIFICIAL_ORE/ARTIFICIAL_ORE_70g-242i-1427c-44a.solution",
+    "lastModified": "2026-12-07T08:05:08.878952158Z"
 }
