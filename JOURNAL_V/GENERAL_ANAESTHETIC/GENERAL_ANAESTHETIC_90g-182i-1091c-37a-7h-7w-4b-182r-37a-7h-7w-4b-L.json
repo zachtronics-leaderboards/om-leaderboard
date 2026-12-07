@@ -2,16 +2,16 @@
     "puzzle": "GENERAL_ANAESTHETIC",
     "score": {
         "cost": 90,
-        "instructions": 184,
+        "instructions": 182,
         "overlap": false,
         "trackless": false,
-        "cycles": 1103,
+        "cycles": 1091,
         "area": 37,
         "height": 7,
         "width": 7.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 184.0,
+        "rate": 182.0,
         "areaINF": {
             "level": 0,
             "value": 37.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/GENERAL_ANAESTHETIC/90g-1103c-37a-184i-8502a359.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P086/90g-184i-1103c-37a-7h-7w-4b-184r-37a-7h-7w-4b-L",
-    "dataPath": "JOURNAL_V/GENERAL_ANAESTHETIC/GENERAL_ANAESTHETIC_90g-184i-1103c-37a-7h-7w-4b-184r-37a-7h-7w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/GENERAL_ANAESTHETIC/90g-1091c-37a-182i-8392f2af.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4977268f/P086/90g-182i-1091c-37a-7h-7w-4b-182r-37a-7h-7w-4b-L",
+    "dataPath": "JOURNAL_V/GENERAL_ANAESTHETIC/GENERAL_ANAESTHETIC_90g-182i-1091c-37a-7h-7w-4b-182r-37a-7h-7w-4b-L.solution",
+    "lastModified": "2026-12-07T17:28:37.518714944Z"
 }
