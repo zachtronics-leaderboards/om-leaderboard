@@ -1,0 +1,37 @@
+{
+    "puzzle": "BEAUTY_SALVE",
+    "score": {
+        "cost": 1955,
+        "instructions": 439,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 42,
+        "area": 668,
+        "height": 33,
+        "width": 30.5,
+        "boundingHex": 20,
+        "looping": true,
+        "rate": 1.0,
+        "areaINF": {
+            "level": 1,
+            "value": 1.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 33.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 0.08333333333333333
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 0.08333333333333333
+        }
+    },
+    "displayLink": "https://files.mors.technology/BEAUTY_SALVE/1955g-42c-668a-439i-O-ff8163f7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/685a3b52/P246/1955g-439i-42c-668a-33h-30.5w-20b-1r-1a1-33h-0.083w1-0.083b1-OL",
+    "dataPath": "JOURNAL_X/BEAUTY_SALVE/BEAUTY_SALVE_1955g-439i-42c-668a-33h-30.5w-20b-1r-1a1-33h-0.083w1-0.083b1-OL.solution",
+    "lastModified": "2026-12-07T18:54:07.048320286Z",
+    "comment": "beautiful"
+}
