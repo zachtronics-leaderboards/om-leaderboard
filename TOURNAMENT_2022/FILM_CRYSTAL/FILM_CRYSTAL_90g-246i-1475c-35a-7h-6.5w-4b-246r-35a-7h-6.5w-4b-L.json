@@ -2,16 +2,16 @@
     "puzzle": "FILM_CRYSTAL",
     "score": {
         "cost": 90,
-        "instructions": 249,
+        "instructions": 246,
         "overlap": false,
         "trackless": false,
-        "cycles": 1493,
+        "cycles": 1475,
         "area": 35,
         "height": 7,
         "width": 6.5,
         "boundingHex": 4,
         "looping": true,
-        "rate": 249.0,
+        "rate": 246.0,
         "areaINF": {
             "level": 0,
             "value": 35.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/FILM_CRYSTAL/90g-1493c-35a-249i-fd6ac14f.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2788067038/90g-249i-1493c-35a-7h-6.5w-4b-249r-35a-7h-6.5w-4b-L",
-    "dataPath": "TOURNAMENT_2022/FILM_CRYSTAL/FILM_CRYSTAL_90g-249i-1493c-35a-7h-6.5w-4b-249r-35a-7h-6.5w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/FILM_CRYSTAL/90g-1475c-35a-246i-572cc61e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/99d266b1/w2788067038/90g-246i-1475c-35a-7h-6.5w-4b-246r-35a-7h-6.5w-4b-L",
+    "dataPath": "TOURNAMENT_2022/FILM_CRYSTAL/FILM_CRYSTAL_90g-246i-1475c-35a-7h-6.5w-4b-246r-35a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-07T17:31:17.167126121Z"
 }
