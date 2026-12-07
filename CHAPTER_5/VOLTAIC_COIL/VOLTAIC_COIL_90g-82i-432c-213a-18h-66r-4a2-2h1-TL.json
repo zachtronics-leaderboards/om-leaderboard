@@ -1,0 +1,30 @@
+{
+    "puzzle": "VOLTAIC_COIL",
+    "score": {
+        "cost": 90,
+        "instructions": 82,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 432,
+        "area": 213,
+        "height": 18,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 66.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/90g-432c-213a-82i-T-3692c089.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8506812a/P039/90g-82i-432c-213a-18h-66r-4a2-2h1-TL",
+    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_90g-82i-432c-213a-18h-66r-4a2-2h1-TL.solution",
+    "lastModified": "2026-12-07T01:36:06.111617741Z"
+}
