@@ -2,16 +2,16 @@
     "puzzle": "VERY_DARK_THREAD",
     "score": {
         "cost": 120,
-        "instructions": 62,
+        "instructions": 58,
         "overlap": false,
         "trackless": true,
-        "cycles": 233,
+        "cycles": 219,
         "area": 189,
         "height": 18,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 33.0,
+        "rate": 31.0,
         "areaINF": {
             "level": 2,
             "value": 4.0
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/VERY_DARK_THREAD/120g-233c-189a-62i-T-7adf4588.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/0725b54e/P029/120g-62i-233c-189a-18h-33r-4a2-2h1-TL",
-    "dataPath": "CHAPTER_3/VERY_DARK_THREAD/VERY_DARK_THREAD_120g-62i-233c-189a-18h-33r-4a2-2h1-TL.solution",
-    "lastModified": "2026-12-07T19:37:47.117013193Z"
+    "displayLink": "https://files.mors.technology/VERY_DARK_THREAD/120g-219c-189a-58i-T-1ec07473.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/87c89222/P029/120g-58i-219c-189a-18h-31r-4a2-2h1-TL",
+    "dataPath": "CHAPTER_3/VERY_DARK_THREAD/VERY_DARK_THREAD_120g-58i-219c-189a-18h-31r-4a2-2h1-TL.solution",
+    "lastModified": "2026-12-07T19:43:32.005148565Z"
 }
