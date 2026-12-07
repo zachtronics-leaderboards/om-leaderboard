@@ -1,7 +1,7 @@
 {
     "puzzle": "FRUCTIFYING_WATER",
     "score": {
-        "cost": 145,
+        "cost": 135,
         "instructions": 27,
         "overlap": false,
         "trackless": false,
@@ -20,8 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/FRUCTIFYING_WATER/145g-64c-69a-27i-4af76fc2.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/e7149fda/P289/145g-27i-64c-69a-10r-69a-L",
-    "dataPath": "JOURNAL_CVIII_VII/FRUCTIFYING_WATER/FRUCTIFYING_WATER_145g-27i-64c-69a-10r-69a-L.solution",
-    "lastModified": "2026-11-29T10:52:28.074338403Z"
+    "displayLink": "https://files.mors.technology/FRUCTIFYING_WATER/135g-64c-69a-27i-35d9daad.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/98a809fd/P289/135g-27i-64c-69a-10r-69a-L",
+    "dataPath": "JOURNAL_CVIII_VII/FRUCTIFYING_WATER/FRUCTIFYING_WATER_135g-27i-64c-69a-10r-69a-L.solution",
+    "lastModified": "2026-12-07T12:47:16.212090591Z"
 }
