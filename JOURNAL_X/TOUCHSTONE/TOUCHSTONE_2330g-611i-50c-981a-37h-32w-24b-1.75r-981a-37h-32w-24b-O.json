@@ -1,12 +1,12 @@
 {
     "puzzle": "TOUCHSTONE",
     "score": {
-        "cost": 2480,
-        "instructions": 657,
+        "cost": 2330,
+        "instructions": 611,
         "overlap": true,
         "trackless": false,
-        "cycles": 49,
-        "area": 982,
+        "cycles": 50,
+        "area": 981,
         "height": 37,
         "width": 32.0,
         "boundingHex": 24,
@@ -14,7 +14,7 @@
         "rate": 1.75,
         "areaINF": {
             "level": 0,
-            "value": 982.0
+            "value": 981.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 24.0
         }
     },
-    "displayLink": "https://files.mors.technology/TOUCHSTONE/2480g-49c-982a-657i-O-e6a923ab.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/245ae6bf/P245/2480g-657i-49c-982a-37h-32w-24b-1.75r-982a-37h-32w-24b-O",
-    "dataPath": "JOURNAL_X/TOUCHSTONE/TOUCHSTONE_2480g-657i-49c-982a-37h-32w-24b-1.75r-982a-37h-32w-24b-O.solution",
-    "lastModified": "2026-12-06T20:34:47.826842974Z"
+    "displayLink": "https://files.mors.technology/TOUCHSTONE/2330g-50c-981a-611i-O-f274a9c6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b3d141e3/P245/2330g-611i-50c-981a-37h-32w-24b-1.75r-981a-37h-32w-24b-O",
+    "dataPath": "JOURNAL_X/TOUCHSTONE/TOUCHSTONE_2330g-611i-50c-981a-37h-32w-24b-1.75r-981a-37h-32w-24b-O.solution",
+    "lastModified": "2026-12-07T08:06:42.518885556Z"
 }
