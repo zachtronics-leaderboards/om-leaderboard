@@ -2,16 +2,16 @@
     "puzzle": "UNIVERSAL_COMPOUND",
     "score": {
         "cost": 140,
-        "instructions": 203,
+        "instructions": 201,
         "overlap": false,
         "trackless": false,
-        "cycles": 1144,
+        "cycles": 1132,
         "area": 46,
         "height": 7,
         "width": 7.5,
         "boundingHex": 5,
         "looping": true,
-        "rate": 191.0,
+        "rate": 189.0,
         "areaINF": {
             "level": 0,
             "value": 46.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNIVERSAL_COMPOUND/140g-1144c-46a-203i-8d0c89cb.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P072/140g-203i-1144c-46a-7h-7.5w-5b-191r-46a-7h-7.5w-5b-L",
-    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_140g-203i-1144c-46a-7h-7.5w-5b-191r-46a-7h-7.5w-5b-L.solution"
+    "displayLink": "https://files.mors.technology/UNIVERSAL_COMPOUND/140g-1132c-46a-201i-18e322c5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/faf190a0/P072/140g-201i-1132c-46a-7h-7.5w-5b-189r-46a-7h-7.5w-5b-L",
+    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_140g-201i-1132c-46a-7h-7.5w-5b-189r-46a-7h-7.5w-5b-L.solution",
+    "lastModified": "2026-12-07T17:28:18.780576785Z"
 }
