@@ -1,0 +1,24 @@
+{
+    "puzzle": "DOWSING_RODS",
+    "score": {
+        "cost": 100,
+        "instructions": 425,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 425,
+        "area": 37,
+        "height": 2,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/DOWSING_RODS/100g-425c-37a-425i-5c6e1118.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f4a98aff/w3817954313/100g-425i-425c-37a-2h",
+    "dataPath": "WEEKLIES_2/DOWSING_RODS/DOWSING_RODS_100g-425i-425c-37a-2h.solution",
+    "lastModified": "2026-12-07T13:28:13.453699176Z"
+}
