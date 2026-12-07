@@ -2,16 +2,16 @@
     "puzzle": "VOLTAIC_COIL",
     "score": {
         "cost": 90,
-        "instructions": 82,
+        "instructions": 74,
         "overlap": false,
         "trackless": true,
-        "cycles": 432,
-        "area": 213,
+        "cycles": 380,
+        "area": 199,
         "height": 18,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 66.0,
+        "rate": 58.0,
         "areaINF": {
             "level": 2,
             "value": 4.0
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/90g-432c-213a-82i-T-3692c089.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/8506812a/P039/90g-82i-432c-213a-18h-66r-4a2-2h1-TL",
-    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_90g-82i-432c-213a-18h-66r-4a2-2h1-TL.solution",
-    "lastModified": "2026-12-07T01:36:06.111617741Z"
+    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/90g-380c-199a-74i-T-27764959.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6795230e/P039/90g-74i-380c-199a-18h-58r-4a2-2h1-TL",
+    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_90g-74i-380c-199a-18h-58r-4a2-2h1-TL.solution",
+    "lastModified": "2026-12-07T01:47:35.889506106Z"
 }
