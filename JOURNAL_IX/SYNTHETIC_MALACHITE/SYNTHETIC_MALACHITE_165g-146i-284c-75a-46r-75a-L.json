@@ -1,0 +1,27 @@
+{
+    "puzzle": "SYNTHETIC_MALACHITE",
+    "score": {
+        "cost": 165,
+        "instructions": 146,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 284,
+        "area": 75,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 46.0,
+        "areaINF": {
+            "level": 0,
+            "value": 75.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SYNTHETIC_MALACHITE/165g-284c-75a-146i-36bf2992.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d12d17d3/P109/165g-146i-284c-75a-46r-75a-L",
+    "dataPath": "JOURNAL_IX/SYNTHETIC_MALACHITE/SYNTHETIC_MALACHITE_165g-146i-284c-75a-46r-75a-L.solution",
+    "lastModified": "2026-12-07T11:25:58.250885838Z"
+}
