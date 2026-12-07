@@ -1,0 +1,30 @@
+{
+    "puzzle": "VOLTAIC_COIL",
+    "score": {
+        "cost": 120,
+        "instructions": 44,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 269,
+        "area": 407,
+        "height": 20,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 38.0,
+        "areaINF": {
+            "level": 2,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.309401076758503
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/120g-269c-407a-44i-T-bf64c803.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4d9676b7/P039/120g-44i-269c-407a-20h-38r-12a2-2.309h1-TL",
+    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_120g-44i-269c-407a-20h-38r-12a2-2.309h1-TL.solution",
+    "lastModified": "2026-12-07T04:05:18.005955594Z"
+}
