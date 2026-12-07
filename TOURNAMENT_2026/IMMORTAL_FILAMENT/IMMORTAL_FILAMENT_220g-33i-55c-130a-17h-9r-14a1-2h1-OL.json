@@ -1,0 +1,30 @@
+{
+    "puzzle": "IMMORTAL_FILAMENT",
+    "score": {
+        "cost": 220,
+        "instructions": 33,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 55,
+        "area": 130,
+        "height": 17,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 9.0,
+        "areaINF": {
+            "level": 1,
+            "value": 14.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/IMMORTAL_FILAMENT/220g-55c-130a-33i-O-cadcb995.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/177d6833/w3728200326/220g-33i-55c-130a-17h-9r-14a1-2h1-OL",
+    "dataPath": "TOURNAMENT_2026/IMMORTAL_FILAMENT/IMMORTAL_FILAMENT_220g-33i-55c-130a-17h-9r-14a1-2h1-OL.solution",
+    "lastModified": "2026-12-07T06:02:57.239536359Z"
+}
