@@ -2,16 +2,16 @@
     "puzzle": "BICRYSTAL_TRANSCEIVER",
     "score": {
         "cost": 70,
-        "instructions": 291,
+        "instructions": 290,
         "overlap": false,
         "trackless": false,
-        "cycles": 1726,
+        "cycles": 1720,
         "area": 67,
         "height": 9,
         "width": 8.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 291.0,
+        "rate": 290.0,
         "areaINF": {
             "level": 0,
             "value": 67.0
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/BICRYSTAL_TRANSCEIVER/70g-1726c-67a-291i-190767b4.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2946687073/70g-291i-1726c-67a-9h-8.5w-6b-291r-67a-9h-8.5w-6b-L",
-    "dataPath": "TOURNAMENT_2023/BICRYSTAL_TRANSCEIVER/BICRYSTAL_TRANSCEIVER_70g-291i-1726c-67a-9h-8.5w-6b-291r-67a-9h-8.5w-6b-L.solution"
+    "displayLink": "https://files.mors.technology/BICRYSTAL_TRANSCEIVER/70g-1720c-67a-290i-de4181b8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2f3388b3/w2946687073/70g-290i-1720c-67a-9h-8.5w-6b-290r-67a-9h-8.5w-6b-L",
+    "dataPath": "TOURNAMENT_2023/BICRYSTAL_TRANSCEIVER/BICRYSTAL_TRANSCEIVER_70g-290i-1720c-67a-9h-8.5w-6b-290r-67a-9h-8.5w-6b-L.solution",
+    "lastModified": "2026-12-07T17:33:07.167416514Z"
 }
