@@ -2,16 +2,16 @@
     "puzzle": "FLAKE_SALT",
     "score": {
         "cost": 245,
-        "instructions": 216,
+        "instructions": 210,
         "overlap": false,
         "trackless": false,
-        "cycles": 738,
+        "cycles": 720,
         "area": 68,
         "height": 5,
         "width": 10.0,
         "boundingHex": 10,
         "looping": true,
-        "rate": 122.0,
+        "rate": 119.0,
         "areaINF": {
             "level": 0,
             "value": 68.0
@@ -29,7 +29,8 @@
             "value": 10.0
         }
     },
-    "displayLink": "https://files.mors.technology/Flake-Salt-245g-738c-68a-216i-5h-10w-122r-fac207.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2788066123/245g-216i-738c-68a-5h-10w-10b-122r-68a-5h-10w-10b-L",
-    "dataPath": "TOURNAMENT_2022/FLAKE_SALT/FLAKE_SALT_245g-216i-738c-68a-5h-10w-10b-122r-68a-5h-10w-10b-L.solution"
+    "displayLink": "https://files.mors.technology/FLAKE_SALT/245g-720c-68a-210i-158615bd.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f5a2ec4a/w2788066123/245g-210i-720c-68a-5h-10w-10b-119r-68a-5h-10w-10b-L",
+    "dataPath": "TOURNAMENT_2022/FLAKE_SALT/FLAKE_SALT_245g-210i-720c-68a-5h-10w-10b-119r-68a-5h-10w-10b-L.solution",
+    "lastModified": "2026-12-07T17:30:51.855901519Z"
 }
