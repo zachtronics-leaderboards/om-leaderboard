@@ -1,0 +1,36 @@
+{
+    "puzzle": "TOUCHSTONE",
+    "score": {
+        "cost": 2635,
+        "instructions": 377,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 53,
+        "area": 1261,
+        "height": 42,
+        "width": 37.5,
+        "boundingHex": 27,
+        "looping": false,
+        "rate": 1.75,
+        "areaINF": {
+            "level": 0,
+            "value": 1261.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 42.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 37.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 27.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/TOUCHSTONE/2635g-53c-1261a-377i-O-84c25ca4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f36ff9f8/P245/2635g-377i-53c-1261a-42h-37.5w-27b-1.75r-1261a-42h-37.5w-27b-O",
+    "dataPath": "JOURNAL_X/TOUCHSTONE/TOUCHSTONE_2635g-377i-53c-1261a-42h-37.5w-27b-1.75r-1261a-42h-37.5w-27b-O.solution",
+    "lastModified": "2026-12-07T08:07:16.943124285Z"
+}
