@@ -5,13 +5,13 @@
         "instructions": 359,
         "overlap": false,
         "trackless": false,
-        "cycles": 469,
+        "cycles": 464,
         "area": 59,
         "height": 3,
         "width": 11.5,
         "boundingHex": 12,
         "looping": true,
-        "rate": 76.0,
+        "rate": 75.0,
         "areaINF": {
             "level": 0,
             "value": 59.0
@@ -29,8 +29,8 @@
             "value": 12.0
         }
     },
-    "displayLink": "https://files.mors.technology/CALLIGRAPHER_S_INK/450g-469c-59a-359i-f9f10d59.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/ad8d08c8/P277/450g-359i-469c-59a-3h-11.5w-12b-76r-59a-3h-11.5w-12b-L",
-    "dataPath": "JOURNAL_CVIII_V/CALLIGRAPHER_S_INK/CALLIGRAPHER_S_INK_450g-359i-469c-59a-3h-11.5w-12b-76r-59a-3h-11.5w-12b-L.solution",
-    "lastModified": "2026-12-06T19:53:37.363307826Z"
+    "displayLink": "https://files.mors.technology/CALLIGRAPHER_S_INK/450g-464c-59a-359i-797ee87a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3d580c3d/P277/450g-359i-464c-59a-3h-11.5w-12b-75r-59a-3h-11.5w-12b-L",
+    "dataPath": "JOURNAL_CVIII_V/CALLIGRAPHER_S_INK/CALLIGRAPHER_S_INK_450g-359i-464c-59a-3h-11.5w-12b-75r-59a-3h-11.5w-12b-L.solution",
+    "lastModified": "2026-12-07T01:06:47.145245636Z"
 }
