@@ -1,7 +1,7 @@
 {
     "puzzle": "GOLDEN_THREAD",
     "score": {
-        "cost": 130,
+        "cost": 120,
         "instructions": 16,
         "overlap": false,
         "trackless": true,
@@ -17,8 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/GOLDEN_THREAD/130g-142c-199a-16i-T-543ae8ca.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/4faf715d/P037/130g-16i-142c-199a-17h-T",
-    "dataPath": "CHAPTER_4/GOLDEN_THREAD/GOLDEN_THREAD_130g-16i-142c-199a-17h-T.solution",
-    "lastModified": "2026-12-07T17:16:52.568163510Z"
+    "displayLink": "https://files.mors.technology/GOLDEN_THREAD/120g-142c-199a-16i-T-1590a217.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a2651c5d/P037/120g-16i-142c-199a-17h-T",
+    "dataPath": "CHAPTER_4/GOLDEN_THREAD/GOLDEN_THREAD_120g-16i-142c-199a-17h-T.solution",
+    "lastModified": "2026-12-07T17:25:45.392292836Z"
 }
