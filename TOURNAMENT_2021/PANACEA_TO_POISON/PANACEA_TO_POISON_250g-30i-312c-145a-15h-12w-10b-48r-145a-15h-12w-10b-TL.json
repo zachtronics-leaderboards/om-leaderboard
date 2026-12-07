@@ -5,13 +5,13 @@
         "instructions": 30,
         "overlap": false,
         "trackless": true,
-        "cycles": 347,
+        "cycles": 312,
         "area": 145,
         "height": 15,
         "width": 12.0,
         "boundingHex": 10,
         "looping": true,
-        "rate": 54.0,
+        "rate": 48.0,
         "areaINF": {
             "level": 0,
             "value": 145.0
@@ -29,7 +29,8 @@
             "value": 10.0
         }
     },
-    "displayLink": "https://files.mors.technology/Panacea-to-Poison-250g-347c-145a-30i-15h-12w-54r-T-0463e7.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2450511665/250g-30i-347c-145a-15h-12w-10b-54r-145a-15h-12w-10b-TL",
-    "dataPath": "TOURNAMENT_2021/PANACEA_TO_POISON/PANACEA_TO_POISON_250g-30i-347c-145a-15h-12w-10b-54r-145a-15h-12w-10b-TL.solution"
+    "displayLink": "https://files.mors.technology/PANACEA_TO_POISON/250g-312c-145a-30i-T-c7396da5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/374836ab/w2450511665/250g-30i-312c-145a-15h-12w-10b-48r-145a-15h-12w-10b-TL",
+    "dataPath": "TOURNAMENT_2021/PANACEA_TO_POISON/PANACEA_TO_POISON_250g-30i-312c-145a-15h-12w-10b-48r-145a-15h-12w-10b-TL.solution",
+    "lastModified": "2026-12-07T17:30:04.269022482Z"
 }
