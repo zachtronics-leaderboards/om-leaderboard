@@ -1,20 +1,20 @@
 {
     "puzzle": "BULK_TRANSMUTATION",
     "score": {
-        "cost": 435,
+        "cost": 425,
         "instructions": 352,
         "overlap": false,
         "trackless": false,
         "cycles": 139,
-        "area": 37,
+        "area": 36,
         "height": 7,
-        "width": 7.0,
+        "width": 6.5,
         "boundingHex": 4,
         "looping": true,
         "rate": 11.0,
         "areaINF": {
             "level": 0,
-            "value": 37.0
+            "value": 36.0
         },
         "heightINF": {
             "level": 0,
@@ -22,14 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 7.0
+            "value": 6.5
         },
         "boundingHexINF": {
             "level": 0,
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/BULK_TRANSMUTATION/435g-139c-37a-352i-eec091f6.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3446278995/435g-352i-139c-37a-7h-7w-4b-11r-37a-7h-7w-4b-L",
-    "dataPath": "TOURNAMENT_2025/BULK_TRANSMUTATION/BULK_TRANSMUTATION_435g-352i-139c-37a-7h-7w-4b-11r-37a-7h-7w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/BULK_TRANSMUTATION/425g-139c-36a-352i-e4d58b6b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/27733871/w3446278995/425g-352i-139c-36a-7h-6.5w-4b-11r-36a-7h-6.5w-4b-L",
+    "dataPath": "TOURNAMENT_2025/BULK_TRANSMUTATION/BULK_TRANSMUTATION_425g-352i-139c-36a-7h-6.5w-4b-11r-36a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-07T17:34:19.857387914Z"
 }
