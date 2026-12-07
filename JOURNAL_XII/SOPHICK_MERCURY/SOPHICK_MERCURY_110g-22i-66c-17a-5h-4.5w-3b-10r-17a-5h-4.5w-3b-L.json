@@ -1,0 +1,36 @@
+{
+    "puzzle": "SOPHICK_MERCURY",
+    "score": {
+        "cost": 110,
+        "instructions": 22,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 66,
+        "area": 17,
+        "height": 5,
+        "width": 4.5,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 0,
+            "value": 17.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SOPHICK_MERCURY/110g-66c-17a-22i-d25c1047.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c2a09884/P250/110g-22i-66c-17a-5h-4.5w-3b-10r-17a-5h-4.5w-3b-L",
+    "dataPath": "JOURNAL_XII/SOPHICK_MERCURY/SOPHICK_MERCURY_110g-22i-66c-17a-5h-4.5w-3b-10r-17a-5h-4.5w-3b-L.solution",
+    "lastModified": "2026-12-07T01:16:59.023122494Z"
+}
