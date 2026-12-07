@@ -6,19 +6,19 @@
         "overlap": false,
         "trackless": true,
         "cycles": 425,
-        "area": 131,
-        "height": 16,
+        "area": 130,
+        "height": 14,
         "width": 13.0,
         "boundingHex": 11,
         "looping": true,
         "rate": 70.0,
         "areaINF": {
             "level": 0,
-            "value": 131.0
+            "value": 130.0
         },
         "heightINF": {
             "level": 0,
-            "value": 16.0
+            "value": 14.0
         },
         "widthINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 11.0
         }
     },
-    "displayLink": "https://files.mors.technology/RIBBED_FLETCHING/180g-425c-131a-16i-T-3c9bd805.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/45c382f0/P273/180g-16i-425c-131a-16h-13w-11b-70r-131a-16h-13w-11b-TL",
-    "dataPath": "JOURNAL_CVIII_IV/RIBBED_FLETCHING/RIBBED_FLETCHING_180g-16i-425c-131a-16h-13w-11b-70r-131a-16h-13w-11b-TL.solution",
-    "lastModified": "2026-12-07T01:16:13.894236546Z"
+    "displayLink": "https://files.mors.technology/RIBBED_FLETCHING/180g-425c-130a-16i-T-381ccc9f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/aa4a7990/P273/180g-16i-425c-130a-14h-13w-11b-70r-130a-14h-13w-11b-TL",
+    "dataPath": "JOURNAL_CVIII_IV/RIBBED_FLETCHING/RIBBED_FLETCHING_180g-16i-425c-130a-14h-13w-11b-70r-130a-14h-13w-11b-TL.solution",
+    "lastModified": "2026-12-07T01:19:38.468419074Z"
 }
