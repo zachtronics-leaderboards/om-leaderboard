@@ -1,0 +1,24 @@
+{
+    "puzzle": "IMMORTAL_FILAMENT",
+    "score": {
+        "cost": 175,
+        "instructions": 238,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 98,
+        "area": 128,
+        "height": 10,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/IMMORTAL_FILAMENT/175g-98c-128a-238i-7ddc7c9b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/194f9d5d/w3728200326/175g-238i-98c-128a-10h",
+    "dataPath": "TOURNAMENT_2026/IMMORTAL_FILAMENT/IMMORTAL_FILAMENT_175g-238i-98c-128a-10h.solution",
+    "lastModified": "2026-12-07T05:39:24.520366173Z"
+}
