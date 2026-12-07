@@ -1,0 +1,24 @@
+{
+    "puzzle": "GOLDEN_THREAD",
+    "score": {
+        "cost": 490,
+        "instructions": 10,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 221,
+        "area": 589,
+        "height": 32,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/GOLDEN_THREAD/490g-221c-589a-10i-T-41f6acb0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c3ecf5e7/P037/490g-10i-221c-589a-32h-T",
+    "dataPath": "CHAPTER_4/GOLDEN_THREAD/GOLDEN_THREAD_490g-10i-221c-589a-32h-T.solution",
+    "lastModified": "2026-12-07T11:42:40.365606205Z"
+}
