@@ -5,13 +5,13 @@
         "instructions": 97,
         "overlap": false,
         "trackless": false,
-        "cycles": 585,
+        "cycles": 579,
         "area": 28,
         "height": 6,
         "width": 4.5,
         "boundingHex": 5,
         "looping": true,
-        "rate": 98.0,
+        "rate": 97.0,
         "areaINF": {
             "level": 0,
             "value": 28.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/CUPRITE/60g-585c-28a-97i-0dcce088.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P253/60g-97i-585c-28a-6h-4.5w-5b-98r-28a-6h-4.5w-5b-L",
-    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_60g-97i-585c-28a-6h-4.5w-5b-98r-28a-6h-4.5w-5b-L.solution"
+    "displayLink": "https://files.mors.technology/CUPRITE/60g-579c-28a-97i-5fa84d7b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/322d5016/P253/60g-97i-579c-28a-6h-4.5w-5b-97r-28a-6h-4.5w-5b-L",
+    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_60g-97i-579c-28a-6h-4.5w-5b-97r-28a-6h-4.5w-5b-L.solution",
+    "lastModified": "2026-12-07T17:29:28.385296393Z"
 }
