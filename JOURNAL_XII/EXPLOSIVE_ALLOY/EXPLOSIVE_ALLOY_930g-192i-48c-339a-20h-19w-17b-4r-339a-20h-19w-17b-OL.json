@@ -1,0 +1,36 @@
+{
+    "puzzle": "EXPLOSIVE_ALLOY",
+    "score": {
+        "cost": 930,
+        "instructions": 192,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 48,
+        "area": 339,
+        "height": 20,
+        "width": 19.0,
+        "boundingHex": 17,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 0,
+            "value": 339.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 20.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 19.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 17.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/EXPLOSIVE_ALLOY/930g-48c-339a-192i-O-e08f5da2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d33e29cb/P251/930g-192i-48c-339a-20h-19w-17b-4r-339a-20h-19w-17b-OL",
+    "dataPath": "JOURNAL_XII/EXPLOSIVE_ALLOY/EXPLOSIVE_ALLOY_930g-192i-48c-339a-20h-19w-17b-4r-339a-20h-19w-17b-OL.solution",
+    "lastModified": "2026-12-07T08:10:00.566158015Z"
+}
