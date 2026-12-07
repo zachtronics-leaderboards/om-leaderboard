@@ -2,16 +2,16 @@
     "puzzle": "ORANGE_VITRIOL",
     "score": {
         "cost": 60,
-        "instructions": 109,
+        "instructions": 108,
         "overlap": false,
         "trackless": true,
-        "cycles": 653,
+        "cycles": 647,
         "area": 43,
         "height": 7,
         "width": 7.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 109.0,
+        "rate": 108.0,
         "areaINF": {
             "level": 0,
             "value": 43.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/ORANGE_VITRIOL/60g-653c-43a-109i-T-fdcfcf56.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200375/60g-109i-653c-43a-7h-7w-5b-109r-43a-7h-7w-5b-TL",
-    "dataPath": "TOURNAMENT_2026/ORANGE_VITRIOL/ORANGE_VITRIOL_60g-109i-653c-43a-7h-7w-5b-109r-43a-7h-7w-5b-TL.solution"
+    "displayLink": "https://files.mors.technology/ORANGE_VITRIOL/60g-647c-43a-108i-T-730beebb.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/94f8e808/w3728200375/60g-108i-647c-43a-7h-7w-5b-108r-43a-7h-7w-5b-TL",
+    "dataPath": "TOURNAMENT_2026/ORANGE_VITRIOL/ORANGE_VITRIOL_60g-108i-647c-43a-7h-7w-5b-108r-43a-7h-7w-5b-TL.solution",
+    "lastModified": "2026-12-07T22:37:27.562809369Z"
 }
