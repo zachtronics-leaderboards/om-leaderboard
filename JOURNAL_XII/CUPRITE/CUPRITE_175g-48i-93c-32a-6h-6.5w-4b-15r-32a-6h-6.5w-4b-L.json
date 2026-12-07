@@ -1,8 +1,8 @@
 {
     "puzzle": "CUPRITE",
     "score": {
-        "cost": 180,
-        "instructions": 52,
+        "cost": 175,
+        "instructions": 48,
         "overlap": false,
         "trackless": false,
         "cycles": 93,
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/CUPRITE/180g-93c-32a-52i-08aedc37.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/6856180f/P253/180g-52i-93c-32a-6h-6.5w-4b-15r-32a-6h-6.5w-4b-L",
-    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_180g-52i-93c-32a-6h-6.5w-4b-15r-32a-6h-6.5w-4b-L.solution",
-    "lastModified": "2026-12-07T01:04:37.069856538Z"
+    "displayLink": "https://files.mors.technology/CUPRITE/175g-93c-32a-48i-0be50105.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2e1d5b60/P253/175g-48i-93c-32a-6h-6.5w-4b-15r-32a-6h-6.5w-4b-L",
+    "dataPath": "JOURNAL_XII/CUPRITE/CUPRITE_175g-48i-93c-32a-6h-6.5w-4b-15r-32a-6h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-07T08:04:13.184168872Z"
 }
