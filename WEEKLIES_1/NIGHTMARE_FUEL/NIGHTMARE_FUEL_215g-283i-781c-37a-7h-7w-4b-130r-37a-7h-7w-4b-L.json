@@ -2,16 +2,16 @@
     "puzzle": "NIGHTMARE_FUEL",
     "score": {
         "cost": 215,
-        "instructions": 287,
+        "instructions": 283,
         "overlap": false,
         "trackless": false,
-        "cycles": 793,
+        "cycles": 781,
         "area": 37,
         "height": 7,
         "width": 7.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 132.0,
+        "rate": 130.0,
         "areaINF": {
             "level": 0,
             "value": 37.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/NIGHTMARE_FUEL/215g-793c-37a-287i-c44c3744.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2829050875/215g-287i-793c-37a-7h-7w-4b-132r-37a-7h-7w-4b-L",
-    "dataPath": "WEEKLIES_1/NIGHTMARE_FUEL/NIGHTMARE_FUEL_215g-287i-793c-37a-7h-7w-4b-132r-37a-7h-7w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/NIGHTMARE_FUEL/215g-781c-37a-283i-900dbf21.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3a72e327/w2829050875/215g-283i-781c-37a-7h-7w-4b-130r-37a-7h-7w-4b-L",
+    "dataPath": "WEEKLIES_1/NIGHTMARE_FUEL/NIGHTMARE_FUEL_215g-283i-781c-37a-7h-7w-4b-130r-37a-7h-7w-4b-L.solution",
+    "lastModified": "2026-12-07T17:32:12.258187234Z"
 }
