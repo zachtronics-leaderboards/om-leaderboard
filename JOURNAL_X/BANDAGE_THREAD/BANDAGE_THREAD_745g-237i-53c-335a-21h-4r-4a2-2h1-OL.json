@@ -1,0 +1,30 @@
+{
+    "puzzle": "BANDAGE_THREAD",
+    "score": {
+        "cost": 745,
+        "instructions": 237,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 53,
+        "area": 335,
+        "height": 21,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/BANDAGE_THREAD/745g-53c-335a-237i-O-34679dd9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0b7589d8/P248/745g-237i-53c-335a-21h-4r-4a2-2h1-OL",
+    "dataPath": "JOURNAL_X/BANDAGE_THREAD/BANDAGE_THREAD_745g-237i-53c-335a-21h-4r-4a2-2h1-OL.solution",
+    "lastModified": "2026-12-07T08:08:40.074309579Z"
+}
