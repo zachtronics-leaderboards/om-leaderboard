@@ -5,13 +5,13 @@
         "instructions": 196,
         "overlap": false,
         "trackless": true,
-        "cycles": 451,
+        "cycles": 444,
         "area": 109,
         "height": 12,
         "width": 12.0,
         "boundingHex": 9,
         "looping": true,
-        "rate": 74.0,
+        "rate": 73.0,
         "areaINF": {
             "level": 0,
             "value": 109.0
@@ -29,7 +29,8 @@
             "value": 9.0
         }
     },
-    "displayLink": "https://files.mors.technology/BICRYSTAL_TRANSCEIVER/240g-451c-109a-196i-T-f86e2daf.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2946687073/240g-196i-451c-109a-12h-12w-9b-74r-109a-12h-12w-9b-TL",
-    "dataPath": "TOURNAMENT_2023/BICRYSTAL_TRANSCEIVER/BICRYSTAL_TRANSCEIVER_240g-196i-451c-109a-12h-12w-9b-74r-109a-12h-12w-9b-TL.solution"
+    "displayLink": "https://files.mors.technology/BICRYSTAL_TRANSCEIVER/240g-444c-109a-196i-T-f458726c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c60785f4/w2946687073/240g-196i-444c-109a-12h-12w-9b-73r-109a-12h-12w-9b-TL",
+    "dataPath": "TOURNAMENT_2023/BICRYSTAL_TRANSCEIVER/BICRYSTAL_TRANSCEIVER_240g-196i-444c-109a-12h-12w-9b-73r-109a-12h-12w-9b-TL.solution",
+    "lastModified": "2026-12-07T17:33:26.658251026Z"
 }
