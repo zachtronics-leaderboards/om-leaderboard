@@ -1,0 +1,36 @@
+{
+    "puzzle": "LUSTROUS_SYRUP",
+    "score": {
+        "cost": 80,
+        "instructions": 710,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 692,
+        "area": 26,
+        "height": 3,
+        "width": 6.5,
+        "boundingHex": 6,
+        "looping": true,
+        "rate": 118.34,
+        "areaINF": {
+            "level": 0,
+            "value": 26.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 6.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/CxPz6vHZ/840-Lustrous-Syrup-B-H3G-6T-80G-692C-26A-710I-8P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/15cbbcbc/w2868331650/80g-710i-692c-26a-3h-6.5w-6b-118.34r-26a-3h-6.5w-6b-TL",
+    "dataPath": "WEEKLIES_1/LUSTROUS_SYRUP/LUSTROUS_SYRUP_80g-710i-692c-26a-3h-6.5w-6b-118.34r-26a-3h-6.5w-6b-TL.solution",
+    "lastModified": "2026-12-08T07:55:24.694408093Z"
+}
