@@ -1,0 +1,36 @@
+{
+    "puzzle": "SEAL_SOLVENT",
+    "score": {
+        "cost": 70,
+        "instructions": 29,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 171,
+        "area": 12,
+        "height": 4,
+        "width": 3.5,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 29.0,
+        "areaINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SEAL_SOLVENT/70g-171c-12a-29i-O-7e0859d7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/295b7673/P026/70g-29i-171c-12a-4h-3.5w-3b-29r-12a-4h-3.5w-3b-OL",
+    "dataPath": "CHAPTER_3/SEAL_SOLVENT/SEAL_SOLVENT_70g-29i-171c-12a-4h-3.5w-3b-29r-12a-4h-3.5w-3b-OL.solution",
+    "lastModified": "2026-12-08T17:42:48.839560245Z"
+}
