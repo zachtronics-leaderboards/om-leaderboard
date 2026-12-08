@@ -1,0 +1,36 @@
+{
+    "puzzle": "BICRYSTAL_TRANSCEIVER",
+    "score": {
+        "cost": 70,
+        "instructions": 287,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1702,
+        "area": 65,
+        "height": 9,
+        "width": 8.5,
+        "boundingHex": 6,
+        "looping": true,
+        "rate": 287.0,
+        "areaINF": {
+            "level": 0,
+            "value": 65.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 6.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/tRxWnHdK/827-Bicrystal-B-FGR-70G-1702C-65A-287I-8P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/42be369e/w2946687073/70g-287i-1702c-65a-9h-8.5w-6b-287r-65a-9h-8.5w-6b-L",
+    "dataPath": "TOURNAMENT_2023/BICRYSTAL_TRANSCEIVER/BICRYSTAL_TRANSCEIVER_70g-287i-1702c-65a-9h-8.5w-6b-287r-65a-9h-8.5w-6b-L.solution",
+    "lastModified": "2026-12-08T07:54:45.663794296Z"
+}
