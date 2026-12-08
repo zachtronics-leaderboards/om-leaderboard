@@ -1,0 +1,36 @@
+{
+    "puzzle": "AIRSHIP_FUEL",
+    "score": {
+        "cost": 40,
+        "instructions": 31,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 183,
+        "area": 12,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 31.0,
+        "areaINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/AIRSHIP_FUEL/40g-183c-12a-31i-OT-b40284f0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0a5cc39a/P008/40g-31i-183c-12a-4h-4w-3b-31r-12a-4h-4w-3b-OTL",
+    "dataPath": "CHAPTER_1/AIRSHIP_FUEL/AIRSHIP_FUEL_40g-31i-183c-12a-4h-4w-3b-31r-12a-4h-4w-3b-OTL.solution",
+    "lastModified": "2026-12-08T14:58:53.328073825Z"
+}
