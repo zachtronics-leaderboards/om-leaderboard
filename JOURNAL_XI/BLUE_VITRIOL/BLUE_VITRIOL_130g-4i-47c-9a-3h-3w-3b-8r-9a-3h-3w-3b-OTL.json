@@ -2,7 +2,7 @@
     "puzzle": "BLUE_VITRIOL",
     "score": {
         "cost": 130,
-        "instructions": 12,
+        "instructions": 4,
         "overlap": true,
         "trackless": true,
         "cycles": 47,
@@ -29,7 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/BLUE_VITRIOL/130g-47c-9a-12i-O-T-fa6c3605.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P241/130g-12i-47c-9a-3h-3w-3b-8r-9a-3h-3w-3b-OTL",
-    "dataPath": "JOURNAL_XI/BLUE_VITRIOL/BLUE_VITRIOL_130g-12i-47c-9a-3h-3w-3b-8r-9a-3h-3w-3b-OTL.solution"
+    "displayLink": "https://files.mors.technology/BLUE_VITRIOL/130g-47c-9a-4i-OT-ad8c1ba4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1247f591/P241/130g-4i-47c-9a-3h-3w-3b-8r-9a-3h-3w-3b-OTL",
+    "dataPath": "JOURNAL_XI/BLUE_VITRIOL/BLUE_VITRIOL_130g-4i-47c-9a-3h-3w-3b-8r-9a-3h-3w-3b-OTL.solution",
+    "lastModified": "2026-12-08T06:43:48.509190416Z"
 }
