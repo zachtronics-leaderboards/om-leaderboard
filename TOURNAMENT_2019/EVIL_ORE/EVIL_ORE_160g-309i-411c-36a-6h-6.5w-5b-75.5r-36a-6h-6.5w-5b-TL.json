@@ -2,7 +2,7 @@
     "puzzle": "EVIL_ORE",
     "score": {
         "cost": 160,
-        "instructions": 308,
+        "instructions": 309,
         "overlap": false,
         "trackless": true,
         "cycles": 411,
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/EVIL_ORE/160g-411c-36a-308i-T-21dea7a5.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/94ee7c08/w1698788220/160g-308i-411c-36a-6h-6.5w-5b-75.5r-36a-6h-6.5w-5b-TL",
-    "dataPath": "TOURNAMENT_2019/EVIL_ORE/EVIL_ORE_160g-308i-411c-36a-6h-6.5w-5b-75.5r-36a-6h-6.5w-5b-TL.solution",
-    "lastModified": "2026-12-08T04:34:10.833910580Z"
+    "displayLink": "https://files.mors.technology/EVIL_ORE/160g-411c-36a-309i-T-c57a2fce.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0d7009c6/w1698788220/160g-309i-411c-36a-6h-6.5w-5b-75.5r-36a-6h-6.5w-5b-TL",
+    "dataPath": "TOURNAMENT_2019/EVIL_ORE/EVIL_ORE_160g-309i-411c-36a-6h-6.5w-5b-75.5r-36a-6h-6.5w-5b-TL.solution",
+    "lastModified": "2026-12-07T17:29:45.292668206Z"
 }

@@ -1,0 +1,36 @@
+{
+    "puzzle": "BICRYSTAL_TRANSCEIVER",
+    "score": {
+        "cost": 110,
+        "instructions": 526,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 3153,
+        "area": 24,
+        "height": 6,
+        "width": 5.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 526.0,
+        "areaINF": {
+            "level": 0,
+            "value": 24.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/BICRYSTAL_TRANSCEIVER/110g-3153c-24a-526i-20007cb4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/97853e81/w2946687073/110g-526i-3153c-24a-6h-5.5w-4b-526r-24a-6h-5.5w-4b-L",
+    "dataPath": "TOURNAMENT_2023/BICRYSTAL_TRANSCEIVER/BICRYSTAL_TRANSCEIVER_110g-526i-3153c-24a-6h-5.5w-4b-526r-24a-6h-5.5w-4b-L.solution",
+    "lastModified": "2026-12-07T17:32:48.769249351Z"
+}
