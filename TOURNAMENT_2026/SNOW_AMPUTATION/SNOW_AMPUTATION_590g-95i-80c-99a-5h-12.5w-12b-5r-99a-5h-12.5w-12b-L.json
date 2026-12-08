@@ -5,7 +5,7 @@
         "instructions": 95,
         "overlap": false,
         "trackless": false,
-        "cycles": 81,
+        "cycles": 80,
         "area": 99,
         "height": 5,
         "width": 12.5,
@@ -29,8 +29,8 @@
             "value": 12.0
         }
     },
-    "displayLink": "https://files.mors.technology/SNOW_AMPUTATION/590g-81c-99a-95i-9d62b840.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/64a0f04a/w3728198961/590g-95i-81c-99a-5h-12.5w-12b-5r-99a-5h-12.5w-12b-L",
-    "dataPath": "TOURNAMENT_2026/SNOW_AMPUTATION/SNOW_AMPUTATION_590g-95i-81c-99a-5h-12.5w-12b-5r-99a-5h-12.5w-12b-L.solution",
-    "lastModified": "2026-12-08T08:54:00.797494111Z"
+    "displayLink": "https://files.mors.technology/SNOW_AMPUTATION/590g-80c-99a-95i-6f5ad697.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/78300480/w3728198961/590g-95i-80c-99a-5h-12.5w-12b-5r-99a-5h-12.5w-12b-L",
+    "dataPath": "TOURNAMENT_2026/SNOW_AMPUTATION/SNOW_AMPUTATION_590g-95i-80c-99a-5h-12.5w-12b-5r-99a-5h-12.5w-12b-L.solution",
+    "lastModified": "2026-12-08T08:54:37.901589362Z"
 }
