@@ -1,0 +1,24 @@
+{
+    "puzzle": "HIGH_EXPLOSIVE",
+    "score": {
+        "cost": 140,
+        "instructions": 477,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 156,
+        "area": 47,
+        "height": 7,
+        "width": 5.5,
+        "boundingHex": 7,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/HIGH_EXPLOSIVE/140g-156c-47a-477i-T-34ff1d5d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c8add5aa/P271/140g-477i-156c-47a-7h-5.5w-7b-T",
+    "dataPath": "JOURNAL_CVIII_IV/HIGH_EXPLOSIVE/HIGH_EXPLOSIVE_140g-477i-156c-47a-7h-5.5w-7b-T.solution",
+    "lastModified": "2026-12-08T05:27:57.878193508Z"
+}
