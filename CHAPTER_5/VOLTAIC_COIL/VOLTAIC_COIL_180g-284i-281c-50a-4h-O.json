@@ -2,10 +2,10 @@
     "puzzle": "VOLTAIC_COIL",
     "score": {
         "cost": 180,
-        "instructions": 324,
+        "instructions": 284,
         "overlap": true,
         "trackless": false,
-        "cycles": 312,
+        "cycles": 281,
         "area": 50,
         "height": 4,
         "width": null,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/Voltaic-Coil-180g-312c-50a-324i-4h-8.5w-O-9edae4.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P039/180g-324i-312c-50a-4h-O",
-    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_180g-324i-312c-50a-4h-O.solution"
+    "displayLink": "https://files.mors.technology/VOLTAIC_COIL/180g-281c-50a-284i-O-ac14ee53.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b84d59cd/P039/180g-284i-281c-50a-4h-O",
+    "dataPath": "CHAPTER_5/VOLTAIC_COIL/VOLTAIC_COIL_180g-284i-281c-50a-4h-O.solution",
+    "lastModified": "2026-12-08T11:14:14.095989285Z"
 }
