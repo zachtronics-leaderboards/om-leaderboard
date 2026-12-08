@@ -2,16 +2,16 @@
     "puzzle": "PURIFIED_GOLD",
     "score": {
         "cost": 70,
-        "instructions": 260,
+        "instructions": 183,
         "overlap": true,
-        "trackless": false,
-        "cycles": 1559,
+        "trackless": true,
+        "cycles": 1098,
         "area": 8,
         "height": 3,
         "width": 3.0,
         "boundingHex": 3,
         "looping": true,
-        "rate": 260.0,
+        "rate": 183.0,
         "areaINF": {
             "level": 0,
             "value": 8.0
@@ -29,7 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/Purified-Gold-70g-1559c-8a-260i-3h-3w-260r-O-827378.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P036/70g-260i-1559c-8a-3h-3w-3b-260r-8a-3h-3w-3b-OL",
-    "dataPath": "CHAPTER_4/PURIFIED_GOLD/PURIFIED_GOLD_70g-260i-1559c-8a-3h-3w-3b-260r-8a-3h-3w-3b-OL.solution"
+    "displayLink": "https://files.mors.technology/PURIFIED_GOLD/70g-1098c-8a-183i-OT-72c139cb.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/821a8c23/P036/70g-183i-1098c-8a-3h-3w-3b-183r-8a-3h-3w-3b-OTL",
+    "dataPath": "CHAPTER_4/PURIFIED_GOLD/PURIFIED_GOLD_70g-183i-1098c-8a-3h-3w-3b-183r-8a-3h-3w-3b-OTL.solution",
+    "lastModified": "2026-12-08T04:27:57.464214467Z"
 }
