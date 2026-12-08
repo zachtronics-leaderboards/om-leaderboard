@@ -1,0 +1,36 @@
+{
+    "puzzle": "BEAUTY_SALVE",
+    "score": {
+        "cost": 1500,
+        "instructions": 374,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 35,
+        "area": 727,
+        "height": 33,
+        "width": 30.5,
+        "boundingHex": 20,
+        "looping": true,
+        "rate": 1.0,
+        "areaINF": {
+            "level": 1,
+            "value": 1.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 38.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 0.08333333333333333
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 0.08333333333333333
+        }
+    },
+    "displayLink": "https://i.postimg.cc/VsVZm1s8/OVERLAP-652-Beauty-Salve-B-RX-1500G-35o-727A-374I-90P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/2b8989dd/P246/1500g-374i-35c-727a-33h-30.5w-20b-1r-1a1-38h-0.083w1-0.083b1-OL",
+    "dataPath": "JOURNAL_X/BEAUTY_SALVE/BEAUTY_SALVE_1500g-374i-35c-727a-33h-30.5w-20b-1r-1a1-38h-0.083w1-0.083b1-OL.solution",
+    "lastModified": "2026-12-08T07:58:05.269611819Z"
+}
