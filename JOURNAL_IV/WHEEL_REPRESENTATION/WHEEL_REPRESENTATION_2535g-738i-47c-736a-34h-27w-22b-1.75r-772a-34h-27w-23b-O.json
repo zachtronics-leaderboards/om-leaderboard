@@ -1,0 +1,36 @@
+{
+    "puzzle": "WHEEL_REPRESENTATION",
+    "score": {
+        "cost": 2535,
+        "instructions": 738,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 47,
+        "area": 736,
+        "height": 34,
+        "width": 27.0,
+        "boundingHex": 22,
+        "looping": false,
+        "rate": 1.75,
+        "areaINF": {
+            "level": 0,
+            "value": 772.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 34.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 27.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 23.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/WHEEL_REPRESENTATION/2535g-47c-736a-738i-O-08b95215.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ac2b0c7b/P070/2535g-738i-47c-736a-34h-27w-22b-1.75r-772a-34h-27w-23b-O",
+    "dataPath": "JOURNAL_IV/WHEEL_REPRESENTATION/WHEEL_REPRESENTATION_2535g-738i-47c-736a-34h-27w-22b-1.75r-772a-34h-27w-23b-O.solution",
+    "lastModified": "2026-12-08T19:58:58.869861209Z"
+}
