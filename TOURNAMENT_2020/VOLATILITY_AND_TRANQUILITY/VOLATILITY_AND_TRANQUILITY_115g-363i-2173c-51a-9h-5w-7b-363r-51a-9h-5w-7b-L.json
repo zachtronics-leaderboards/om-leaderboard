@@ -2,16 +2,16 @@
     "puzzle": "VOLATILITY_AND_TRANQUILITY",
     "score": {
         "cost": 115,
-        "instructions": 364,
+        "instructions": 363,
         "overlap": false,
         "trackless": false,
-        "cycles": 2179,
+        "cycles": 2173,
         "area": 51,
         "height": 9,
         "width": 5.0,
         "boundingHex": 7,
         "looping": true,
-        "rate": 364.0,
+        "rate": 363.0,
         "areaINF": {
             "level": 0,
             "value": 51.0
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/VOLATILITY_AND_TRANQUILITY/115g-2179c-51a-364i-9ead0e25.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/63933b1b/w2501727977/115g-364i-2179c-51a-9h-5w-7b-364r-51a-9h-5w-7b-L",
-    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_115g-364i-2179c-51a-9h-5w-7b-364r-51a-9h-5w-7b-L.solution",
-    "lastModified": "2026-12-07T17:30:34.064974583Z"
+    "displayLink": "https://i.postimg.cc/nr2H9z3q/944-20W4-Volatility-And-Tranquility-B-W5G-115G-2173C-51A-363I-23P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/a127c28b/w2501727977/115g-363i-2173c-51a-9h-5w-7b-363r-51a-9h-5w-7b-L",
+    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_115g-363i-2173c-51a-9h-5w-7b-363r-51a-9h-5w-7b-L.solution",
+    "lastModified": "2026-12-08T07:56:44.561760012Z"
 }
