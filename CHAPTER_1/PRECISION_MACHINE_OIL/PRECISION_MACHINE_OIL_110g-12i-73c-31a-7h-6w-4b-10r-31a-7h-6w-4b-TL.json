@@ -1,11 +1,11 @@
 {
     "puzzle": "PRECISION_MACHINE_OIL",
     "score": {
-        "cost": 120,
+        "cost": 110,
         "instructions": 12,
         "overlap": false,
         "trackless": true,
-        "cycles": 76,
+        "cycles": 73,
         "area": 31,
         "height": 7,
         "width": 6.0,
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/PRECISION_MACHINE_OIL/120g-76c-31a-12i-T-94520227.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/778692e2/P012/120g-12i-76c-31a-7h-6w-4b-10r-31a-7h-6w-4b-TL",
-    "dataPath": "CHAPTER_1/PRECISION_MACHINE_OIL/PRECISION_MACHINE_OIL_120g-12i-76c-31a-7h-6w-4b-10r-31a-7h-6w-4b-TL.solution",
-    "lastModified": "2026-12-08T23:40:11.951817065Z"
+    "displayLink": "https://files.mors.technology/PRECISION_MACHINE_OIL/110g-73c-31a-12i-T-73aca4a3.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ee0b6844/P012/110g-12i-73c-31a-7h-6w-4b-10r-31a-7h-6w-4b-TL",
+    "dataPath": "CHAPTER_1/PRECISION_MACHINE_OIL/PRECISION_MACHINE_OIL_110g-12i-73c-31a-7h-6w-4b-10r-31a-7h-6w-4b-TL.solution",
+    "lastModified": "2026-12-09T00:11:30.909736397Z"
 }
