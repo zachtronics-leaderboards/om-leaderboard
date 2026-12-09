@@ -1,0 +1,36 @@
+{
+    "puzzle": "LUMINOUS_VAPOR",
+    "score": {
+        "cost": 1315,
+        "instructions": 189,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 52,
+        "area": 408,
+        "height": 24,
+        "width": 20.0,
+        "boundingHex": 15,
+        "looping": true,
+        "rate": 1.0,
+        "areaINF": {
+            "level": 0,
+            "value": 408.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 24.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 20.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 15.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/sgCLdF7K/OVERLAP-651-Luminous-Vapor-B-RG-1315G-52o-408A-189I-93P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/15cb208d/P247/1315g-189i-52c-408a-24h-20w-15b-1r-408a-24h-20w-15b-OL",
+    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_1315g-189i-52c-408a-24h-20w-15b-1r-408a-24h-20w-15b-OL.solution",
+    "lastModified": "2026-12-09T08:08:13.121093446Z"
+}
