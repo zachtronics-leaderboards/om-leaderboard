@@ -1,0 +1,36 @@
+{
+    "puzzle": "BLUE_VITRIOL",
+    "score": {
+        "cost": 1580,
+        "instructions": 347,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 42,
+        "area": 524,
+        "height": 31,
+        "width": 27.5,
+        "boundingHex": 18,
+        "looping": false,
+        "rate": 2.0,
+        "areaINF": {
+            "level": 0,
+            "value": 524.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 31.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 27.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 18.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/qBnYmMCq/OVERLAP-659-Blue-Vitriol-B-RX-1580G-42o-524A-347I-107P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/29fb3d32/P241/1580g-347i-42c-524a-31h-27.5w-18b-2r-524a-31h-27.5w-18b-O",
+    "dataPath": "JOURNAL_XI/BLUE_VITRIOL/BLUE_VITRIOL_1580g-347i-42c-524a-31h-27.5w-18b-2r-524a-31h-27.5w-18b-O.solution",
+    "lastModified": "2026-12-09T08:10:13.558738644Z"
+}
