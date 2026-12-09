@@ -1,0 +1,24 @@
+{
+    "puzzle": "LAPIDARY_SAW",
+    "score": {
+        "cost": 500,
+        "instructions": 26,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 63,
+        "area": 367,
+        "height": 24,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/LAPIDARY_SAW/500g-63c-367a-26i-OT-07c9b745.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7df571b2/P278/500g-26i-63c-367a-24h-OT",
+    "dataPath": "JOURNAL_CVIII_V/LAPIDARY_SAW/LAPIDARY_SAW_500g-26i-63c-367a-24h-OT.solution",
+    "lastModified": "2026-12-09T14:30:57.609025138Z"
+}
