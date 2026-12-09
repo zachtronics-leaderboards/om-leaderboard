@@ -1,0 +1,36 @@
+{
+    "puzzle": "STABILIZED_WATER",
+    "score": {
+        "cost": 220,
+        "instructions": 36,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 24,
+        "area": 22,
+        "height": 6,
+        "width": 2.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 2.5,
+        "areaINF": {
+            "level": 0,
+            "value": 22.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 2.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/STABILIZED_WATER/220g-24c-22a-36i-edc2cb1d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/37c5d5d0/P007/220g-36i-24c-22a-6h-2.5w-7b-2.5r-22a-6h-2.5w-7b-L",
+    "dataPath": "CHAPTER_1/STABILIZED_WATER/STABILIZED_WATER_220g-36i-24c-22a-6h-2.5w-7b-2.5r-22a-6h-2.5w-7b-L.solution",
+    "lastModified": "2026-12-09T03:46:23.365112645Z"
+}
