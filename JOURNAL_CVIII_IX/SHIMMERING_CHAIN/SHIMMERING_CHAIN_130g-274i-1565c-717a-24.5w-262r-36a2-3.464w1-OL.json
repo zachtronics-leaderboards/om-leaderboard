@@ -1,0 +1,30 @@
+{
+    "puzzle": "SHIMMERING_CHAIN",
+    "score": {
+        "cost": 130,
+        "instructions": 274,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1565,
+        "area": 717,
+        "height": null,
+        "width": 24.5,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 262.0,
+        "areaINF": {
+            "level": 2,
+            "value": 36.0
+        },
+        "heightINF": null,
+        "widthINF": {
+            "level": 1,
+            "value": 3.4641016151377544
+        },
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SHIMMERING_CHAIN/130g-1565c-717a-274i-O-380a6156.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8b71ffe2/P295/130g-274i-1565c-717a-24.5w-262r-36a2-3.464w1-OL",
+    "dataPath": "JOURNAL_CVIII_IX/SHIMMERING_CHAIN/SHIMMERING_CHAIN_130g-274i-1565c-717a-24.5w-262r-36a2-3.464w1-OL.solution",
+    "lastModified": "2026-12-09T18:18:23.914505726Z"
+}
