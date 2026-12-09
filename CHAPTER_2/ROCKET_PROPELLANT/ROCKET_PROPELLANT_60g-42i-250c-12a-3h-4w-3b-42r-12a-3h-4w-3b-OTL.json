@@ -1,0 +1,36 @@
+{
+    "puzzle": "ROCKET_PROPELLANT",
+    "score": {
+        "cost": 60,
+        "instructions": 42,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 250,
+        "area": 12,
+        "height": 3,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 42.0,
+        "areaINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ROCKET_PROPELLANT/60g-250c-12a-42i-OT-abb00c21.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c4c88540/P019/60g-42i-250c-12a-3h-4w-3b-42r-12a-3h-4w-3b-OTL",
+    "dataPath": "CHAPTER_2/ROCKET_PROPELLANT/ROCKET_PROPELLANT_60g-42i-250c-12a-3h-4w-3b-42r-12a-3h-4w-3b-OTL.solution",
+    "lastModified": "2026-12-09T20:07:08.158720597Z"
+}
