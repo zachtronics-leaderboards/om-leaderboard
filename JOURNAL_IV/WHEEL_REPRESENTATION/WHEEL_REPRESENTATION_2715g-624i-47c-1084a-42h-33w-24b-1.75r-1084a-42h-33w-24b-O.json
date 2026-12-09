@@ -1,0 +1,36 @@
+{
+    "puzzle": "WHEEL_REPRESENTATION",
+    "score": {
+        "cost": 2715,
+        "instructions": 624,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 47,
+        "area": 1084,
+        "height": 42,
+        "width": 33.0,
+        "boundingHex": 24,
+        "looping": false,
+        "rate": 1.75,
+        "areaINF": {
+            "level": 0,
+            "value": 1084.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 42.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 33.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 24.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/0Q5QVHcX/OVERLAP-742-Wheel-Representation-B-RX-2715G-47o-1084A-624I-225P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/70dc0ee2/P070/2715g-624i-47c-1084a-42h-33w-24b-1.75r-1084a-42h-33w-24b-O",
+    "dataPath": "JOURNAL_IV/WHEEL_REPRESENTATION/WHEEL_REPRESENTATION_2715g-624i-47c-1084a-42h-33w-24b-1.75r-1084a-42h-33w-24b-O.solution",
+    "lastModified": "2026-12-09T08:11:07.296514751Z"
+}
