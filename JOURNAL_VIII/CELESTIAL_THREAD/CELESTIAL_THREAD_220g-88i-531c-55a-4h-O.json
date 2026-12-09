@@ -1,0 +1,25 @@
+{
+    "puzzle": "CELESTIAL_THREAD",
+    "score": {
+        "cost": 220,
+        "instructions": 88,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 531,
+        "area": 55,
+        "height": 4,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/CELESTIAL_THREAD/220g-531c-55a-88i-O-b741f873.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/03e4d024/P101/220g-88i-531c-55a-4h-O",
+    "dataPath": "JOURNAL_VIII/CELESTIAL_THREAD/CELESTIAL_THREAD_220g-88i-531c-55a-4h-O.solution",
+    "lastModified": "2026-12-09T16:15:50.162836837Z",
+    "comment": "This is my first attempt at celestial thread OA. This is so horribly unoptimised it brought me pain. But it is what it is"
+}
