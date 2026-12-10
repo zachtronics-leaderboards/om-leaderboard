@@ -1,0 +1,24 @@
+{
+    "puzzle": "CELESTIAL_THREAD",
+    "score": {
+        "cost": 240,
+        "instructions": 79,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 479,
+        "area": 51,
+        "height": 4,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/s21hfp6L/OVERLAP-782-Celestial-Thread-B-AC-1T-NL-240G-479o-51A-79I-21P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/612646eb/P101/240g-79i-479c-51a-4h-O",
+    "dataPath": "JOURNAL_VIII/CELESTIAL_THREAD/CELESTIAL_THREAD_240g-79i-479c-51a-4h-O.solution",
+    "lastModified": "2026-12-10T09:33:12.692387216Z"
+}
