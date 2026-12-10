@@ -5,13 +5,13 @@
         "instructions": 21,
         "overlap": false,
         "trackless": true,
-        "cycles": 657,
+        "cycles": 564,
         "area": 137,
         "height": 14,
         "width": 12.0,
         "boundingHex": 9,
         "looping": true,
-        "rate": 108.0,
+        "rate": 90.0,
         "areaINF": {
             "level": 0,
             "value": 137.0
@@ -29,8 +29,8 @@
             "value": 9.0
         }
     },
-    "displayLink": "https://files.mors.technology/CURIOUS_LIPSTICK/390g-657c-137a-21i-T-dfa526de.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/fe1dc912/P041/390g-21i-657c-137a-14h-12w-9b-108r-137a-14h-12w-9b-TL",
-    "dataPath": "CHAPTER_5/CURIOUS_LIPSTICK/CURIOUS_LIPSTICK_390g-21i-657c-137a-14h-12w-9b-108r-137a-14h-12w-9b-TL.solution",
-    "lastModified": "2026-12-10T06:46:29.127640331Z"
+    "displayLink": "https://files.mors.technology/CURIOUS_LIPSTICK/390g-564c-137a-21i-T-88a9a2f6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5834e3bd/P041/390g-21i-564c-137a-14h-12w-9b-90r-137a-14h-12w-9b-TL",
+    "dataPath": "CHAPTER_5/CURIOUS_LIPSTICK/CURIOUS_LIPSTICK_390g-21i-564c-137a-14h-12w-9b-90r-137a-14h-12w-9b-TL.solution",
+    "lastModified": "2026-12-10T07:04:56.397242547Z"
 }
