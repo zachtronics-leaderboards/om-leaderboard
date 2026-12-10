@@ -1,0 +1,36 @@
+{
+    "puzzle": "SNOW_AMPUTATION",
+    "score": {
+        "cost": 745,
+        "instructions": 210,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 73,
+        "area": 99,
+        "height": 5,
+        "width": 13.0,
+        "boundingHex": 12,
+        "looping": false,
+        "rate": 4.5,
+        "areaINF": {
+            "level": 0,
+            "value": 99.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 12.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/hGnLSzFZ/880-Snow-Amputation-B-H5C-2T-745G-73C-99A-210I-38P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/62dbcf4f/w3728198961/745g-210i-73c-99a-5h-13w-12b-4.5r-99a-5h-13w-12b",
+    "dataPath": "TOURNAMENT_2026/SNOW_AMPUTATION/SNOW_AMPUTATION_745g-210i-73c-99a-5h-13w-12b-4.5r-99a-5h-13w-12b.solution",
+    "lastModified": "2026-12-10T09:29:05.028183803Z"
+}
