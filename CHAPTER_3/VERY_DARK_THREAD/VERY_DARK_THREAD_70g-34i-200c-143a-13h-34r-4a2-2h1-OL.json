@@ -1,0 +1,30 @@
+{
+    "puzzle": "VERY_DARK_THREAD",
+    "score": {
+        "cost": 70,
+        "instructions": 34,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 200,
+        "area": 143,
+        "height": 13,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 34.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/VERY_DARK_THREAD/70g-200c-143a-34i-O-b6bba51d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5fe9f15e/P029/70g-34i-200c-143a-13h-34r-4a2-2h1-OL",
+    "dataPath": "CHAPTER_3/VERY_DARK_THREAD/VERY_DARK_THREAD_70g-34i-200c-143a-13h-34r-4a2-2h1-OL.solution",
+    "lastModified": "2026-12-10T22:33:50.364388752Z"
+}
