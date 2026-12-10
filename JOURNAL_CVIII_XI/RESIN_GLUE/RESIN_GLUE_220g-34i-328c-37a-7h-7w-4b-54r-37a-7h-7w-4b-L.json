@@ -1,17 +1,17 @@
 {
     "puzzle": "RESIN_GLUE",
     "score": {
-        "cost": 225,
-        "instructions": 36,
+        "cost": 220,
+        "instructions": 34,
         "overlap": false,
         "trackless": false,
-        "cycles": 414,
+        "cycles": 328,
         "area": 37,
         "height": 7,
         "width": 7.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 69.0,
+        "rate": 54.0,
         "areaINF": {
             "level": 0,
             "value": 37.0
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/RESIN_GLUE/225g-414c-37a-36i-c1b5c439.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/888b7d36/P309/225g-36i-414c-37a-7h-7w-4b-69r-37a-7h-7w-4b-L",
-    "dataPath": "JOURNAL_CVIII_XI/RESIN_GLUE/RESIN_GLUE_225g-36i-414c-37a-7h-7w-4b-69r-37a-7h-7w-4b-L.solution",
-    "lastModified": "2026-12-10T09:06:10.531243815Z"
+    "displayLink": "https://files.mors.technology/RESIN_GLUE/220g-328c-37a-34i-256156aa.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c44068b4/P309/220g-34i-328c-37a-7h-7w-4b-54r-37a-7h-7w-4b-L",
+    "dataPath": "JOURNAL_CVIII_XI/RESIN_GLUE/RESIN_GLUE_220g-34i-328c-37a-7h-7w-4b-54r-37a-7h-7w-4b-L.solution",
+    "lastModified": "2026-12-10T09:22:43.721058926Z"
 }
