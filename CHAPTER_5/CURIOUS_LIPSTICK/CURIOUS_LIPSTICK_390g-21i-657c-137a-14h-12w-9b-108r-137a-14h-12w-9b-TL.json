@@ -1,0 +1,36 @@
+{
+    "puzzle": "CURIOUS_LIPSTICK",
+    "score": {
+        "cost": 390,
+        "instructions": 21,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 657,
+        "area": 137,
+        "height": 14,
+        "width": 12.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 108.0,
+        "areaINF": {
+            "level": 0,
+            "value": 137.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/CURIOUS_LIPSTICK/390g-657c-137a-21i-T-dfa526de.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/fe1dc912/P041/390g-21i-657c-137a-14h-12w-9b-108r-137a-14h-12w-9b-TL",
+    "dataPath": "CHAPTER_5/CURIOUS_LIPSTICK/CURIOUS_LIPSTICK_390g-21i-657c-137a-14h-12w-9b-108r-137a-14h-12w-9b-TL.solution",
+    "lastModified": "2026-12-10T06:46:29.127640331Z"
+}
