@@ -1,0 +1,36 @@
+{
+    "puzzle": "BREATHABLE_FLUID",
+    "score": {
+        "cost": 325,
+        "instructions": 87,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 77,
+        "area": 96,
+        "height": 10,
+        "width": 9.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 12.0,
+        "areaINF": {
+            "level": 0,
+            "value": 96.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/BREATHABLE_FLUID/325g-77c-96a-87i-O-53900fc1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/dbaeaa9b/w3303849741/325g-87i-77c-96a-10h-9w-8b-12r-96a-10h-9w-8b-OL",
+    "dataPath": "WEEKLIES_2/BREATHABLE_FLUID/BREATHABLE_FLUID_325g-87i-77c-96a-10h-9w-8b-12r-96a-10h-9w-8b-OL.solution",
+    "lastModified": "2026-12-10T06:06:14.804118454Z"
+}
