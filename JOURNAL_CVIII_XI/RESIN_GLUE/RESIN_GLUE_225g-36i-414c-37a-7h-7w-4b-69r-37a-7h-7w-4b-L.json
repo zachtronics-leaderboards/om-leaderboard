@@ -2,7 +2,7 @@
     "puzzle": "RESIN_GLUE",
     "score": {
         "cost": 225,
-        "instructions": 38,
+        "instructions": 36,
         "overlap": false,
         "trackless": false,
         "cycles": 414,
@@ -29,9 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/RESIN_GLUE/225g-414c-37a-38i-c6e20f32.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/09f53fd7/P309/225g-38i-414c-37a-7h-7w-4b-69r-37a-7h-7w-4b-L",
-    "dataPath": "JOURNAL_CVIII_XI/RESIN_GLUE/RESIN_GLUE_225g-38i-414c-37a-7h-7w-4b-69r-37a-7h-7w-4b-L.solution",
-    "lastModified": "2026-12-10T08:54:57.174153314Z",
-    "comment": "after a solid week this is my attempt at a resin glue bi and i dont doubt for a second someone who knew what they were doing could do better. but im proud genuinely"
+    "displayLink": "https://files.mors.technology/RESIN_GLUE/225g-414c-37a-36i-c1b5c439.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/888b7d36/P309/225g-36i-414c-37a-7h-7w-4b-69r-37a-7h-7w-4b-L",
+    "dataPath": "JOURNAL_CVIII_XI/RESIN_GLUE/RESIN_GLUE_225g-36i-414c-37a-7h-7w-4b-69r-37a-7h-7w-4b-L.solution",
+    "lastModified": "2026-12-10T09:06:10.531243815Z"
 }
