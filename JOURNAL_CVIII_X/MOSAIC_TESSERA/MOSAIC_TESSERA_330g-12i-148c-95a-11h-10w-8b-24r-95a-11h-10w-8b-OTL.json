@@ -1,0 +1,36 @@
+{
+    "puzzle": "MOSAIC_TESSERA",
+    "score": {
+        "cost": 330,
+        "instructions": 12,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 148,
+        "area": 95,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 24.0,
+        "areaINF": {
+            "level": 0,
+            "value": 95.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MOSAIC_TESSERA/330g-148c-95a-12i-OT-d299a297.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6247e257/P304/330g-12i-148c-95a-11h-10w-8b-24r-95a-11h-10w-8b-OTL",
+    "dataPath": "JOURNAL_CVIII_X/MOSAIC_TESSERA/MOSAIC_TESSERA_330g-12i-148c-95a-11h-10w-8b-24r-95a-11h-10w-8b-OTL.solution",
+    "lastModified": "2026-12-10T12:59:27.907011939Z"
+}
