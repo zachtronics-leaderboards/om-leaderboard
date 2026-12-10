@@ -2,16 +2,16 @@
     "puzzle": "ABLATIVE_CRYSTAL",
     "score": {
         "cost": 110,
-        "instructions": 455,
+        "instructions": 396,
         "overlap": false,
         "trackless": false,
-        "cycles": 2726,
+        "cycles": 2372,
         "area": 45,
         "height": 8,
         "width": 4.5,
         "boundingHex": 7,
         "looping": true,
-        "rate": 455.0,
+        "rate": 396.0,
         "areaINF": {
             "level": 0,
             "value": 45.0
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/ABLATIVE_CRYSTAL/110g-2726c-45a-455i-8bed1fdd.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/4f074072/P068/110g-455i-2726c-45a-8h-4.5w-7b-455r-45a-8h-4.5w-7b-L",
-    "dataPath": "JOURNAL_III/ABLATIVE_CRYSTAL/ABLATIVE_CRYSTAL_110g-455i-2726c-45a-8h-4.5w-7b-455r-45a-8h-4.5w-7b-L.solution",
-    "lastModified": "2026-12-08T04:25:54.356253630Z"
+    "displayLink": "https://i.postimg.cc/Wb96wbkv/735-Ablative-Crystal-B-W4-5G-110G-2372C-45A-396I-15P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/4017c0f0/P068/110g-396i-2372c-45a-8h-4.5w-7b-396r-45a-8h-4.5w-7b-L",
+    "dataPath": "JOURNAL_III/ABLATIVE_CRYSTAL/ABLATIVE_CRYSTAL_110g-396i-2372c-45a-8h-4.5w-7b-396r-45a-8h-4.5w-7b-L.solution",
+    "lastModified": "2026-12-10T09:28:31.224854447Z"
 }
