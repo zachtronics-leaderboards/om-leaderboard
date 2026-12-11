@@ -1,0 +1,36 @@
+{
+    "puzzle": "LIGHTHOUSE_MIRROR",
+    "score": {
+        "cost": 520,
+        "instructions": 74,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 50,
+        "area": 163,
+        "height": 16,
+        "width": 11.5,
+        "boundingHex": 12,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 163.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 16.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 12.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LIGHTHOUSE_MIRROR/520g-50c-163a-74i-2bd1d8c9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b038a76e/P258/520g-74i-50c-163a-16h-11.5w-12b-6r-163a-16h-11.5w-12b-L",
+    "dataPath": "JOURNAL_CVIII_I/LIGHTHOUSE_MIRROR/LIGHTHOUSE_MIRROR_520g-74i-50c-163a-16h-11.5w-12b-6r-163a-16h-11.5w-12b-L.solution",
+    "lastModified": "2026-12-11T20:04:20.352957934Z"
+}
