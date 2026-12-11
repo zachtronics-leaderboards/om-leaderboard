@@ -2,16 +2,16 @@
     "puzzle": "RESONANT_DUST",
     "score": {
         "cost": 80,
-        "instructions": 250,
+        "instructions": 244,
         "overlap": false,
         "trackless": true,
-        "cycles": 1497,
+        "cycles": 1461,
         "area": 27,
         "height": 6,
         "width": 4.0,
         "boundingHex": 6,
         "looping": true,
-        "rate": 250.0,
+        "rate": 244.0,
         "areaINF": {
             "level": 0,
             "value": 27.0
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/RESONANT_DUST/80g-1497c-27a-250i-T-7100163c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/d8bfd942/P243/80g-250i-1497c-27a-6h-4w-6b-250r-27a-6h-4w-6b-TL",
-    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_80g-250i-1497c-27a-6h-4w-6b-250r-27a-6h-4w-6b-TL.solution",
-    "lastModified": "2026-12-11T14:15:33.710549492Z"
+    "displayLink": "https://files.mors.technology/RESONANT_DUST/80g-1461c-27a-244i-T-c9880527.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9f9cd3a9/P243/80g-244i-1461c-27a-6h-4w-6b-244r-27a-6h-4w-6b-TL",
+    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_80g-244i-1461c-27a-6h-4w-6b-244r-27a-6h-4w-6b-TL.solution",
+    "lastModified": "2026-12-11T14:30:54.152253301Z"
 }
