@@ -5,9 +5,9 @@
         "instructions": 38,
         "overlap": false,
         "trackless": false,
-        "cycles": 63,
-        "area": 64,
-        "height": 7,
+        "cycles": 60,
+        "area": 63,
+        "height": 6,
         "width": null,
         "boundingHex": null,
         "looping": true,
@@ -18,13 +18,13 @@
         },
         "heightINF": {
             "level": 0,
-            "value": 7.0
+            "value": 6.0
         },
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/VERY_DARK_THREAD/175g-63c-64a-38i-79a3c675.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/28296597/P029/175g-38i-63c-64a-7h-8r-6a1-7h-L",
-    "dataPath": "CHAPTER_3/VERY_DARK_THREAD/VERY_DARK_THREAD_175g-38i-63c-64a-7h-8r-6a1-7h-L.solution",
-    "lastModified": "2026-12-11T03:16:31.186100201Z"
+    "displayLink": "https://files.mors.technology/VERY_DARK_THREAD/175g-60c-63a-38i-0d4b2368.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cc6938cf/P029/175g-38i-60c-63a-6h-8r-6a1-6h-L",
+    "dataPath": "CHAPTER_3/VERY_DARK_THREAD/VERY_DARK_THREAD_175g-38i-60c-63a-6h-8r-6a1-6h-L.solution",
+    "lastModified": "2026-12-11T04:40:41.273228182Z"
 }
