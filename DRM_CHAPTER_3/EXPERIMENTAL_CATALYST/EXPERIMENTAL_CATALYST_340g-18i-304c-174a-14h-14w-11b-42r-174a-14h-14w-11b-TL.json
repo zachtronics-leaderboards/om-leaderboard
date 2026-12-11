@@ -1,0 +1,36 @@
+{
+    "puzzle": "EXPERIMENTAL_CATALYST",
+    "score": {
+        "cost": 340,
+        "instructions": 18,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 304,
+        "area": 174,
+        "height": 14,
+        "width": 14.0,
+        "boundingHex": 11,
+        "looping": true,
+        "rate": 42.0,
+        "areaINF": {
+            "level": 0,
+            "value": 174.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 11.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/EXPERIMENTAL_CATALYST/340g-304c-174a-18i-T-b31022ce.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ed94a9db/P220/340g-18i-304c-174a-14h-14w-11b-42r-174a-14h-14w-11b-TL",
+    "dataPath": "DRM_CHAPTER_3/EXPERIMENTAL_CATALYST/EXPERIMENTAL_CATALYST_340g-18i-304c-174a-14h-14w-11b-42r-174a-14h-14w-11b-TL.solution",
+    "lastModified": "2026-12-11T09:05:12.754311273Z"
+}
