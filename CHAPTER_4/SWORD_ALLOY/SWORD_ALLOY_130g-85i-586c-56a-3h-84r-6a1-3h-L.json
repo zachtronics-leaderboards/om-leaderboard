@@ -1,0 +1,30 @@
+{
+    "puzzle": "SWORD_ALLOY",
+    "score": {
+        "cost": 130,
+        "instructions": 85,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 586,
+        "area": 56,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 84.0,
+        "areaINF": {
+            "level": 1,
+            "value": 6.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SWORD_ALLOY/130g-586c-56a-85i-135d4973.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ae0d2a3f/P033/130g-85i-586c-56a-3h-84r-6a1-3h-L",
+    "dataPath": "CHAPTER_4/SWORD_ALLOY/SWORD_ALLOY_130g-85i-586c-56a-3h-84r-6a1-3h-L.solution",
+    "lastModified": "2026-12-11T03:48:26.680465414Z"
+}
