@@ -1,0 +1,36 @@
+{
+    "puzzle": "REACTIVE_GOLD",
+    "score": {
+        "cost": 95,
+        "instructions": 75,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 449,
+        "area": 36,
+        "height": 7,
+        "width": 6.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 75.0,
+        "areaINF": {
+            "level": 0,
+            "value": 36.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/zXhMQd9j/772-Reactive-Gold-B-FGR-95G-449C-36A-75I-8P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/2f19ed4b/P095/95g-75i-449c-36a-7h-6w-5b-75r-36a-7h-6w-5b-L",
+    "dataPath": "JOURNAL_VII/REACTIVE_GOLD/REACTIVE_GOLD_95g-75i-449c-36a-7h-6w-5b-75r-36a-7h-6w-5b-L.solution",
+    "lastModified": "2026-12-11T10:48:26.247997811Z"
+}
