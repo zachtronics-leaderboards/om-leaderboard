@@ -2,16 +2,16 @@
     "puzzle": "EXPERIMENTAL_CATALYST",
     "score": {
         "cost": 195,
-        "instructions": 348,
+        "instructions": 344,
         "overlap": false,
         "trackless": false,
-        "cycles": 1966,
+        "cycles": 1954,
         "area": 49,
         "height": 9,
         "width": 4.5,
         "boundingHex": 8,
         "looping": true,
-        "rate": 328.0,
+        "rate": 326.0,
         "areaINF": {
             "level": 0,
             "value": 49.0
@@ -29,7 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/EXPERIMENTAL_CATALYST/195g-1966c-49a-348i-a4691df0.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P220/195g-348i-1966c-49a-9h-4.5w-8b-328r-49a-9h-4.5w-8b-L",
-    "dataPath": "DRM_CHAPTER_3/EXPERIMENTAL_CATALYST/EXPERIMENTAL_CATALYST_195g-348i-1966c-49a-9h-4.5w-8b-328r-49a-9h-4.5w-8b-L.solution"
+    "displayLink": "https://i.postimg.cc/brXTpdqX/638-Experimental-Catalyst-B-W4-5G-195G-1954C-49A-344I-19P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/fa122721/P220/195g-344i-1954c-49a-9h-4.5w-8b-326r-49a-9h-4.5w-8b-L",
+    "dataPath": "DRM_CHAPTER_3/EXPERIMENTAL_CATALYST/EXPERIMENTAL_CATALYST_195g-344i-1954c-49a-9h-4.5w-8b-326r-49a-9h-4.5w-8b-L.solution",
+    "lastModified": "2026-12-11T10:46:50.916177910Z"
 }
