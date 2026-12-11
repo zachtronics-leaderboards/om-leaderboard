@@ -1,0 +1,36 @@
+{
+    "puzzle": "METALLIC_TINCTURE",
+    "score": {
+        "cost": 210,
+        "instructions": 97,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 112,
+        "area": 19,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 17.5,
+        "areaINF": {
+            "level": 0,
+            "value": 19.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/3rbSbrsd/626-Metallic-Tincture-B-B3R35-2-2T-210G-112C-19A-97I-12P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/9c3a5eea/P206/210g-97i-112c-19a-5h-5w-3b-17.5r-19a-5h-5w-3b-TL",
+    "dataPath": "DRM_CHAPTER_1/METALLIC_TINCTURE/METALLIC_TINCTURE_210g-97i-112c-19a-5h-5w-3b-17.5r-19a-5h-5w-3b-TL.solution",
+    "lastModified": "2026-12-11T10:46:12.131485350Z"
+}
