@@ -1,0 +1,36 @@
+{
+    "puzzle": "LAMBENT_II_IX",
+    "score": {
+        "cost": 350,
+        "instructions": 124,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 99,
+        "area": 68,
+        "height": 11,
+        "width": 8.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 16.0,
+        "areaINF": {
+            "level": 0,
+            "value": 68.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LAMBENT_II_IX/350g-99c-68a-124i-e7440137.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/67861c9f/P058/350g-124i-99c-68a-11h-8w-8b-16r-68a-11h-8w-8b-L",
+    "dataPath": "JOURNAL_I/LAMBENT_II_IX/LAMBENT_II_IX_350g-124i-99c-68a-11h-8w-8b-16r-68a-11h-8w-8b-L.solution",
+    "lastModified": "2026-12-11T23:33:55.467542559Z"
+}
