@@ -1,0 +1,30 @@
+{
+    "puzzle": "VAN_BERLO_S_CHAIN",
+    "score": {
+        "cost": 150,
+        "instructions": 364,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 114,
+        "area": 97,
+        "height": 7,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 18.5,
+        "areaINF": {
+            "level": 1,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/VAN_BERLO_S_CHAIN/150g-114c-97a-364i-2e011d4f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/91c12d94/P055/150g-364i-114c-97a-7h-18.5r-12a1-7h-L",
+    "dataPath": "JOURNAL_I/VAN_BERLO_S_CHAIN/VAN_BERLO_S_CHAIN_150g-364i-114c-97a-7h-18.5r-12a1-7h-L.solution",
+    "lastModified": "2026-12-11T08:43:23.871518679Z"
+}
