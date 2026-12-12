@@ -1,0 +1,36 @@
+{
+    "puzzle": "ELECTRUM",
+    "score": {
+        "cost": 100,
+        "instructions": 424,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 2540,
+        "area": 57,
+        "height": 5,
+        "width": 8.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 424.0,
+        "areaINF": {
+            "level": 0,
+            "value": 57.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ELECTRUM/100g-2540c-57a-424i-6d10989a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/78af077d/P303/100g-424i-2540c-57a-5h-8.5w-7b-424r-57a-5h-8.5w-7b-L",
+    "dataPath": "JOURNAL_CVIII_X/ELECTRUM/ELECTRUM_100g-424i-2540c-57a-5h-8.5w-7b-424r-57a-5h-8.5w-7b-L.solution",
+    "lastModified": "2026-12-12T09:25:40.840534426Z"
+}
