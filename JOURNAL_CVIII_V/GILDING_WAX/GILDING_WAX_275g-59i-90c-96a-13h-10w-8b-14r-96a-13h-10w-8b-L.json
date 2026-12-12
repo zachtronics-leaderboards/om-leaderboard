@@ -1,0 +1,36 @@
+{
+    "puzzle": "GILDING_WAX",
+    "score": {
+        "cost": 275,
+        "instructions": 59,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 90,
+        "area": 96,
+        "height": 13,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 14.0,
+        "areaINF": {
+            "level": 0,
+            "value": 96.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GILDING_WAX/275g-90c-96a-59i-96bac9de.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f6836233/P279/275g-59i-90c-96a-13h-10w-8b-14r-96a-13h-10w-8b-L",
+    "dataPath": "JOURNAL_CVIII_V/GILDING_WAX/GILDING_WAX_275g-59i-90c-96a-13h-10w-8b-14r-96a-13h-10w-8b-L.solution",
+    "lastModified": "2026-12-12T22:22:13.936827846Z"
+}
