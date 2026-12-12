@@ -1,0 +1,24 @@
+{
+    "puzzle": "ELEMENTAL_COPPER",
+    "score": {
+        "cost": 350,
+        "instructions": 63,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 11,
+        "area": 34,
+        "height": 6,
+        "width": 6.0,
+        "boundingHex": 6,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ELEMENTAL_COPPER/350g-11c-34a-63i-0ffeaf26.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ef8c186c/P202/350g-63i-11c-34a-6h-6w-6b",
+    "dataPath": "DRM_CHAPTER_1/ELEMENTAL_COPPER/ELEMENTAL_COPPER_350g-63i-11c-34a-6h-6w-6b.solution",
+    "lastModified": "2026-12-12T14:23:29.851555758Z"
+}
