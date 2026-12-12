@@ -1,0 +1,30 @@
+{
+    "puzzle": "BLAST_CORDAGE",
+    "score": {
+        "cost": 205,
+        "instructions": 57,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 88,
+        "area": 92,
+        "height": null,
+        "width": 7.0,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 13.0,
+        "areaINF": {
+            "level": 1,
+            "value": 10.0
+        },
+        "heightINF": null,
+        "widthINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/BLAST_CORDAGE/205g-88c-92a-57i-64c4dea7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2a3cf12c/P299/205g-57i-88c-92a-7w-13r-10a1-7w-L",
+    "dataPath": "JOURNAL_CVIII_IX/BLAST_CORDAGE/BLAST_CORDAGE_205g-57i-88c-92a-7w-13r-10a1-7w-L.solution",
+    "lastModified": "2026-12-12T05:25:18.031415356Z"
+}
