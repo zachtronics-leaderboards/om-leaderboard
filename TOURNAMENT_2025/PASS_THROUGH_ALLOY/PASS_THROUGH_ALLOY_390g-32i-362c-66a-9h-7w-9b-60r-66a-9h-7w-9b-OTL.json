@@ -1,0 +1,36 @@
+{
+    "puzzle": "PASS_THROUGH_ALLOY",
+    "score": {
+        "cost": 390,
+        "instructions": 32,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 362,
+        "area": 66,
+        "height": 9,
+        "width": 7.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 60.0,
+        "areaINF": {
+            "level": 0,
+            "value": 66.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PASS_THROUGH_ALLOY/390g-362c-66a-32i-OT-d4fe5d1c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4b937883/w3446279881/390g-32i-362c-66a-9h-7w-9b-60r-66a-9h-7w-9b-OTL",
+    "dataPath": "TOURNAMENT_2025/PASS_THROUGH_ALLOY/PASS_THROUGH_ALLOY_390g-32i-362c-66a-9h-7w-9b-60r-66a-9h-7w-9b-OTL.solution",
+    "lastModified": "2026-12-12T04:47:15.660731799Z"
+}
