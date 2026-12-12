@@ -1,0 +1,36 @@
+{
+    "puzzle": "WARMING_TONIC",
+    "score": {
+        "cost": 55,
+        "instructions": 54,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 323,
+        "area": 17,
+        "height": 5,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 54.0,
+        "areaINF": {
+            "level": 0,
+            "value": 17.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/WARMING_TONIC/55g-323c-17a-54i-O-abcb70ee.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/bbf3ae96/P028/55g-54i-323c-17a-5h-4w-3b-54r-17a-5h-4w-3b-OL",
+    "dataPath": "CHAPTER_3/WARMING_TONIC/WARMING_TONIC_55g-54i-323c-17a-5h-4w-3b-54r-17a-5h-4w-3b-OL.solution",
+    "lastModified": "2026-12-12T22:55:54.047178640Z"
+}
