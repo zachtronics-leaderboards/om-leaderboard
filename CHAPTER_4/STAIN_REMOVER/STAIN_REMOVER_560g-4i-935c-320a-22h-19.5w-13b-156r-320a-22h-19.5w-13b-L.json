@@ -1,20 +1,20 @@
 {
     "puzzle": "STAIN_REMOVER",
     "score": {
-        "cost": 570,
+        "cost": 560,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 959,
-        "area": 332,
+        "cycles": 935,
+        "area": 320,
         "height": 22,
         "width": 19.5,
         "boundingHex": 13,
         "looping": true,
-        "rate": 160.0,
+        "rate": 156.0,
         "areaINF": {
             "level": 0,
-            "value": 332.0
+            "value": 320.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 13.0
         }
     },
-    "displayLink": "https://files.mors.technology/Stain-Remover-570g-959c-332a-4i-22h-19.5w-160r-55a053.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P034/570g-4i-959c-332a-22h-19.5w-13b-160r-332a-22h-19.5w-13b-L",
-    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_570g-4i-959c-332a-22h-19.5w-13b-160r-332a-22h-19.5w-13b-L.solution"
+    "displayLink": "https://files.mors.technology/STAIN_REMOVER/560g-935c-320a-4i-184e158c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9f1d5238/P034/560g-4i-935c-320a-22h-19.5w-13b-156r-320a-22h-19.5w-13b-L",
+    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_560g-4i-935c-320a-22h-19.5w-13b-156r-320a-22h-19.5w-13b-L.solution",
+    "lastModified": "2026-12-13T10:35:44.961155185Z"
 }
