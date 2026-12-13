@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 4595,
-        "area": 547,
+        "area": 545,
         "height": 26,
         "width": 25.5,
         "boundingHex": 17,
@@ -14,7 +14,7 @@
         "rate": 768.0,
         "areaINF": {
             "level": 0,
-            "value": 547.0
+            "value": 545.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 17.0
         }
     },
-    "displayLink": "https://files.mors.technology/RESONANT_CRYSTAL/900g-4595c-547a-4i-73bb8776.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P066/900g-4i-4595c-547a-26h-25.5w-17b-768r-547a-26h-25.5w-17b-L",
-    "dataPath": "JOURNAL_III/RESONANT_CRYSTAL/RESONANT_CRYSTAL_900g-4i-4595c-547a-26h-25.5w-17b-768r-547a-26h-25.5w-17b-L.solution"
+    "displayLink": "https://files.mors.technology/RESONANT_CRYSTAL/900g-4595c-545a-4i-4af7bb10.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6c16cd7e/P066/900g-4i-4595c-545a-26h-25.5w-17b-768r-545a-26h-25.5w-17b-L",
+    "dataPath": "JOURNAL_III/RESONANT_CRYSTAL/RESONANT_CRYSTAL_900g-4i-4595c-545a-26h-25.5w-17b-768r-545a-26h-25.5w-17b-L.solution",
+    "lastModified": "2026-12-13T10:44:33.719957709Z"
 }
