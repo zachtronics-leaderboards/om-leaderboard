@@ -2,16 +2,16 @@
     "puzzle": "PROOF_OF_COMPLETENESS",
     "score": {
         "cost": 100,
-        "instructions": 155,
+        "instructions": 153,
         "overlap": false,
         "trackless": false,
-        "cycles": 923,
+        "cycles": 911,
         "area": 21,
         "height": 2,
         "width": 6.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 155.0,
+        "rate": 153.0,
         "areaINF": {
             "level": 0,
             "value": 21.0
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/PROOF_OF_COMPLETENESS/100g-923c-21a-155i-a2e16ab5.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P069/100g-155i-923c-21a-2h-6.5w-6b-155r-21a-2h-6.5w-6b-L",
-    "dataPath": "JOURNAL_IV/PROOF_OF_COMPLETENESS/PROOF_OF_COMPLETENESS_100g-155i-923c-21a-2h-6.5w-6b-155r-21a-2h-6.5w-6b-L.solution"
+    "displayLink": "https://files.mors.technology/PROOF_OF_COMPLETENESS/100g-911c-21a-153i-3876ef53.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a5bc5840/P069/100g-153i-911c-21a-2h-6.5w-6b-153r-21a-2h-6.5w-6b-L",
+    "dataPath": "JOURNAL_IV/PROOF_OF_COMPLETENESS/PROOF_OF_COMPLETENESS_100g-153i-911c-21a-2h-6.5w-6b-153r-21a-2h-6.5w-6b-L.solution",
+    "lastModified": "2026-12-13T10:45:32.120972154Z"
 }
