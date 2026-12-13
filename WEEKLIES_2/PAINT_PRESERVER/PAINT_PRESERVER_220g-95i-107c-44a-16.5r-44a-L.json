@@ -1,0 +1,27 @@
+{
+    "puzzle": "PAINT_PRESERVER",
+    "score": {
+        "cost": 220,
+        "instructions": 95,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 107,
+        "area": 44,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 16.5,
+        "areaINF": {
+            "level": 0,
+            "value": 44.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/PAINT_PRESERVER/220g-107c-44a-95i-04aa2775.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2a263800/w3817955175/220g-95i-107c-44a-16.5r-44a-L",
+    "dataPath": "WEEKLIES_2/PAINT_PRESERVER/PAINT_PRESERVER_220g-95i-107c-44a-16.5r-44a-L.solution",
+    "lastModified": "2026-12-13T07:30:35.441792437Z"
+}
