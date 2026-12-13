@@ -1,17 +1,17 @@
 {
     "puzzle": "LUBRICATING_FILAMENT",
     "score": {
-        "cost": 640,
+        "cost": 630,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 1330,
+        "cycles": 1302,
         "area": 418,
         "height": 24,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 192.0,
+        "rate": 188.0,
         "areaINF": {
             "level": 1,
             "value": 12.0
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/LUBRICATING_FILAMENT/640g-1330c-418a-4i-62a081ab.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P065/640g-4i-1330c-418a-24h-192r-12a1-24h-L",
-    "dataPath": "JOURNAL_III/LUBRICATING_FILAMENT/LUBRICATING_FILAMENT_640g-4i-1330c-418a-24h-192r-12a1-24h-L.solution"
+    "displayLink": "https://files.mors.technology/LUBRICATING_FILAMENT/630g-1302c-418a-4i-b9d69a79.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9918a23d/P065/630g-4i-1302c-418a-24h-188r-12a1-24h-L",
+    "dataPath": "JOURNAL_III/LUBRICATING_FILAMENT/LUBRICATING_FILAMENT_630g-4i-1302c-418a-24h-188r-12a1-24h-L.solution",
+    "lastModified": "2026-12-13T10:44:14.416049998Z"
 }
