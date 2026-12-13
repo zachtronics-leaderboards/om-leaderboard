@@ -1,0 +1,36 @@
+{
+    "puzzle": "WASTE_RECLAMATION",
+    "score": {
+        "cost": 145,
+        "instructions": 111,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 625,
+        "area": 41,
+        "height": 9,
+        "width": 3.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 107.0,
+        "areaINF": {
+            "level": 0,
+            "value": 41.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/WASTE_RECLAMATION/145g-625c-41a-111i-5591c287.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a6fd3fb3/w2946683186/145g-111i-625c-41a-9h-3.5w-8b-107r-41a-9h-3.5w-8b-L",
+    "dataPath": "TOURNAMENT_2023/WASTE_RECLAMATION/WASTE_RECLAMATION_145g-111i-625c-41a-9h-3.5w-8b-107r-41a-9h-3.5w-8b-L.solution",
+    "lastModified": "2026-12-13T15:51:19.652947798Z"
+}
