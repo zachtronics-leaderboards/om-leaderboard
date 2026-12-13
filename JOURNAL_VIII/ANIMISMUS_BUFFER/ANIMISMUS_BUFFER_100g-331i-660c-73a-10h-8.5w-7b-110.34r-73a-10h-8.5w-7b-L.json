@@ -2,16 +2,16 @@
     "puzzle": "ANIMISMUS_BUFFER",
     "score": {
         "cost": 100,
-        "instructions": 332,
+        "instructions": 331,
         "overlap": false,
         "trackless": false,
-        "cycles": 662,
+        "cycles": 660,
         "area": 73,
         "height": 10,
         "width": 8.5,
         "boundingHex": 7,
         "looping": true,
-        "rate": 110.67,
+        "rate": 110.34,
         "areaINF": {
             "level": 0,
             "value": 73.0
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/ANIMISMUS_BUFFER/100g-662c-73a-332i-ea980321.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/ce92d579/P104/100g-332i-662c-73a-10h-8.5w-7b-110.67r-73a-10h-8.5w-7b-L",
-    "dataPath": "JOURNAL_VIII/ANIMISMUS_BUFFER/ANIMISMUS_BUFFER_100g-332i-662c-73a-10h-8.5w-7b-110.67r-73a-10h-8.5w-7b-L.solution",
-    "lastModified": "2026-10-26T23:27:33.563266113Z"
+    "displayLink": "https://files.mors.technology/ANIMISMUS_BUFFER/100g-660c-73a-331i-e6aabfcf.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/df62b043/P104/100g-331i-660c-73a-10h-8.5w-7b-110.34r-73a-10h-8.5w-7b-L",
+    "dataPath": "JOURNAL_VIII/ANIMISMUS_BUFFER/ANIMISMUS_BUFFER_100g-331i-660c-73a-10h-8.5w-7b-110.34r-73a-10h-8.5w-7b-L.solution",
+    "lastModified": "2026-12-13T10:52:13.489589754Z"
 }
