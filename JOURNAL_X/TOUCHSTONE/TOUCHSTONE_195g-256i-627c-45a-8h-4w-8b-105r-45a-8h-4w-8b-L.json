@@ -2,16 +2,16 @@
     "puzzle": "TOUCHSTONE",
     "score": {
         "cost": 195,
-        "instructions": 258,
+        "instructions": 256,
         "overlap": false,
         "trackless": false,
-        "cycles": 633,
+        "cycles": 627,
         "area": 45,
         "height": 8,
         "width": 4.0,
         "boundingHex": 8,
         "looping": true,
-        "rate": 106.0,
+        "rate": 105.0,
         "areaINF": {
             "level": 0,
             "value": 45.0
@@ -29,7 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/TOUCHSTONE/195g-633c-45a-258i-dedb742f.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P245/195g-258i-633c-45a-8h-4w-8b-106r-45a-8h-4w-8b-L",
-    "dataPath": "JOURNAL_X/TOUCHSTONE/TOUCHSTONE_195g-258i-633c-45a-8h-4w-8b-106r-45a-8h-4w-8b-L.solution"
+    "displayLink": "https://files.mors.technology/TOUCHSTONE/195g-627c-45a-256i-786e6de2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b5e0f09f/P245/195g-256i-627c-45a-8h-4w-8b-105r-45a-8h-4w-8b-L",
+    "dataPath": "JOURNAL_X/TOUCHSTONE/TOUCHSTONE_195g-256i-627c-45a-8h-4w-8b-105r-45a-8h-4w-8b-L.solution",
+    "lastModified": "2026-12-13T10:54:33.114029330Z"
 }
