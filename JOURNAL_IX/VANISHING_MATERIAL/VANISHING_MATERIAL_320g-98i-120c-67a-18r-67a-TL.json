@@ -2,7 +2,7 @@
     "puzzle": "VANISHING_MATERIAL",
     "score": {
         "cost": 320,
-        "instructions": 99,
+        "instructions": 98,
         "overlap": false,
         "trackless": true,
         "cycles": 120,
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/VANISHING_MATERIAL/320g-120c-67a-99i-T-5de1b504.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P105/320g-99i-120c-67a-18r-67a-TL",
-    "dataPath": "JOURNAL_IX/VANISHING_MATERIAL/VANISHING_MATERIAL_320g-99i-120c-67a-18r-67a-TL.solution"
+    "displayLink": "https://files.mors.technology/VANISHING_MATERIAL/320g-120c-67a-98i-T-76a7db41.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/57796856/P105/320g-98i-120c-67a-18r-67a-TL",
+    "dataPath": "JOURNAL_IX/VANISHING_MATERIAL/VANISHING_MATERIAL_320g-98i-120c-67a-18r-67a-TL.solution",
+    "lastModified": "2026-12-13T10:53:08.728480640Z"
 }
