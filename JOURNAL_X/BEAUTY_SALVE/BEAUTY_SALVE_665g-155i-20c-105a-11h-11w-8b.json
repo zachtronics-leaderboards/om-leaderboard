@@ -1,0 +1,24 @@
+{
+    "puzzle": "BEAUTY_SALVE",
+    "score": {
+        "cost": 665,
+        "instructions": 155,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 20,
+        "area": 105,
+        "height": 11,
+        "width": 11.0,
+        "boundingHex": 8,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/BEAUTY_SALVE/665g-20c-105a-155i-561190e2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ff25dbe7/P246/665g-155i-20c-105a-11h-11w-8b",
+    "dataPath": "JOURNAL_X/BEAUTY_SALVE/BEAUTY_SALVE_665g-155i-20c-105a-11h-11w-8b.solution",
+    "lastModified": "2026-12-13T10:55:11.210161578Z"
+}
