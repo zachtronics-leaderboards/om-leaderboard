@@ -2,7 +2,7 @@
     "puzzle": "LUSTRE",
     "score": {
         "cost": 435,
-        "instructions": 555,
+        "instructions": 506,
         "overlap": false,
         "trackless": false,
         "cycles": 169,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/LUSTRE/435g-169c-86a-555i-69857205.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P090/435g-555i-169c-86a",
-    "dataPath": "JOURNAL_VI/LUSTRE/LUSTRE_435g-555i-169c-86a.solution"
+    "displayLink": "https://files.mors.technology/LUSTRE/435g-169c-86a-506i-91abd4ff.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f1603e51/P090/435g-506i-169c-86a",
+    "dataPath": "JOURNAL_VI/LUSTRE/LUSTRE_435g-506i-169c-86a.solution",
+    "lastModified": "2026-12-13T10:48:42.632984657Z"
 }
