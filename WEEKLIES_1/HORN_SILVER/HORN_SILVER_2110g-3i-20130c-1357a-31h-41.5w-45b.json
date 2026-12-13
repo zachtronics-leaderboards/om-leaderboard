@@ -1,0 +1,24 @@
+{
+    "puzzle": "HORN_SILVER",
+    "score": {
+        "cost": 2110,
+        "instructions": 3,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 20130,
+        "area": 1357,
+        "height": 31,
+        "width": 41.5,
+        "boundingHex": 45,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/HORN_SILVER/2110g-20130c-1357a-3i-52a660ad.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3caafdcf/w2513871683/2110g-3i-20130c-1357a-31h-41.5w-45b",
+    "dataPath": "WEEKLIES_1/HORN_SILVER/HORN_SILVER_2110g-3i-20130c-1357a-31h-41.5w-45b.solution",
+    "lastModified": "2026-12-13T11:34:38.732117586Z"
+}
