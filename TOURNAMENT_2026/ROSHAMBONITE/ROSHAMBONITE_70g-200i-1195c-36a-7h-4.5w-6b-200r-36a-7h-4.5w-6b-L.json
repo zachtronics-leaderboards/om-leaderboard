@@ -1,0 +1,36 @@
+{
+    "puzzle": "ROSHAMBONITE",
+    "score": {
+        "cost": 70,
+        "instructions": 200,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1195,
+        "area": 36,
+        "height": 7,
+        "width": 4.5,
+        "boundingHex": 6,
+        "looping": true,
+        "rate": 200.0,
+        "areaINF": {
+            "level": 0,
+            "value": 36.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 6.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ROSHAMBONITE/70g-1195c-36a-200i-ec43859c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a74fd37f/w3728200145/70g-200i-1195c-36a-7h-4.5w-6b-200r-36a-7h-4.5w-6b-L",
+    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_70g-200i-1195c-36a-7h-4.5w-6b-200r-36a-7h-4.5w-6b-L.solution",
+    "lastModified": "2026-12-13T15:01:09.926957056Z"
+}
