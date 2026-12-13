@@ -1,0 +1,36 @@
+{
+    "puzzle": "HAIR_PRODUCT",
+    "score": {
+        "cost": 70,
+        "instructions": 14,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 120,
+        "area": 12,
+        "height": 4,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 20.0,
+        "areaINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/HAIR_PRODUCT/70g-120c-12a-14i-T-709de7ba.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4da48450/P016/70g-14i-120c-12a-4h-3w-3b-20r-12a-4h-3w-3b-TL",
+    "dataPath": "CHAPTER_2/HAIR_PRODUCT/HAIR_PRODUCT_70g-14i-120c-12a-4h-3w-3b-20r-12a-4h-3w-3b-TL.solution",
+    "lastModified": "2026-12-13T07:52:45.672007349Z"
+}
