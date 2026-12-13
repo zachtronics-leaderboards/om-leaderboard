@@ -1,17 +1,17 @@
 {
     "puzzle": "WIRE_FORMING_AND_UNFORMING",
     "score": {
-        "cost": 1260,
+        "cost": 1250,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 2254,
+        "cycles": 2226,
         "area": 637,
         "height": 33,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 352.0,
+        "rate": 348.0,
         "areaINF": {
             "level": 1,
             "value": 7.0
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/WIRE_FORMING_AND_UNFORMING/1260g-2254c-637a-4i-db02f611.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w1698784331/1260g-4i-2254c-637a-33h-352r-7a1-33h-L",
-    "dataPath": "TOURNAMENT_2019/WIRE_FORMING_AND_UNFORMING/WIRE_FORMING_AND_UNFORMING_1260g-4i-2254c-637a-33h-352r-7a1-33h-L.solution"
+    "displayLink": "https://files.mors.technology/WIRE_FORMING_AND_UNFORMING/1250g-2226c-637a-4i-13eb578a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/29b8e7f9/w1698784331/1250g-4i-2226c-637a-33h-348r-7a1-33h-L",
+    "dataPath": "TOURNAMENT_2019/WIRE_FORMING_AND_UNFORMING/WIRE_FORMING_AND_UNFORMING_1250g-4i-2226c-637a-33h-348r-7a1-33h-L.solution",
+    "lastModified": "2026-12-13T11:39:53.726517671Z"
 }
