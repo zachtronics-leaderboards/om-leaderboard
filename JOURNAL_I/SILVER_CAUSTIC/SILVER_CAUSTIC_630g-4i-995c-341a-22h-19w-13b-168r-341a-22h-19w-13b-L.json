@@ -1,17 +1,17 @@
 {
     "puzzle": "SILVER_CAUSTIC",
     "score": {
-        "cost": 640,
+        "cost": 630,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 1015,
+        "cycles": 995,
         "area": 341,
         "height": 22,
         "width": 19.0,
         "boundingHex": 13,
         "looping": true,
-        "rate": 172.0,
+        "rate": 168.0,
         "areaINF": {
             "level": 0,
             "value": 341.0
@@ -29,7 +29,8 @@
             "value": 13.0
         }
     },
-    "displayLink": "https://files.mors.technology/SILVER_CAUSTIC/640g-1015c-341a-4i-649f6034.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P057/640g-4i-1015c-341a-22h-19w-13b-172r-341a-22h-19w-13b-L",
-    "dataPath": "JOURNAL_I/SILVER_CAUSTIC/SILVER_CAUSTIC_640g-4i-1015c-341a-22h-19w-13b-172r-341a-22h-19w-13b-L.solution"
+    "displayLink": "https://files.mors.technology/SILVER_CAUSTIC/630g-995c-341a-4i-52117b7a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/173c899b/P057/630g-4i-995c-341a-22h-19w-13b-168r-341a-22h-19w-13b-L",
+    "dataPath": "JOURNAL_I/SILVER_CAUSTIC/SILVER_CAUSTIC_630g-4i-995c-341a-22h-19w-13b-168r-341a-22h-19w-13b-L.solution",
+    "lastModified": "2026-12-13T10:41:49.297537249Z"
 }
