@@ -5,13 +5,13 @@
         "instructions": 186,
         "overlap": false,
         "trackless": false,
-        "cycles": 466,
+        "cycles": 460,
         "area": 37,
         "height": 7,
         "width": 7.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 77.0,
+        "rate": 76.0,
         "areaINF": {
             "level": 0,
             "value": 37.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/ESSENCE_OF_CITRUS/240g-466c-37a-186i-ea9814de.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P257/240g-186i-466c-37a-7h-7w-4b-77r-37a-7h-7w-4b-L",
-    "dataPath": "JOURNAL_CVIII_I/ESSENCE_OF_CITRUS/ESSENCE_OF_CITRUS_240g-186i-466c-37a-7h-7w-4b-77r-37a-7h-7w-4b-L.solution"
+    "displayLink": "https://files.mors.technology/ESSENCE_OF_CITRUS/240g-460c-37a-186i-54dfefee.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f38c73fc/P257/240g-186i-460c-37a-7h-7w-4b-76r-37a-7h-7w-4b-L",
+    "dataPath": "JOURNAL_CVIII_I/ESSENCE_OF_CITRUS/ESSENCE_OF_CITRUS_240g-186i-460c-37a-7h-7w-4b-76r-37a-7h-7w-4b-L.solution",
+    "lastModified": "2026-12-13T11:17:23.210766611Z"
 }
