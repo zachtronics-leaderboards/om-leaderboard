@@ -1,20 +1,20 @@
 {
     "puzzle": "VERDIGRIS_GLAZE",
     "score": {
-        "cost": 2590,
+        "cost": 2570,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 8639,
-        "area": 1572,
+        "cycles": 8543,
+        "area": 1571,
         "height": 46,
         "width": 42.0,
         "boundingHex": 29,
         "looping": true,
-        "rate": 1456.0,
+        "rate": 1440.0,
         "areaINF": {
             "level": 0,
-            "value": 1572.0
+            "value": 1571.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 29.0
         }
     },
-    "displayLink": "https://files.mors.technology/VERDIGRIS_GLAZE/2590g-8639c-1572a-4i-39db2cb2.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P302/2590g-4i-8639c-1572a-46h-42w-29b-1456r-1572a-46h-42w-29b-L",
-    "dataPath": "JOURNAL_CVIII_X/VERDIGRIS_GLAZE/VERDIGRIS_GLAZE_2590g-4i-8639c-1572a-46h-42w-29b-1456r-1572a-46h-42w-29b-L.solution"
+    "displayLink": "https://files.mors.technology/VERDIGRIS_GLAZE/2570g-8543c-1571a-4i-4e8f7726.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4d785873/P302/2570g-4i-8543c-1571a-46h-42w-29b-1440r-1571a-46h-42w-29b-L",
+    "dataPath": "JOURNAL_CVIII_X/VERDIGRIS_GLAZE/VERDIGRIS_GLAZE_2570g-4i-8543c-1571a-46h-42w-29b-1440r-1571a-46h-42w-29b-L.solution",
+    "lastModified": "2026-12-13T11:29:55.012185522Z"
 }
