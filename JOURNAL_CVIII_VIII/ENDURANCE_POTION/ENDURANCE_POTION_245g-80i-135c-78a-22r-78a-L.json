@@ -1,8 +1,8 @@
 {
     "puzzle": "ENDURANCE_POTION",
     "score": {
-        "cost": 265,
-        "instructions": 81,
+        "cost": 245,
+        "instructions": 80,
         "overlap": false,
         "trackless": false,
         "cycles": 135,
@@ -20,8 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/ENDURANCE_POTION/265g-135c-78a-81i-9403f84c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/b0fe8eeb/P293/265g-81i-135c-78a-22r-78a-L",
-    "dataPath": "JOURNAL_CVIII_VIII/ENDURANCE_POTION/ENDURANCE_POTION_265g-81i-135c-78a-22r-78a-L.solution",
-    "lastModified": "2026-11-11T05:59:44.046572630Z"
+    "displayLink": "https://files.mors.technology/ENDURANCE_POTION/245g-135c-78a-80i-a829ad8b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3291a3c8/P293/245g-80i-135c-78a-22r-78a-L",
+    "dataPath": "JOURNAL_CVIII_VIII/ENDURANCE_POTION/ENDURANCE_POTION_245g-80i-135c-78a-22r-78a-L.solution",
+    "lastModified": "2026-12-13T11:28:22.416499856Z"
 }
