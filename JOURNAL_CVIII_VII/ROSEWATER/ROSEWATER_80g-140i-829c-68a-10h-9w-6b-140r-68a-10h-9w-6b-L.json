@@ -2,16 +2,16 @@
     "puzzle": "ROSEWATER",
     "score": {
         "cost": 80,
-        "instructions": 141,
+        "instructions": 140,
         "overlap": false,
         "trackless": false,
-        "cycles": 835,
+        "cycles": 829,
         "area": 68,
         "height": 10,
         "width": 9.0,
         "boundingHex": 6,
         "looping": true,
-        "rate": 141.0,
+        "rate": 140.0,
         "areaINF": {
             "level": 0,
             "value": 68.0
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/ROSEWATER/80g-835c-68a-141i-191f2aad.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P285/80g-141i-835c-68a-10h-9w-6b-141r-68a-10h-9w-6b-L",
-    "dataPath": "JOURNAL_CVIII_VII/ROSEWATER/ROSEWATER_80g-141i-835c-68a-10h-9w-6b-141r-68a-10h-9w-6b-L.solution"
+    "displayLink": "https://files.mors.technology/ROSEWATER/80g-829c-68a-140i-b71ab66f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8636efb5/P285/80g-140i-829c-68a-10h-9w-6b-140r-68a-10h-9w-6b-L",
+    "dataPath": "JOURNAL_CVIII_VII/ROSEWATER/ROSEWATER_80g-140i-829c-68a-10h-9w-6b-140r-68a-10h-9w-6b-L.solution",
+    "lastModified": "2026-12-13T11:27:25.323531048Z"
 }
