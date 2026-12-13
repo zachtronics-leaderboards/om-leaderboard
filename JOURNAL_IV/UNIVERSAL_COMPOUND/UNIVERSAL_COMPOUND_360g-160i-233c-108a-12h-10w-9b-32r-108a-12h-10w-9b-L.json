@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 233,
-        "area": 109,
+        "area": 108,
         "height": 12,
         "width": 10.0,
         "boundingHex": 9,
@@ -14,7 +14,7 @@
         "rate": 32.0,
         "areaINF": {
             "level": 0,
-            "value": 109.0
+            "value": 108.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 9.0
         }
     },
-    "displayLink": "https://i.imgur.com/CVnTIJZ.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P072/360g-160i-233c-109a-12h-10w-9b-32r-109a-12h-10w-9b-L",
-    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_360g-160i-233c-109a-12h-10w-9b-32r-109a-12h-10w-9b-L.solution"
+    "displayLink": "https://files.mors.technology/UNIVERSAL_COMPOUND/360g-233c-108a-160i-e2844071.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/49c323fb/P072/360g-160i-233c-108a-12h-10w-9b-32r-108a-12h-10w-9b-L",
+    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_360g-160i-233c-108a-12h-10w-9b-32r-108a-12h-10w-9b-L.solution",
+    "lastModified": "2026-12-13T10:46:32.126241293Z"
 }
