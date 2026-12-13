@@ -2,7 +2,7 @@
     "puzzle": "BRILLIANT_PIGMENT",
     "score": {
         "cost": 370,
-        "instructions": 1142,
+        "instructions": 1138,
         "overlap": false,
         "trackless": true,
         "cycles": 266,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/BRILLIANT_PIGMENT/370g-266c-95a-1142i-T-32111456.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P311/370g-1142i-266c-95a-T",
-    "dataPath": "JOURNAL_CVIII_XII/BRILLIANT_PIGMENT/BRILLIANT_PIGMENT_370g-1142i-266c-95a-T.solution"
+    "displayLink": "https://files.mors.technology/BRILLIANT_PIGMENT/370g-266c-95a-1138i-T-e7c8673e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e02de14b/P311/370g-1138i-266c-95a-T",
+    "dataPath": "JOURNAL_CVIII_XII/BRILLIANT_PIGMENT/BRILLIANT_PIGMENT_370g-1138i-266c-95a-T.solution",
+    "lastModified": "2026-12-13T11:34:15.221317810Z"
 }
