@@ -5,7 +5,7 @@
         "instructions": 46,
         "overlap": false,
         "trackless": false,
-        "cycles": 136,
+        "cycles": 135,
         "area": 160,
         "height": null,
         "width": 7.5,
@@ -23,7 +23,8 @@
         },
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/XYLEM_SUBSTITUTE/245g-136c-160a-46i-88678f80.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P297/245g-46i-136c-160a-7.5w-20r-18a1-7.5w-L",
-    "dataPath": "JOURNAL_CVIII_IX/XYLEM_SUBSTITUTE/XYLEM_SUBSTITUTE_245g-46i-136c-160a-7.5w-20r-18a1-7.5w-L.solution"
+    "displayLink": "https://files.mors.technology/XYLEM_SUBSTITUTE/245g-135c-160a-46i-907fceed.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5cb7b982/P297/245g-46i-135c-160a-7.5w-20r-18a1-7.5w-L",
+    "dataPath": "JOURNAL_CVIII_IX/XYLEM_SUBSTITUTE/XYLEM_SUBSTITUTE_245g-46i-135c-160a-7.5w-20r-18a1-7.5w-L.solution",
+    "lastModified": "2026-12-13T08:42:43.766496229Z"
 }
