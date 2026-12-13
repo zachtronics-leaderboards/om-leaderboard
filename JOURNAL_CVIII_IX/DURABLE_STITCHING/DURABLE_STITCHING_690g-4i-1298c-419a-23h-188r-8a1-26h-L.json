@@ -5,8 +5,8 @@
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 1302,
-        "area": 422,
+        "cycles": 1298,
+        "area": 419,
         "height": 23,
         "width": null,
         "boundingHex": null,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/DURABLE_STITCHING/690g-1302c-422a-4i-e95a38c5.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P296/690g-4i-1302c-422a-23h-188r-8a1-26h-L",
-    "dataPath": "JOURNAL_CVIII_IX/DURABLE_STITCHING/DURABLE_STITCHING_690g-4i-1302c-422a-23h-188r-8a1-26h-L.solution"
+    "displayLink": "https://files.mors.technology/DURABLE_STITCHING/690g-1298c-419a-4i-077dba27.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5d6ab0f1/P296/690g-4i-1298c-419a-23h-188r-8a1-26h-L",
+    "dataPath": "JOURNAL_CVIII_IX/DURABLE_STITCHING/DURABLE_STITCHING_690g-4i-1298c-419a-23h-188r-8a1-26h-L.solution",
+    "lastModified": "2026-12-13T11:29:33.604290859Z"
 }
