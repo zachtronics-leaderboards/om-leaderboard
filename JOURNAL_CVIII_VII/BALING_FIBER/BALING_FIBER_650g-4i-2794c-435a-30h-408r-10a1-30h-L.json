@@ -1,17 +1,17 @@
 {
     "puzzle": "BALING_FIBER",
     "score": {
-        "cost": 660,
+        "cost": 650,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 2850,
-        "area": 437,
+        "cycles": 2794,
+        "area": 435,
         "height": 30,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 416.0,
+        "rate": 408.0,
         "areaINF": {
             "level": 1,
             "value": 10.0
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/BALING_FIBER/660g-2850c-437a-4i-0342f93a.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P286/660g-4i-2850c-437a-30h-416r-10a1-30h-L",
-    "dataPath": "JOURNAL_CVIII_VII/BALING_FIBER/BALING_FIBER_660g-4i-2850c-437a-30h-416r-10a1-30h-L.solution"
+    "displayLink": "https://files.mors.technology/BALING_FIBER/650g-2794c-435a-4i-b3fc2b0c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/60c3d160/P286/650g-4i-2794c-435a-30h-408r-10a1-30h-L",
+    "dataPath": "JOURNAL_CVIII_VII/BALING_FIBER/BALING_FIBER_650g-4i-2794c-435a-30h-408r-10a1-30h-L.solution",
+    "lastModified": "2026-12-13T11:27:45.397923768Z"
 }
