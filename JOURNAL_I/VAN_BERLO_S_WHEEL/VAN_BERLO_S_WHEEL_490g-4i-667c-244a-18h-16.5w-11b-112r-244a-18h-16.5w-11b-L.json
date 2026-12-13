@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 667,
-        "area": 246,
+        "area": 244,
         "height": 18,
         "width": 16.5,
         "boundingHex": 11,
@@ -14,7 +14,7 @@
         "rate": 112.0,
         "areaINF": {
             "level": 0,
-            "value": 246.0
+            "value": 244.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 11.0
         }
     },
-    "displayLink": "https://files.mors.technology/VAN_BERLO_S_WHEEL/490g-667c-246a-4i-a5689b98.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P054/490g-4i-667c-246a-18h-16.5w-11b-112r-246a-18h-16.5w-11b-L",
-    "dataPath": "JOURNAL_I/VAN_BERLO_S_WHEEL/VAN_BERLO_S_WHEEL_490g-4i-667c-246a-18h-16.5w-11b-112r-246a-18h-16.5w-11b-L.solution"
+    "displayLink": "https://files.mors.technology/VAN_BERLO_S_WHEEL/490g-667c-244a-4i-b2b3dd94.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/bc917c56/P054/490g-4i-667c-244a-18h-16.5w-11b-112r-244a-18h-16.5w-11b-L",
+    "dataPath": "JOURNAL_I/VAN_BERLO_S_WHEEL/VAN_BERLO_S_WHEEL_490g-4i-667c-244a-18h-16.5w-11b-112r-244a-18h-16.5w-11b-L.solution",
+    "lastModified": "2026-12-13T10:40:49.463986421Z"
 }
