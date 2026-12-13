@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 2506,
-        "area": 3193,
+        "area": 3192,
         "height": 68,
         "width": null,
         "boundingHex": null,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/SURVEYING_MAGNET/90g-2506c-3193a-418i-24d5d609.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P262/90g-418i-2506c-3193a-68h-418r-126a2-10.392h1-L",
-    "dataPath": "JOURNAL_CVIII_II/SURVEYING_MAGNET/SURVEYING_MAGNET_90g-418i-2506c-3193a-68h-418r-126a2-10.392h1-L.solution"
+    "displayLink": "https://files.mors.technology/SURVEYING_MAGNET/90g-2506c-3192a-418i-5b0fb670.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c678ab1e/P262/90g-418i-2506c-3192a-68h-418r-126a2-10.392h1-L",
+    "dataPath": "JOURNAL_CVIII_II/SURVEYING_MAGNET/SURVEYING_MAGNET_90g-418i-2506c-3192a-68h-418r-126a2-10.392h1-L.solution",
+    "lastModified": "2026-12-13T11:18:43.479286088Z"
 }
