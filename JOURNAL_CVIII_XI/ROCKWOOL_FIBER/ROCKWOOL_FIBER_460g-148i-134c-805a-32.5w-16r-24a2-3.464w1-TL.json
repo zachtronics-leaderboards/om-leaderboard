@@ -2,7 +2,7 @@
     "puzzle": "ROCKWOOL_FIBER",
     "score": {
         "cost": 460,
-        "instructions": 150,
+        "instructions": 148,
         "overlap": false,
         "trackless": true,
         "cycles": 134,
@@ -23,8 +23,8 @@
         },
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/ROCKWOOL_FIBER/460g-134c-805a-150i-T-7742d166.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/dc6b40a2/P306/460g-150i-134c-805a-32.5w-16r-24a2-3.464w1-TL",
-    "dataPath": "JOURNAL_CVIII_XI/ROCKWOOL_FIBER/ROCKWOOL_FIBER_460g-150i-134c-805a-32.5w-16r-24a2-3.464w1-TL.solution",
-    "lastModified": "2026-12-02T04:02:23.169391973Z"
+    "displayLink": "https://files.mors.technology/ROCKWOOL_FIBER/460g-134c-805a-148i-T-41471636.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/d75f297c/P306/460g-148i-134c-805a-32.5w-16r-24a2-3.464w1-TL",
+    "dataPath": "JOURNAL_CVIII_XI/ROCKWOOL_FIBER/ROCKWOOL_FIBER_460g-148i-134c-805a-32.5w-16r-24a2-3.464w1-TL.solution",
+    "lastModified": "2026-12-13T08:44:17.929845015Z"
 }
