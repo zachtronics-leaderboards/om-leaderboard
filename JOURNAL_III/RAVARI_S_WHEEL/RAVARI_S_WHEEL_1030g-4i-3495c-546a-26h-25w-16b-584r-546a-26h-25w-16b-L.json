@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 3495,
-        "area": 547,
+        "area": 546,
         "height": 26,
         "width": 25.0,
         "boundingHex": 16,
@@ -14,7 +14,7 @@
         "rate": 584.0,
         "areaINF": {
             "level": 0,
-            "value": 547.0
+            "value": 546.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 16.0
         }
     },
-    "displayLink": "https://files.mors.technology/Ravaris-Wheel-1030g-3495c-547a-4i-26h-25w-584r-ab6477.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P064/1030g-4i-3495c-547a-26h-25w-16b-584r-547a-26h-25w-16b-L",
-    "dataPath": "JOURNAL_III/RAVARI_S_WHEEL/RAVARI_S_WHEEL_1030g-4i-3495c-547a-26h-25w-16b-584r-547a-26h-25w-16b-L.solution"
+    "displayLink": "https://files.mors.technology/RAVARI_S_WHEEL/1030g-3495c-546a-4i-f8fb68bc.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ef08770c/P064/1030g-4i-3495c-546a-26h-25w-16b-584r-546a-26h-25w-16b-L",
+    "dataPath": "JOURNAL_III/RAVARI_S_WHEEL/RAVARI_S_WHEEL_1030g-4i-3495c-546a-26h-25w-16b-584r-546a-26h-25w-16b-L.solution",
+    "lastModified": "2026-12-13T10:43:52.199268742Z"
 }
