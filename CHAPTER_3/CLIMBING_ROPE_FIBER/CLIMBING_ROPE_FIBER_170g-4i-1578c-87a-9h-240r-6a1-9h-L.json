@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 1578,
-        "area": 88,
+        "area": 87,
         "height": 9,
         "width": null,
         "boundingHex": null,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/CLIMBING_ROPE_FIBER/170g-1578c-88a-4i-902361e6.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P027/170g-4i-1578c-88a-9h-240r-6a1-9h-L",
-    "dataPath": "CHAPTER_3/CLIMBING_ROPE_FIBER/CLIMBING_ROPE_FIBER_170g-4i-1578c-88a-9h-240r-6a1-9h-L.solution"
+    "displayLink": "https://files.mors.technology/CLIMBING_ROPE_FIBER/170g-1578c-87a-4i-176f1c82.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/70bf377c/P027/170g-4i-1578c-87a-9h-240r-6a1-9h-L",
+    "dataPath": "CHAPTER_3/CLIMBING_ROPE_FIBER/CLIMBING_ROPE_FIBER_170g-4i-1578c-87a-9h-240r-6a1-9h-L.solution",
+    "lastModified": "2026-12-13T08:55:19.745261620Z"
 }
