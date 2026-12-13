@@ -1,7 +1,7 @@
 {
     "puzzle": "UNWINDING",
     "score": {
-        "cost": 110,
+        "cost": 105,
         "instructions": 12,
         "overlap": true,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNWINDING/110g-35c-29a-12i-O-0db3b2b1.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/994df18e/w1611998067/110g-12i-35c-29a-6h-5.5w-5b-6r-29a-6h-5.5w-5b-OL",
-    "dataPath": "TOURNAMENT_2019/UNWINDING/UNWINDING_110g-12i-35c-29a-6h-5.5w-5b-6r-29a-6h-5.5w-5b-OL.solution",
-    "lastModified": "2026-12-13T12:23:46.730362782Z"
+    "displayLink": "https://files.mors.technology/UNWINDING/105g-35c-29a-12i-O-1bf713ae.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f4fa07c7/w1611998067/105g-12i-35c-29a-6h-5.5w-5b-6r-29a-6h-5.5w-5b-OL",
+    "dataPath": "TOURNAMENT_2019/UNWINDING/UNWINDING_105g-12i-35c-29a-6h-5.5w-5b-6r-29a-6h-5.5w-5b-OL.solution",
+    "lastModified": "2026-12-13T13:45:10.155901419Z"
 }
