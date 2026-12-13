@@ -5,7 +5,7 @@
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 1343,
+        "cycles": 1335,
         "area": 494,
         "height": 24,
         "width": 23.5,
@@ -29,7 +29,8 @@
             "value": 17.0
         }
     },
-    "displayLink": "https://files.mors.technology/EXPLORER_S_SALVE/1040g-1343c-494a-4i-e4d904b6.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P059/1040g-4i-1343c-494a-24h-23.5w-17b-224r-494a-24h-23.5w-17b-L",
-    "dataPath": "JOURNAL_II/EXPLORER_S_SALVE/EXPLORER_S_SALVE_1040g-4i-1343c-494a-24h-23.5w-17b-224r-494a-24h-23.5w-17b-L.solution"
+    "displayLink": "https://files.mors.technology/EXPLORER_S_SALVE/1040g-1335c-494a-4i-c69fa28f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7e491119/P059/1040g-4i-1335c-494a-24h-23.5w-17b-224r-494a-24h-23.5w-17b-L",
+    "dataPath": "JOURNAL_II/EXPLORER_S_SALVE/EXPLORER_S_SALVE_1040g-4i-1335c-494a-24h-23.5w-17b-224r-494a-24h-23.5w-17b-L.solution",
+    "lastModified": "2026-12-13T10:42:30.078520207Z"
 }
