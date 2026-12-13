@@ -1,20 +1,20 @@
 {
     "puzzle": "ROCKET_PROPELLANT",
     "score": {
-        "cost": 185,
+        "cost": 175,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 2751,
-        "area": 51,
+        "cycles": 2511,
+        "area": 46,
         "height": 8,
         "width": 8.0,
         "boundingHex": 6,
         "looping": true,
-        "rate": 460.0,
+        "rate": 420.0,
         "areaINF": {
             "level": 0,
-            "value": 51.0
+            "value": 46.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/ROCKET_PROPELLANT/185g-2751c-51a-4i-24120ac1.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P019/185g-4i-2751c-51a-8h-8w-6b-460r-51a-8h-8w-6b-L",
-    "dataPath": "CHAPTER_2/ROCKET_PROPELLANT/ROCKET_PROPELLANT_185g-4i-2751c-51a-8h-8w-6b-460r-51a-8h-8w-6b-L.solution"
+    "displayLink": "https://files.mors.technology/ROCKET_PROPELLANT/175g-2511c-46a-4i-3deb0106.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b8ccb2e7/P019/175g-4i-2511c-46a-8h-8w-6b-420r-46a-8h-8w-6b-L",
+    "dataPath": "CHAPTER_2/ROCKET_PROPELLANT/ROCKET_PROPELLANT_175g-4i-2511c-46a-8h-8w-6b-420r-46a-8h-8w-6b-L.solution",
+    "lastModified": "2026-12-13T08:53:26.079124921Z"
 }
