@@ -1,0 +1,36 @@
+{
+    "puzzle": "WATER_PURIFIER",
+    "score": {
+        "cost": 340,
+        "instructions": 4,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 499,
+        "area": 205,
+        "height": 17,
+        "width": 15.5,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 84.0,
+        "areaINF": {
+            "level": 0,
+            "value": 205.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 17.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 15.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/WATER_PURIFIER/340g-499c-205a-4i-dc6c1d3a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7dfc47ae/P025/340g-4i-499c-205a-17h-15.5w-10b-84r-205a-17h-15.5w-10b-L",
+    "dataPath": "CHAPTER_3/WATER_PURIFIER/WATER_PURIFIER_340g-4i-499c-205a-17h-15.5w-10b-84r-205a-17h-15.5w-10b-L.solution",
+    "lastModified": "2026-12-13T08:54:54.339946362Z"
+}
