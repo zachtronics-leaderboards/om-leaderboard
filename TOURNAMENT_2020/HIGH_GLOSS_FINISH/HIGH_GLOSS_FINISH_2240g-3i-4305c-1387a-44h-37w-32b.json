@@ -1,0 +1,24 @@
+{
+    "puzzle": "HIGH_GLOSS_FINISH",
+    "score": {
+        "cost": 2240,
+        "instructions": 3,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 4305,
+        "area": 1387,
+        "height": 44,
+        "width": 37.0,
+        "boundingHex": 32,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/HIGH_GLOSS_FINISH/2240g-4305c-1387a-3i-ddc7a601.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b2476a85/w2501728349/2240g-3i-4305c-1387a-44h-37w-32b",
+    "dataPath": "TOURNAMENT_2020/HIGH_GLOSS_FINISH/HIGH_GLOSS_FINISH_2240g-3i-4305c-1387a-44h-37w-32b.solution",
+    "lastModified": "2026-12-13T11:43:33.758671796Z"
+}
