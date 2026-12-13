@@ -2,16 +2,16 @@
     "puzzle": "GREEN_VITRIOL",
     "score": {
         "cost": 640,
-        "instructions": 165,
+        "instructions": 163,
         "overlap": false,
         "trackless": false,
-        "cycles": 215,
+        "cycles": 210,
         "area": 72,
         "height": 2,
         "width": 19.0,
         "boundingHex": 20,
         "looping": true,
-        "rate": 32.0,
+        "rate": 31.0,
         "areaINF": {
             "level": 0,
             "value": 72.0
@@ -29,7 +29,8 @@
             "value": 20.0
         }
     },
-    "displayLink": "https://files.mors.technology/GREEN_VITRIOL/640g-215c-72a-165i-dc750d21.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P240/640g-165i-215c-72a-2h-19w-20b-32r-72a-2h-19w-20b-L",
-    "dataPath": "JOURNAL_XI/GREEN_VITRIOL/GREEN_VITRIOL_640g-165i-215c-72a-2h-19w-20b-32r-72a-2h-19w-20b-L.solution"
+    "displayLink": "https://files.mors.technology/GREEN_VITRIOL/640g-210c-72a-163i-15f3318d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/73f18883/P240/640g-163i-210c-72a-2h-19w-20b-31r-72a-2h-19w-20b-L",
+    "dataPath": "JOURNAL_XI/GREEN_VITRIOL/GREEN_VITRIOL_640g-163i-210c-72a-2h-19w-20b-31r-72a-2h-19w-20b-L.solution",
+    "lastModified": "2026-12-13T10:56:31.115152253Z"
 }
