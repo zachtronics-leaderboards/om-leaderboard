@@ -2,7 +2,7 @@
     "puzzle": "TEMPERED_GLASS",
     "score": {
         "cost": 455,
-        "instructions": 172,
+        "instructions": 169,
         "overlap": false,
         "trackless": false,
         "cycles": 122,
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/TEMPERED_GLASS/455g-122c-59a-172i-b3f775bb.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P301/455g-172i-122c-59a-19.5r-59a-L",
-    "dataPath": "JOURNAL_CVIII_X/TEMPERED_GLASS/TEMPERED_GLASS_455g-172i-122c-59a-19.5r-59a-L.solution"
+    "displayLink": "https://files.mors.technology/TEMPERED_GLASS/455g-122c-59a-169i-f4d37579.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2617f25a/P301/455g-169i-122c-59a-19.5r-59a-L",
+    "dataPath": "JOURNAL_CVIII_X/TEMPERED_GLASS/TEMPERED_GLASS_455g-169i-122c-59a-19.5r-59a-L.solution",
+    "lastModified": "2026-12-13T11:31:00.068723958Z"
 }
