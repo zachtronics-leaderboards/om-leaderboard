@@ -1,0 +1,36 @@
+{
+    "puzzle": "EVIL_ORE",
+    "score": {
+        "cost": 690,
+        "instructions": 48,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 466,
+        "area": 338,
+        "height": 27,
+        "width": 19.5,
+        "boundingHex": 17,
+        "looping": true,
+        "rate": 72.0,
+        "areaINF": {
+            "level": 0,
+            "value": 338.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 27.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 19.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 17.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/EVIL_ORE/690g-466c-338a-48i-T-0d2c88a5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4b75d9c6/w1698788220/690g-48i-466c-338a-27h-19.5w-17b-72r-338a-27h-19.5w-17b-TL",
+    "dataPath": "TOURNAMENT_2019/EVIL_ORE/EVIL_ORE_690g-48i-466c-338a-27h-19.5w-17b-72r-338a-27h-19.5w-17b-TL.solution",
+    "lastModified": "2026-12-13T19:35:16.790351788Z"
+}
