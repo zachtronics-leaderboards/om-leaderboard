@@ -1,17 +1,17 @@
 {
     "puzzle": "CANISTER_SHOT",
     "score": {
-        "cost": 1560,
+        "cost": 1550,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 11783,
+        "cycles": 11687,
         "area": 899,
         "height": 41,
         "width": 35.0,
         "boundingHex": 44,
         "looping": true,
-        "rate": 1968.0,
+        "rate": 1952.0,
         "areaINF": {
             "level": 1,
             "value": 10.0
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/CANISTER_SHOT/1560g-11783c-899a-4i-e0ed2ff5.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P270/1560g-4i-11783c-899a-41h-35w-44b-1968r-10a1-1h1-4w1-4b1-L",
-    "dataPath": "JOURNAL_CVIII_IV/CANISTER_SHOT/CANISTER_SHOT_1560g-4i-11783c-899a-41h-35w-44b-1968r-10a1-1h1-4w1-4b1-L.solution"
+    "displayLink": "https://files.mors.technology/CANISTER_SHOT/1550g-11687c-899a-4i-6e6dc3b6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/34aff14b/P270/1550g-4i-11687c-899a-41h-35w-44b-1952r-10a1-1h1-4w1-4b1-L",
+    "dataPath": "JOURNAL_CVIII_IV/CANISTER_SHOT/CANISTER_SHOT_1550g-4i-11687c-899a-41h-35w-44b-1952r-10a1-1h1-4w1-4b1-L.solution",
+    "lastModified": "2026-12-13T11:22:54.259298918Z"
 }
