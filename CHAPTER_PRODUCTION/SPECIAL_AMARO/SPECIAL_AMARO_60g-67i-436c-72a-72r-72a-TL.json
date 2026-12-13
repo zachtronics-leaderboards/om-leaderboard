@@ -2,7 +2,7 @@
     "puzzle": "SPECIAL_AMARO",
     "score": {
         "cost": 60,
-        "instructions": 69,
+        "instructions": 67,
         "overlap": false,
         "trackless": true,
         "cycles": 436,
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/Special-Amaro-60g-436c-72a-69i-7h-11w-72r-T-0534a6.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P083/60g-69i-436c-72a-72r-72a-TL",
-    "dataPath": "CHAPTER_PRODUCTION/SPECIAL_AMARO/SPECIAL_AMARO_60g-69i-436c-72a-72r-72a-TL.solution"
+    "displayLink": "https://files.mors.technology/SPECIAL_AMARO/60g-436c-72a-67i-T-6f400bb9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4f7e72e5/P083/60g-67i-436c-72a-72r-72a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/SPECIAL_AMARO/SPECIAL_AMARO_60g-67i-436c-72a-72r-72a-TL.solution",
+    "lastModified": "2026-12-13T10:39:50.534651363Z"
 }
