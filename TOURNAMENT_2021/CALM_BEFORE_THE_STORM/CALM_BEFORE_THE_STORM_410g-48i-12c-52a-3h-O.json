@@ -1,0 +1,24 @@
+{
+    "puzzle": "CALM_BEFORE_THE_STORM",
+    "score": {
+        "cost": 410,
+        "instructions": 48,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 12,
+        "area": 52,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/CALM_BEFORE_THE_STORM/410g-12c-52a-48i-O-33e7d3e6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/064c096b/w2450512434/410g-48i-12c-52a-3h-O",
+    "dataPath": "TOURNAMENT_2021/CALM_BEFORE_THE_STORM/CALM_BEFORE_THE_STORM_410g-48i-12c-52a-3h-O.solution",
+    "lastModified": "2026-12-13T16:24:37.747487507Z"
+}
