@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 6983,
-        "area": 1480,
+        "area": 1479,
         "height": 47,
         "width": null,
         "boundingHex": null,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/REFINED_BRONZE/2445g-6983c-1480a-3i-76382ff7.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P067/2445g-3i-6983c-1480a-47h-921r-6a1-68h-L",
-    "dataPath": "JOURNAL_III/REFINED_BRONZE/REFINED_BRONZE_2445g-3i-6983c-1480a-47h-921r-6a1-68h-L.solution"
+    "displayLink": "https://files.mors.technology/REFINED_BRONZE/2445g-6983c-1479a-3i-48140460.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0613b212/P067/2445g-3i-6983c-1479a-47h-921r-6a1-68h-L",
+    "dataPath": "JOURNAL_III/REFINED_BRONZE/REFINED_BRONZE_2445g-3i-6983c-1479a-47h-921r-6a1-68h-L.solution",
+    "lastModified": "2026-12-13T10:44:51.933212647Z"
 }
