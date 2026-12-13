@@ -1,0 +1,36 @@
+{
+    "puzzle": "PLASTIC",
+    "score": {
+        "cost": 110,
+        "instructions": 24,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 40,
+        "area": 81,
+        "height": 10,
+        "width": 9.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 6.5,
+        "areaINF": {
+            "level": 0,
+            "value": 81.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PLASTIC/110g-40c-81a-24i-T-bd111215.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/fda27755/w3210182753/110g-24i-40c-81a-10h-9.5w-7b-6.5r-81a-10h-9.5w-7b-TL",
+    "dataPath": "TOURNAMENT_2024/PLASTIC/PLASTIC_110g-24i-40c-81a-10h-9.5w-7b-6.5r-81a-10h-9.5w-7b-TL.solution",
+    "lastModified": "2026-12-13T08:51:18.528061962Z"
+}
