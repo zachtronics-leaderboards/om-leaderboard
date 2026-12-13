@@ -1,0 +1,36 @@
+{
+    "puzzle": "UNWINDING",
+    "score": {
+        "cost": 185,
+        "instructions": 2,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 120,
+        "area": 38,
+        "height": 5,
+        "width": 5.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 20.0,
+        "areaINF": {
+            "level": 0,
+            "value": 38.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/UNWINDING/185g-120c-38a-2i-O-a107458d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c6508028/w1611998067/185g-2i-120c-38a-5h-5.5w-7b-20r-38a-5h-5.5w-7b-OL",
+    "dataPath": "TOURNAMENT_2019/UNWINDING/UNWINDING_185g-2i-120c-38a-5h-5.5w-7b-20r-38a-5h-5.5w-7b-OL.solution",
+    "lastModified": "2026-12-13T13:21:24.929115846Z"
+}
