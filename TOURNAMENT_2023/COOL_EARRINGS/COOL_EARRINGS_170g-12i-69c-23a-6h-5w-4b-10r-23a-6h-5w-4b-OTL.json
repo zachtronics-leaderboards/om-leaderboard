@@ -1,0 +1,36 @@
+{
+    "puzzle": "COOL_EARRINGS",
+    "score": {
+        "cost": 170,
+        "instructions": 12,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 69,
+        "area": 23,
+        "height": 6,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 0,
+            "value": 23.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/COOL_EARRINGS/170g-69c-23a-12i-OT-3abcfeaa.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2381c7c6/w2946693353/170g-12i-69c-23a-6h-5w-4b-10r-23a-6h-5w-4b-OTL",
+    "dataPath": "TOURNAMENT_2023/COOL_EARRINGS/COOL_EARRINGS_170g-12i-69c-23a-6h-5w-4b-10r-23a-6h-5w-4b-OTL.solution",
+    "lastModified": "2026-12-13T12:24:52.094479806Z"
+}
