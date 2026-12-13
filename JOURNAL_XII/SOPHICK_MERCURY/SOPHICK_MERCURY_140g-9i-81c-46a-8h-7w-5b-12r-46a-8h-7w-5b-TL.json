@@ -5,13 +5,13 @@
         "instructions": 9,
         "overlap": false,
         "trackless": true,
-        "cycles": 100,
+        "cycles": 81,
         "area": 46,
         "height": 8,
         "width": 7.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 15.0,
+        "rate": 12.0,
         "areaINF": {
             "level": 0,
             "value": 46.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/SOPHICK_MERCURY/140g-100c-46a-9i-T-dc9b4bef.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P250/140g-9i-100c-46a-8h-7w-5b-15r-46a-8h-7w-5b-TL",
-    "dataPath": "JOURNAL_XII/SOPHICK_MERCURY/SOPHICK_MERCURY_140g-9i-100c-46a-8h-7w-5b-15r-46a-8h-7w-5b-TL.solution"
+    "displayLink": "https://files.mors.technology/SOPHICK_MERCURY/140g-81c-46a-9i-T-58db5310.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/687087a4/P250/140g-9i-81c-46a-8h-7w-5b-12r-46a-8h-7w-5b-TL",
+    "dataPath": "JOURNAL_XII/SOPHICK_MERCURY/SOPHICK_MERCURY_140g-9i-81c-46a-8h-7w-5b-12r-46a-8h-7w-5b-TL.solution",
+    "lastModified": "2026-12-13T10:57:50.742001661Z"
 }
