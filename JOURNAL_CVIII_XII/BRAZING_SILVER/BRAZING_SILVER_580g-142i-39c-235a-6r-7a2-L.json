@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 39,
-        "area": 237,
+        "area": 235,
         "height": null,
         "width": null,
         "boundingHex": null,
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/BRAZING_SILVER/580g-39c-237a-142i-6b110e87.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P310/580g-142i-39c-237a-6r-7a2-L",
-    "dataPath": "JOURNAL_CVIII_XII/BRAZING_SILVER/BRAZING_SILVER_580g-142i-39c-237a-6r-7a2-L.solution"
+    "displayLink": "https://files.mors.technology/BRAZING_SILVER/580g-39c-235a-142i-9de2c016.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4654677c/P310/580g-142i-39c-235a-6r-7a2-L",
+    "dataPath": "JOURNAL_CVIII_XII/BRAZING_SILVER/BRAZING_SILVER_580g-142i-39c-235a-6r-7a2-L.solution",
+    "lastModified": "2026-12-13T11:33:28.528624076Z"
 }
