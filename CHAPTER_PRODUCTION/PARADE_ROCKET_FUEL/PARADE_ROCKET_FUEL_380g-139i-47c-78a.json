@@ -2,7 +2,7 @@
     "puzzle": "PARADE_ROCKET_FUEL",
     "score": {
         "cost": 380,
-        "instructions": 141,
+        "instructions": 139,
         "overlap": false,
         "trackless": false,
         "cycles": 47,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/PARADE_ROCKET_FUEL/380g-47c-78a-141i-7d306d07.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P082/380g-141i-47c-78a",
-    "dataPath": "CHAPTER_PRODUCTION/PARADE_ROCKET_FUEL/PARADE_ROCKET_FUEL_380g-141i-47c-78a.solution"
+    "displayLink": "https://files.mors.technology/PARADE_ROCKET_FUEL/380g-47c-78a-139i-46b9f773.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/168154a1/P082/380g-139i-47c-78a",
+    "dataPath": "CHAPTER_PRODUCTION/PARADE_ROCKET_FUEL/PARADE_ROCKET_FUEL_380g-139i-47c-78a.solution",
+    "lastModified": "2026-12-13T10:40:27.688847392Z"
 }
