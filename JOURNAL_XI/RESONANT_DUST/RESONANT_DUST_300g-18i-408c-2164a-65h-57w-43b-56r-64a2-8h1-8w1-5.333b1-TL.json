@@ -5,13 +5,13 @@
         "instructions": 18,
         "overlap": false,
         "trackless": true,
-        "cycles": 640,
+        "cycles": 408,
         "area": 2164,
         "height": 65,
         "width": 57.0,
         "boundingHex": 43,
         "looping": true,
-        "rate": 88.0,
+        "rate": 56.0,
         "areaINF": {
             "level": 2,
             "value": 64.0
@@ -29,7 +29,8 @@
             "value": 5.333333333333333
         }
     },
-    "displayLink": "https://files.mors.technology/RADIO_RECEIVERS/300g-640c-2164a-18i-T-99362bde.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P243/300g-18i-640c-2164a-65h-57w-43b-88r-64a2-8h1-8w1-5.333b1-TL",
-    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_300g-18i-640c-2164a-65h-57w-43b-88r-64a2-8h1-8w1-5.333b1-TL.solution"
+    "displayLink": "https://files.mors.technology/RESONANT_DUST/300g-408c-2164a-18i-T-7ba33132.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4be4e508/P243/300g-18i-408c-2164a-65h-57w-43b-56r-64a2-8h1-8w1-5.333b1-TL",
+    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_300g-18i-408c-2164a-65h-57w-43b-56r-64a2-8h1-8w1-5.333b1-TL.solution",
+    "lastModified": "2026-12-13T10:57:18.464024945Z"
 }
