@@ -1,17 +1,17 @@
 {
     "puzzle": "MIST_OF_HALLUCINATION",
     "score": {
-        "cost": 330,
+        "cost": 320,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 543,
+        "cycles": 519,
         "area": 209,
         "height": 16,
         "width": 16.0,
         "boundingHex": 10,
         "looping": true,
-        "rate": 92.0,
+        "rate": 88.0,
         "areaINF": {
             "level": 0,
             "value": 209.0
@@ -29,7 +29,8 @@
             "value": 10.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIST_OF_HALLUCINATION/330g-543c-209a-4i-ab8ebf77.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P038/330g-4i-543c-209a-16h-16w-10b-92r-209a-16h-16w-10b-L",
-    "dataPath": "CHAPTER_5/MIST_OF_HALLUCINATION/MIST_OF_HALLUCINATION_330g-4i-543c-209a-16h-16w-10b-92r-209a-16h-16w-10b-L.solution"
+    "displayLink": "https://files.mors.technology/MIST_OF_HALLUCINATION/320g-519c-209a-4i-71e917aa.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f92f3869/P038/320g-4i-519c-209a-16h-16w-10b-88r-209a-16h-16w-10b-L",
+    "dataPath": "CHAPTER_5/MIST_OF_HALLUCINATION/MIST_OF_HALLUCINATION_320g-4i-519c-209a-16h-16w-10b-88r-209a-16h-16w-10b-L.solution",
+    "lastModified": "2026-12-13T10:37:21.242889806Z"
 }
