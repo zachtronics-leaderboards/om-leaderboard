@@ -1,17 +1,17 @@
 {
     "puzzle": "LODESTONE",
     "score": {
-        "cost": 1130,
+        "cost": 1120,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 5939,
-        "area": 695,
-        "height": 31,
+        "cycles": 5867,
+        "area": 682,
+        "height": 30,
         "width": 29.5,
         "boundingHex": 21,
         "looping": true,
-        "rate": 996.0,
+        "rate": 984.0,
         "areaINF": {
             "level": 1,
             "value": 2.0
@@ -29,7 +29,8 @@
             "value": 1.0
         }
     },
-    "displayLink": "https://files.mors.technology/LODESTONE/1130g-5939c-695a-4i-dd4ec7e8.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P256/1130g-4i-5939c-695a-31h-29.5w-21b-996r-2a1-41h-1w1-1b1-L",
-    "dataPath": "JOURNAL_CVIII_I/LODESTONE/LODESTONE_1130g-4i-5939c-695a-31h-29.5w-21b-996r-2a1-41h-1w1-1b1-L.solution"
+    "displayLink": "https://files.mors.technology/LODESTONE/1120g-5867c-682a-4i-625ca7f7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1290ec6f/P256/1120g-4i-5867c-682a-30h-29.5w-21b-984r-2a1-41h-1w1-1b1-L",
+    "dataPath": "JOURNAL_CVIII_I/LODESTONE/LODESTONE_1120g-4i-5867c-682a-30h-29.5w-21b-984r-2a1-41h-1w1-1b1-L.solution",
+    "lastModified": "2026-12-13T11:16:39.105657470Z"
 }
