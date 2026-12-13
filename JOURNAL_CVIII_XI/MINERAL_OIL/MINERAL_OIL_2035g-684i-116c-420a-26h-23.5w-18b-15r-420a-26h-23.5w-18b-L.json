@@ -1,7 +1,7 @@
 {
     "puzzle": "MINERAL_OIL",
     "score": {
-        "cost": 2055,
+        "cost": 2035,
         "instructions": 684,
         "overlap": false,
         "trackless": false,
@@ -29,7 +29,8 @@
             "value": 18.0
         }
     },
-    "displayLink": "https://files.mors.technology/MINERAL_OIL/2055g-116c-420a-684i-a9b1713b.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P307/2055g-684i-116c-420a-26h-23.5w-18b-15r-420a-26h-23.5w-18b-L",
-    "dataPath": "JOURNAL_CVIII_XI/MINERAL_OIL/MINERAL_OIL_2055g-684i-116c-420a-26h-23.5w-18b-15r-420a-26h-23.5w-18b-L.solution"
+    "displayLink": "https://files.mors.technology/MINERAL_OIL/2035g-116c-420a-684i-62d2679c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9f55cd8b/P307/2035g-684i-116c-420a-26h-23.5w-18b-15r-420a-26h-23.5w-18b-L",
+    "dataPath": "JOURNAL_CVIII_XI/MINERAL_OIL/MINERAL_OIL_2035g-684i-116c-420a-26h-23.5w-18b-15r-420a-26h-23.5w-18b-L.solution",
+    "lastModified": "2026-12-13T11:31:44.019667201Z"
 }
