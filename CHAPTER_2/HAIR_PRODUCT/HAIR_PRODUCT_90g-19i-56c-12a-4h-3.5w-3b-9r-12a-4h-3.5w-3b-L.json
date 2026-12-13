@@ -8,7 +8,7 @@
         "cycles": 56,
         "area": 12,
         "height": 4,
-        "width": 4.0,
+        "width": 3.5,
         "boundingHex": 3,
         "looping": true,
         "rate": 9.0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 4.0
+            "value": 3.5
         },
         "boundingHexINF": {
             "level": 0,
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/HAIR_PRODUCT/90g-56c-12a-19i-957c4638.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/b887be3c/P016/90g-19i-56c-12a-4h-4w-3b-9r-12a-4h-4w-3b-L",
-    "dataPath": "CHAPTER_2/HAIR_PRODUCT/HAIR_PRODUCT_90g-19i-56c-12a-4h-4w-3b-9r-12a-4h-4w-3b-L.solution",
-    "lastModified": "2026-12-13T03:30:32.538712471Z"
+    "displayLink": "https://files.mors.technology/HAIR_PRODUCT/90g-56c-12a-19i-93a84344.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/11625f20/P016/90g-19i-56c-12a-4h-3.5w-3b-9r-12a-4h-3.5w-3b-L",
+    "dataPath": "CHAPTER_2/HAIR_PRODUCT/HAIR_PRODUCT_90g-19i-56c-12a-4h-3.5w-3b-9r-12a-4h-3.5w-3b-L.solution",
+    "lastModified": "2026-12-13T03:47:54.286893219Z"
 }
