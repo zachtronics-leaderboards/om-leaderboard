@@ -2,10 +2,10 @@
     "puzzle": "SWORD_ALLOY",
     "score": {
         "cost": 65,
-        "instructions": 1149,
+        "instructions": 1148,
         "overlap": false,
         "trackless": false,
-        "cycles": 1149,
+        "cycles": 1148,
         "area": 137,
         "height": 15,
         "width": null,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/SWORD_ALLOY/65g-1149c-137a-1149i-ca27ea0b.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P033/65g-1149i-1149c-137a-15h",
-    "dataPath": "CHAPTER_4/SWORD_ALLOY/SWORD_ALLOY_65g-1149i-1149c-137a-15h.solution"
+    "displayLink": "https://files.mors.technology/SWORD_ALLOY/65g-1148c-137a-1148i-388d8ccc.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5bd8c61b/P033/65g-1148i-1148c-137a-15h",
+    "dataPath": "CHAPTER_4/SWORD_ALLOY/SWORD_ALLOY_65g-1148i-1148c-137a-15h.solution",
+    "lastModified": "2026-12-13T10:36:11.288662942Z"
 }
