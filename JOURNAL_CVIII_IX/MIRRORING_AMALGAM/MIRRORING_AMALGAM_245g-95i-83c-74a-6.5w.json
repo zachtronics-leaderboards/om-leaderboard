@@ -1,0 +1,24 @@
+{
+    "puzzle": "MIRRORING_AMALGAM",
+    "score": {
+        "cost": 245,
+        "instructions": 95,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 83,
+        "area": 74,
+        "height": null,
+        "width": 6.5,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/MIRRORING_AMALGAM/245g-83c-74a-95i-ad52204c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3224a643/P298/245g-95i-83c-74a-6.5w",
+    "dataPath": "JOURNAL_CVIII_IX/MIRRORING_AMALGAM/MIRRORING_AMALGAM_245g-95i-83c-74a-6.5w.solution",
+    "lastModified": "2026-12-13T08:44:00.490945419Z"
+}
