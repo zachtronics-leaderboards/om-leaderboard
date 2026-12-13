@@ -2,16 +2,16 @@
     "puzzle": "HAIR_PRODUCT",
     "score": {
         "cost": 70,
-        "instructions": 15,
+        "instructions": 13,
         "overlap": false,
         "trackless": true,
-        "cycles": 67,
+        "cycles": 57,
         "area": 17,
         "height": 5,
         "width": 4.5,
         "boundingHex": 3,
         "looping": true,
-        "rate": 11.0,
+        "rate": 9.0,
         "areaINF": {
             "level": 0,
             "value": 17.0
@@ -29,7 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/HAIR_PRODUCT/70g-67c-17a-15i-T-5b5b1858.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P016/70g-15i-67c-17a-5h-4.5w-3b-11r-17a-5h-4.5w-3b-TL",
-    "dataPath": "CHAPTER_2/HAIR_PRODUCT/HAIR_PRODUCT_70g-15i-67c-17a-5h-4.5w-3b-11r-17a-5h-4.5w-3b-TL.solution"
+    "displayLink": "https://files.mors.technology/HAIR_PRODUCT/70g-57c-17a-13i-T-1e077890.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/db294ce9/P016/70g-13i-57c-17a-5h-4.5w-3b-9r-17a-5h-4.5w-3b-TL",
+    "dataPath": "CHAPTER_2/HAIR_PRODUCT/HAIR_PRODUCT_70g-13i-57c-17a-5h-4.5w-3b-9r-17a-5h-4.5w-3b-TL.solution",
+    "lastModified": "2026-12-13T04:47:07.307356287Z"
 }
