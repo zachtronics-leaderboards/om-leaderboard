@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 929,
-        "area": 88,
+        "area": 84,
         "height": 11,
         "width": 10.0,
         "boundingHex": 7,
@@ -14,7 +14,7 @@
         "rate": 158.0,
         "areaINF": {
             "level": 0,
-            "value": 88.0
+            "value": 84.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/UMBRAL_MASCARA/100g-929c-88a-158i-237410ee.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P292/100g-158i-929c-88a-11h-10w-7b-158r-88a-11h-10w-7b-L",
-    "dataPath": "JOURNAL_CVIII_VIII/UMBRAL_MASCARA/UMBRAL_MASCARA_100g-158i-929c-88a-11h-10w-7b-158r-88a-11h-10w-7b-L.solution"
+    "displayLink": "https://files.mors.technology/UMBRAL_MASCARA/100g-929c-84a-158i-40d3cd8e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5f9fb812/P292/100g-158i-929c-84a-11h-10w-7b-158r-84a-11h-10w-7b-L",
+    "dataPath": "JOURNAL_CVIII_VIII/UMBRAL_MASCARA/UMBRAL_MASCARA_100g-158i-929c-84a-11h-10w-7b-158r-84a-11h-10w-7b-L.solution",
+    "lastModified": "2026-12-13T11:28:47.473112165Z"
 }
