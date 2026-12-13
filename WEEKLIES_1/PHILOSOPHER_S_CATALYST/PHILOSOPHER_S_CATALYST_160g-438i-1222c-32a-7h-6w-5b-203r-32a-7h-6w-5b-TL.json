@@ -1,0 +1,35 @@
+{
+    "puzzle": "PHILOSOPHER_S_CATALYST",
+    "score": {
+        "cost": 160,
+        "instructions": 438,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 1222,
+        "area": 32,
+        "height": 7,
+        "width": 6.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 203.0,
+        "areaINF": {
+            "level": 0,
+            "value": 32.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PHILOSOPHERS_CATALYST/160g-1222c-32a-438i-T-bf24ce5a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2868339730/160g-438i-1222c-32a-7h-6w-5b-203r-32a-7h-6w-5b-TL",
+    "dataPath": "WEEKLIES_1/PHILOSOPHER_S_CATALYST/PHILOSOPHER_S_CATALYST_160g-438i-1222c-32a-7h-6w-5b-203r-32a-7h-6w-5b-TL.solution"
+}

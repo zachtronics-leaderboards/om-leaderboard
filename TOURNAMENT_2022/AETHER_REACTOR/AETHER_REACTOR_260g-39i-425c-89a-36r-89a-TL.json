@@ -1,0 +1,27 @@
+{
+    "puzzle": "AETHER_REACTOR",
+    "score": {
+        "cost": 260,
+        "instructions": 39,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 425,
+        "area": 89,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 0,
+            "value": 89.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/AETHER_REACTOR/260g-425c-89a-39i-T-d51b348f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e065fdcb/w2788067624/260g-39i-425c-89a-36r-89a-TL",
+    "dataPath": "TOURNAMENT_2022/AETHER_REACTOR/AETHER_REACTOR_260g-39i-425c-89a-36r-89a-TL.solution",
+    "lastModified": "2026-12-07T17:31:54.974835465Z"
+}

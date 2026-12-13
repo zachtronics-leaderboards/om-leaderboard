@@ -1,0 +1,27 @@
+{
+    "puzzle": "GUNMETAL",
+    "score": {
+        "cost": 240,
+        "instructions": 35,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 196,
+        "area": 81,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 81.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/GUNMETAL/240g-196c-81a-35i-T-9ff50755.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4cb0071d/P272/240g-35i-196c-81a-30r-81a-TL",
+    "dataPath": "JOURNAL_CVIII_IV/GUNMETAL/GUNMETAL_240g-35i-196c-81a-30r-81a-TL.solution",
+    "lastModified": "2026-11-14T11:01:05.120973610Z"
+}

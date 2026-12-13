@@ -1,0 +1,36 @@
+{
+    "puzzle": "MIST_OF_CLARIFICATION",
+    "score": {
+        "cost": 790,
+        "instructions": 4,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1443,
+        "area": 395,
+        "height": 22,
+        "width": 17.5,
+        "boundingHex": 17,
+        "looping": true,
+        "rate": 244.0,
+        "areaINF": {
+            "level": 0,
+            "value": 395.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 22.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 17.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 17.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIST_OF_CLARIFICATION/790g-1443c-395a-4i-68385601.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b92bbd8c/P300/790g-4i-1443c-395a-22h-17.5w-17b-244r-395a-22h-17.5w-17b-L",
+    "dataPath": "JOURNAL_CVIII_X/MIST_OF_CLARIFICATION/MIST_OF_CLARIFICATION_790g-4i-1443c-395a-22h-17.5w-17b-244r-395a-22h-17.5w-17b-L.solution",
+    "lastModified": "2026-11-29T15:03:16.338186023Z"
+}

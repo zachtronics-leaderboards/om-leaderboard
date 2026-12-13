@@ -1,0 +1,24 @@
+{
+    "puzzle": "ARTIFICIAL_ORE",
+    "score": {
+        "cost": 70,
+        "instructions": 242,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1427,
+        "area": 44,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ARTIFICIAL_ORE/70g-1427c-44a-242i-cae6122d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0cd0021d/w2591419339/70g-242i-1427c-44a",
+    "dataPath": "WEEKLIES_1/ARTIFICIAL_ORE/ARTIFICIAL_ORE_70g-242i-1427c-44a.solution",
+    "lastModified": "2026-12-07T08:05:08.878952158Z"
+}
