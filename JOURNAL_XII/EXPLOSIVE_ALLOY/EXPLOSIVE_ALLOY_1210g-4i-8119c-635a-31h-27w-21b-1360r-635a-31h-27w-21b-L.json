@@ -1,20 +1,20 @@
 {
     "puzzle": "EXPLOSIVE_ALLOY",
     "score": {
-        "cost": 1230,
+        "cost": 1210,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 8311,
-        "area": 636,
+        "cycles": 8119,
+        "area": 635,
         "height": 31,
         "width": 27.0,
         "boundingHex": 21,
         "looping": true,
-        "rate": 1392.0,
+        "rate": 1360.0,
         "areaINF": {
             "level": 0,
-            "value": 636.0
+            "value": 635.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 21.0
         }
     },
-    "displayLink": "https://files.mors.technology/EXPLOSIVE_ALLOY/1230g-8311c-636a-4i-83651ebf.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P251/1230g-4i-8311c-636a-31h-27w-21b-1392r-636a-31h-27w-21b-L",
-    "dataPath": "JOURNAL_XII/EXPLOSIVE_ALLOY/EXPLOSIVE_ALLOY_1230g-4i-8311c-636a-31h-27w-21b-1392r-636a-31h-27w-21b-L.solution"
+    "displayLink": "https://files.mors.technology/EXPLOSIVE_ALLOY/1210g-8119c-635a-4i-e8103d78.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1b8c4d25/P251/1210g-4i-8119c-635a-31h-27w-21b-1360r-635a-31h-27w-21b-L",
+    "dataPath": "JOURNAL_XII/EXPLOSIVE_ALLOY/EXPLOSIVE_ALLOY_1210g-4i-8119c-635a-31h-27w-21b-1360r-635a-31h-27w-21b-L.solution",
+    "lastModified": "2026-12-13T11:16:17.739771362Z"
 }
