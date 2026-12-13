@@ -1,20 +1,20 @@
 {
     "puzzle": "MOSAIC_TESSERA",
     "score": {
-        "cost": 1990,
+        "cost": 1980,
         "instructions": 4,
         "overlap": false,
         "trackless": false,
-        "cycles": 3607,
-        "area": 1032,
+        "cycles": 3583,
+        "area": 1019,
         "height": 34,
         "width": 35.5,
         "boundingHex": 27,
         "looping": true,
-        "rate": 604.0,
+        "rate": 600.0,
         "areaINF": {
             "level": 0,
-            "value": 1032.0
+            "value": 1019.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 27.0
         }
     },
-    "displayLink": "https://files.mors.technology/MOSAIC_TESSERA/1990g-3607c-1032a-4i-154da8ad.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P304/1990g-4i-3607c-1032a-34h-35.5w-27b-604r-1032a-34h-35.5w-27b-L",
-    "dataPath": "JOURNAL_CVIII_X/MOSAIC_TESSERA/MOSAIC_TESSERA_1990g-4i-3607c-1032a-34h-35.5w-27b-604r-1032a-34h-35.5w-27b-L.solution"
+    "displayLink": "https://files.mors.technology/MOSAIC_TESSERA/1980g-3583c-1019a-4i-36fb69f4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8688d4bf/P304/1980g-4i-3583c-1019a-34h-35.5w-27b-600r-1019a-34h-35.5w-27b-L",
+    "dataPath": "JOURNAL_CVIII_X/MOSAIC_TESSERA/MOSAIC_TESSERA_1980g-4i-3583c-1019a-34h-35.5w-27b-600r-1019a-34h-35.5w-27b-L.solution",
+    "lastModified": "2026-12-13T11:30:17.067929253Z"
 }
