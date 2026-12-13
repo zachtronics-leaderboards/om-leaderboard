@@ -5,9 +5,9 @@
         "instructions": 129,
         "overlap": false,
         "trackless": false,
-        "cycles": 57,
-        "area": 786,
-        "height": 46,
+        "cycles": 55,
+        "area": 721,
+        "height": 42,
         "width": null,
         "boundingHex": null,
         "looping": true,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/IMMORTAL_FILAMENT/870g-57c-786a-129i-0a63fc76.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200326/870g-129i-57c-786a-46h-4r-16a2-4h1-L",
-    "dataPath": "TOURNAMENT_2026/IMMORTAL_FILAMENT/IMMORTAL_FILAMENT_870g-129i-57c-786a-46h-4r-16a2-4h1-L.solution"
+    "displayLink": "https://files.mors.technology/IMMORTAL_FILAMENT/870g-55c-721a-129i-ad9a3921.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/49fcf7fb/w3728200326/870g-129i-55c-721a-42h-4r-16a2-4h1-L",
+    "dataPath": "TOURNAMENT_2026/IMMORTAL_FILAMENT/IMMORTAL_FILAMENT_870g-129i-55c-721a-42h-4r-16a2-4h1-L.solution",
+    "lastModified": "2026-12-13T07:25:59.501833842Z"
 }
