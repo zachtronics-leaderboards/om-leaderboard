@@ -2,7 +2,7 @@
     "puzzle": "AETHER_DETECTOR",
     "score": {
         "cost": 120,
-        "instructions": 92,
+        "instructions": 90,
         "overlap": false,
         "trackless": true,
         "cycles": 197,
@@ -20,8 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/AETHER_DETECTOR/120g-197c-80a-92i-T-dbe92fdf.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/55369690/P077/120g-92i-197c-80a-31r-80a-TL",
-    "dataPath": "CHAPTER_PRODUCTION/AETHER_DETECTOR/AETHER_DETECTOR_120g-92i-197c-80a-31r-80a-TL.solution",
-    "lastModified": "2026-12-07T08:02:22.275902672Z"
+    "displayLink": "https://files.mors.technology/AETHER_DETECTOR/120g-197c-80a-90i-T-1d5c757c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0bcf6e6b/P077/120g-90i-197c-80a-31r-80a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/AETHER_DETECTOR/AETHER_DETECTOR_120g-90i-197c-80a-31r-80a-TL.solution",
+    "lastModified": "2026-12-13T08:39:31.100446049Z"
 }
