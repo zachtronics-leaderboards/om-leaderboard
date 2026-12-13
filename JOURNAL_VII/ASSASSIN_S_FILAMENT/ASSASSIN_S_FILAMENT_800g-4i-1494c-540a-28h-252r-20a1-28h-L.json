@@ -1,0 +1,30 @@
+{
+    "puzzle": "ASSASSIN_S_FILAMENT",
+    "score": {
+        "cost": 800,
+        "instructions": 4,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 1494,
+        "area": 540,
+        "height": 28,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 252.0,
+        "areaINF": {
+            "level": 1,
+            "value": 20.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 28.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ASSASSIN_S_FILAMENT/800g-1494c-540a-4i-9f2e9289.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5afb0428/P097/800g-4i-1494c-540a-28h-252r-20a1-28h-L",
+    "dataPath": "JOURNAL_VII/ASSASSIN_S_FILAMENT/ASSASSIN_S_FILAMENT_800g-4i-1494c-540a-28h-252r-20a1-28h-L.solution",
+    "lastModified": "2026-12-13T10:50:26.499224991Z"
+}
