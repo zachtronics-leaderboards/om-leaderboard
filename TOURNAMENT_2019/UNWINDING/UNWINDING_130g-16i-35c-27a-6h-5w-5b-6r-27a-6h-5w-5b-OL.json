@@ -2,19 +2,19 @@
     "puzzle": "UNWINDING",
     "score": {
         "cost": 130,
-        "instructions": 17,
+        "instructions": 16,
         "overlap": true,
         "trackless": false,
         "cycles": 35,
-        "area": 32,
+        "area": 27,
         "height": 6,
-        "width": 5.5,
+        "width": 5.0,
         "boundingHex": 5,
         "looping": true,
         "rate": 6.0,
         "areaINF": {
             "level": 0,
-            "value": 32.0
+            "value": 27.0
         },
         "heightINF": {
             "level": 0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 5.5
+            "value": 5.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNWINDING/130g-35c-32a-17i-O-760e76d6.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/c66b0de3/w1611998067/130g-17i-35c-32a-6h-5.5w-5b-6r-32a-6h-5.5w-5b-OL",
-    "dataPath": "TOURNAMENT_2019/UNWINDING/UNWINDING_130g-17i-35c-32a-6h-5.5w-5b-6r-32a-6h-5.5w-5b-OL.solution",
-    "lastModified": "2026-12-13T12:16:26.474270784Z"
+    "displayLink": "https://files.mors.technology/UNWINDING/130g-35c-27a-16i-O-824410ae.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/da1e8c83/w1611998067/130g-16i-35c-27a-6h-5w-5b-6r-27a-6h-5w-5b-OL",
+    "dataPath": "TOURNAMENT_2019/UNWINDING/UNWINDING_130g-16i-35c-27a-6h-5w-5b-6r-27a-6h-5w-5b-OL.solution",
+    "lastModified": "2026-12-13T12:21:05.540468365Z"
 }
