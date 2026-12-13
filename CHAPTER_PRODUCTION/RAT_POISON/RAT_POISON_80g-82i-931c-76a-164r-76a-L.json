@@ -5,7 +5,7 @@
         "instructions": 82,
         "overlap": false,
         "trackless": false,
-        "cycles": 969,
+        "cycles": 931,
         "area": 76,
         "height": null,
         "width": null,
@@ -20,7 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/Rat-Poison-80g-969c-76a-82i-9h-9w-164r-b93a4c.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P074/80g-82i-969c-76a-164r-76a-L",
-    "dataPath": "CHAPTER_PRODUCTION/RAT_POISON/RAT_POISON_80g-82i-969c-76a-164r-76a-L.solution"
+    "displayLink": "https://files.mors.technology/RAT_POISON/80g-931c-76a-82i-69e3d9b6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/50e586e0/P074/80g-82i-931c-76a-164r-76a-L",
+    "dataPath": "CHAPTER_PRODUCTION/RAT_POISON/RAT_POISON_80g-82i-931c-76a-164r-76a-L.solution",
+    "lastModified": "2026-12-13T10:39:29.275824844Z"
 }
