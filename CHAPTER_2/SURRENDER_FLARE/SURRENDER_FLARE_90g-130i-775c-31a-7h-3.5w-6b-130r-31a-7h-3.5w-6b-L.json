@@ -2,16 +2,16 @@
     "puzzle": "SURRENDER_FLARE",
     "score": {
         "cost": 90,
-        "instructions": 132,
+        "instructions": 130,
         "overlap": false,
         "trackless": false,
-        "cycles": 787,
+        "cycles": 775,
         "area": 31,
         "height": 7,
         "width": 3.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 132.0,
+        "rate": 130.0,
         "areaINF": {
             "level": 0,
             "value": 31.0
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/SURRENDER_FLARE/90g-787c-31a-132i-bfdf1059.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P022/90g-132i-787c-31a-7h-3.5w-6b-132r-31a-7h-3.5w-6b-L",
-    "dataPath": "CHAPTER_2/SURRENDER_FLARE/SURRENDER_FLARE_90g-132i-787c-31a-7h-3.5w-6b-132r-31a-7h-3.5w-6b-L.solution"
+    "displayLink": "https://files.mors.technology/SURRENDER_FLARE/90g-775c-31a-130i-abe69494.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3f397932/P022/90g-130i-775c-31a-7h-3.5w-6b-130r-31a-7h-3.5w-6b-L",
+    "dataPath": "CHAPTER_2/SURRENDER_FLARE/SURRENDER_FLARE_90g-130i-775c-31a-7h-3.5w-6b-130r-31a-7h-3.5w-6b-L.solution",
+    "lastModified": "2026-12-13T08:54:26.281114404Z"
 }
