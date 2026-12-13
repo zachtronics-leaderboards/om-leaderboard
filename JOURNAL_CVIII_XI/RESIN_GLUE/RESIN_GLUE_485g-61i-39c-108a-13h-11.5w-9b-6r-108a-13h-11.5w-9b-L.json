@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": false,
         "cycles": 39,
-        "area": 111,
+        "area": 108,
         "height": 13,
-        "width": 12.5,
+        "width": 11.5,
         "boundingHex": 9,
         "looping": true,
         "rate": 6.0,
         "areaINF": {
             "level": 0,
-            "value": 111.0
+            "value": 108.0
         },
         "heightINF": {
             "level": 0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 12.5
+            "value": 11.5
         },
         "boundingHexINF": {
             "level": 0,
             "value": 9.0
         }
     },
-    "displayLink": "https://files.mors.technology/RESIN_GLUE/485g-39c-111a-61i-6dc0dc58.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/b8c6a51c/P309/485g-61i-39c-111a-13h-12.5w-9b-6r-111a-13h-12.5w-9b-L",
-    "dataPath": "JOURNAL_CVIII_XI/RESIN_GLUE/RESIN_GLUE_485g-61i-39c-111a-13h-12.5w-9b-6r-111a-13h-12.5w-9b-L.solution",
-    "lastModified": "2026-10-19T07:50:40.870749107Z"
+    "displayLink": "https://files.mors.technology/RESIN_GLUE/485g-39c-108a-61i-7cd0ed5f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/084fbb14/P309/485g-61i-39c-108a-13h-11.5w-9b-6r-108a-13h-11.5w-9b-L",
+    "dataPath": "JOURNAL_CVIII_XI/RESIN_GLUE/RESIN_GLUE_485g-61i-39c-108a-13h-11.5w-9b-6r-108a-13h-11.5w-9b-L.solution",
+    "lastModified": "2026-12-13T11:32:44.706918935Z"
 }
