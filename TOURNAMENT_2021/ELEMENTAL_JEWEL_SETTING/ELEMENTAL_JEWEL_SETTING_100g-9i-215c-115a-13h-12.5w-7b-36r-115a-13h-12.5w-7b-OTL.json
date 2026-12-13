@@ -1,0 +1,36 @@
+{
+    "puzzle": "ELEMENTAL_JEWEL_SETTING",
+    "score": {
+        "cost": 100,
+        "instructions": 9,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 215,
+        "area": 115,
+        "height": 13,
+        "width": 12.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 0,
+            "value": 115.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 12.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ELEMENTAL_JEWEL_SETTING/100g-215c-115a-9i-OT-7537d0ca.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c2b472e6/w2450512809/100g-9i-215c-115a-13h-12.5w-7b-36r-115a-13h-12.5w-7b-OTL",
+    "dataPath": "TOURNAMENT_2021/ELEMENTAL_JEWEL_SETTING/ELEMENTAL_JEWEL_SETTING_100g-9i-215c-115a-13h-12.5w-7b-36r-115a-13h-12.5w-7b-OTL.solution",
+    "lastModified": "2026-12-13T12:17:19.086131837Z"
+}
