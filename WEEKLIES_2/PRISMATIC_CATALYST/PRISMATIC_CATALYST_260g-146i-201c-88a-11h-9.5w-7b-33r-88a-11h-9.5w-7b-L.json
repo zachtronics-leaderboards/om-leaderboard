@@ -5,13 +5,13 @@
         "instructions": 146,
         "overlap": false,
         "trackless": false,
-        "cycles": 212,
+        "cycles": 201,
         "area": 88,
         "height": 11,
         "width": 9.5,
         "boundingHex": 7,
         "looping": true,
-        "rate": 35.0,
+        "rate": 33.0,
         "areaINF": {
             "level": 0,
             "value": 88.0
@@ -29,7 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/PRISMATIC_CATALYST/260g-212c-88a-146i-382a1a87.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3817955190/260g-146i-212c-88a-11h-9.5w-7b-35r-88a-11h-9.5w-7b-L",
-    "dataPath": "WEEKLIES_2/PRISMATIC_CATALYST/PRISMATIC_CATALYST_260g-146i-212c-88a-11h-9.5w-7b-35r-88a-11h-9.5w-7b-L.solution"
+    "displayLink": "https://files.mors.technology/PRISMATIC_CATALYST/260g-201c-88a-146i-35ab2c9c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8b6637dd/w3817955190/260g-146i-201c-88a-11h-9.5w-7b-33r-88a-11h-9.5w-7b-L",
+    "dataPath": "WEEKLIES_2/PRISMATIC_CATALYST/PRISMATIC_CATALYST_260g-146i-201c-88a-11h-9.5w-7b-33r-88a-11h-9.5w-7b-L.solution",
+    "lastModified": "2026-12-13T08:46:54.714299688Z"
 }
