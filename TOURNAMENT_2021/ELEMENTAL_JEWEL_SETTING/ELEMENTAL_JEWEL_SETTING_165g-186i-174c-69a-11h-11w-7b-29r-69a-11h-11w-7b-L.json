@@ -5,7 +5,7 @@
         "instructions": 186,
         "overlap": false,
         "trackless": false,
-        "cycles": 176,
+        "cycles": 174,
         "area": 69,
         "height": 11,
         "width": 11.0,
@@ -29,7 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/Elemental-Jewel-Setting-165g-176c-69a-186i-11h-11w-29r-f052a9.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2450512809/165g-186i-176c-69a-11h-11w-7b-29r-69a-11h-11w-7b-L",
-    "dataPath": "TOURNAMENT_2021/ELEMENTAL_JEWEL_SETTING/ELEMENTAL_JEWEL_SETTING_165g-186i-176c-69a-11h-11w-7b-29r-69a-11h-11w-7b-L.solution"
+    "displayLink": "https://files.mors.technology/ELEMENTAL_JEWEL_SETTING/165g-174c-69a-186i-cd2e7b26.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6d0d6c05/w2450512809/165g-186i-174c-69a-11h-11w-7b-29r-69a-11h-11w-7b-L",
+    "dataPath": "TOURNAMENT_2021/ELEMENTAL_JEWEL_SETTING/ELEMENTAL_JEWEL_SETTING_165g-186i-174c-69a-11h-11w-7b-29r-69a-11h-11w-7b-L.solution",
+    "lastModified": "2026-12-13T08:49:20.131448330Z"
 }
