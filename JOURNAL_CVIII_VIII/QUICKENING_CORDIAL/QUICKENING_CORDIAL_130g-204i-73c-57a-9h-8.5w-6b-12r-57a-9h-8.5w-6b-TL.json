@@ -5,13 +5,13 @@
         "instructions": 204,
         "overlap": false,
         "trackless": true,
-        "cycles": 74,
+        "cycles": 73,
         "area": 57,
         "height": 9,
         "width": 8.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 12.2,
+        "rate": 12.0,
         "areaINF": {
             "level": 0,
             "value": 57.0
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/QUICKENING_CORDIAL/130g-74c-57a-204i-T-66d2603b.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P290/130g-204i-74c-57a-9h-8.5w-6b-12.2r-57a-9h-8.5w-6b-TL",
-    "dataPath": "JOURNAL_CVIII_VIII/QUICKENING_CORDIAL/QUICKENING_CORDIAL_130g-204i-74c-57a-9h-8.5w-6b-12.2r-57a-9h-8.5w-6b-TL.solution"
+    "displayLink": "https://files.mors.technology/QUICKENING_CORDIAL/130g-73c-57a-204i-T-e0425ddf.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b3d30c54/P290/130g-204i-73c-57a-9h-8.5w-6b-12r-57a-9h-8.5w-6b-TL",
+    "dataPath": "JOURNAL_CVIII_VIII/QUICKENING_CORDIAL/QUICKENING_CORDIAL_130g-204i-73c-57a-9h-8.5w-6b-12r-57a-9h-8.5w-6b-TL.solution",
+    "lastModified": "2026-12-13T08:42:26.269385114Z"
 }
