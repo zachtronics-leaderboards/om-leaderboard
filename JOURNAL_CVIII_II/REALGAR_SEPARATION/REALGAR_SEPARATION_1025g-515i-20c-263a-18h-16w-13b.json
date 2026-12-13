@@ -1,0 +1,24 @@
+{
+    "puzzle": "REALGAR_SEPARATION",
+    "score": {
+        "cost": 1025,
+        "instructions": 515,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 20,
+        "area": 263,
+        "height": 18,
+        "width": 16.0,
+        "boundingHex": 13,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/REALGAR_SEPARATION/1025g-20c-263a-515i-6c356a1a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/590f638e/P264/1025g-515i-20c-263a-18h-16w-13b",
+    "dataPath": "JOURNAL_CVIII_II/REALGAR_SEPARATION/REALGAR_SEPARATION_1025g-515i-20c-263a-18h-16w-13b.solution",
+    "lastModified": "2026-12-13T11:19:20.320668986Z"
+}
