@@ -6,19 +6,19 @@
         "overlap": false,
         "trackless": false,
         "cycles": 68,
-        "area": 357,
-        "height": 24,
+        "area": 355,
+        "height": 23,
         "width": 22.0,
         "boundingHex": 15,
         "looping": true,
         "rate": 5.5,
         "areaINF": {
             "level": 0,
-            "value": 372.0
+            "value": 370.0
         },
         "heightINF": {
             "level": 0,
-            "value": 24.0
+            "value": 23.0
         },
         "widthINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 15.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIST_OF_GLACIATION/1385g-68c-357a-2912i-fdcc8d9c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P283/1385g-2912i-68c-357a-24h-22w-15b-5.5r-372a-24h-22w-15b-L",
-    "dataPath": "JOURNAL_CVIII_VI/MIST_OF_GLACIATION/MIST_OF_GLACIATION_1385g-2912i-68c-357a-24h-22w-15b-5.5r-372a-24h-22w-15b-L.solution"
+    "displayLink": "https://files.mors.technology/MIST_OF_GLACIATION/1385g-68c-355a-2912i-8a12c7a0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/36f0fda5/P283/1385g-2912i-68c-355a-23h-22w-15b-5.5r-370a-23h-22w-15b-L",
+    "dataPath": "JOURNAL_CVIII_VI/MIST_OF_GLACIATION/MIST_OF_GLACIATION_1385g-2912i-68c-355a-23h-22w-15b-5.5r-370a-23h-22w-15b-L.solution",
+    "lastModified": "2026-12-13T11:26:13.531264427Z"
 }
