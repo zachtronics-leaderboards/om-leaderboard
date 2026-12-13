@@ -1,0 +1,36 @@
+{
+    "puzzle": "HEALTH_TONIC",
+    "score": {
+        "cost": 85,
+        "instructions": 128,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 44,
+        "area": 93,
+        "height": 12,
+        "width": 8.5,
+        "boundingHex": 8,
+        "looping": false,
+        "rate": 1.0,
+        "areaINF": {
+            "level": 0,
+            "value": 142.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/HEALTH_TONIC/85g-44c-93a-128i-O-0674e2d1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f4793005/P014/85g-128i-44c-93a-12h-8.5w-8b-1r-142a-14h-11.5w-9b-O",
+    "dataPath": "CHAPTER_1/HEALTH_TONIC/HEALTH_TONIC_85g-128i-44c-93a-12h-8.5w-8b-1r-142a-14h-11.5w-9b-O.solution",
+    "lastModified": "2026-12-13T00:18:40.835555593Z"
+}
