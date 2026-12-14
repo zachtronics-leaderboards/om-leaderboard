@@ -1,0 +1,31 @@
+{
+    "puzzle": "REFINED_BRONZE",
+    "score": {
+        "cost": 260,
+        "instructions": 146,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 215,
+        "area": 122,
+        "height": 13,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 1,
+            "value": 6.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/REFINED_BRONZE/260g-215c-122a-146i-670b99fd.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/66647493/P067/260g-146i-215c-122a-13h-30r-6a1-13h-L",
+    "dataPath": "JOURNAL_III/REFINED_BRONZE/REFINED_BRONZE_260g-146i-215c-122a-13h-30r-6a1-13h-L.solution",
+    "lastModified": "2026-12-14T10:34:13.390215280Z",
+    "comment": "Modenia inspo by jinyous B F 1"
+}
