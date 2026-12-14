@@ -7,7 +7,7 @@
         "trackless": false,
         "cycles": 118,
         "area": 96,
-        "height": 7,
+        "height": 6,
         "width": null,
         "boundingHex": null,
         "looping": true,
@@ -18,13 +18,13 @@
         },
         "heightINF": {
             "level": 0,
-            "value": 7.0
+            "value": 6.0
         },
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/VAN_BERLO_S_CHAIN/150g-118c-96a-60i-6736081c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/36b9001b/P055/150g-60i-118c-96a-7h-18r-12a1-7h-L",
-    "dataPath": "JOURNAL_I/VAN_BERLO_S_CHAIN/VAN_BERLO_S_CHAIN_150g-60i-118c-96a-7h-18r-12a1-7h-L.solution",
-    "lastModified": "2026-12-11T08:36:10.797489641Z"
+    "displayLink": "https://i.postimg.cc/d0KzBfwP/712-Van-Berlo-s-Chain-B-S4-150G-118C-96A-60I-11P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/7ea518c6/P055/150g-60i-118c-96a-6h-18r-12a1-6h-L",
+    "dataPath": "JOURNAL_I/VAN_BERLO_S_CHAIN/VAN_BERLO_S_CHAIN_150g-60i-118c-96a-6h-18r-12a1-6h-L.solution",
+    "lastModified": "2026-12-14T01:17:23.441019668Z"
 }
