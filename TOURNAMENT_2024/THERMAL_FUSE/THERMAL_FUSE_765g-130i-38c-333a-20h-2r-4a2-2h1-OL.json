@@ -1,0 +1,30 @@
+{
+    "puzzle": "THERMAL_FUSE",
+    "score": {
+        "cost": 765,
+        "instructions": 130,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 38,
+        "area": 333,
+        "height": 20,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 2.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/qvnCnrJC/OVERLAP-857-Thermal-Fuse-B-RG-4A-765G-38o-333A-130I-48P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/81e3eebb/w3210188410/765g-130i-38c-333a-20h-2r-4a2-2h1-OL",
+    "dataPath": "TOURNAMENT_2024/THERMAL_FUSE/THERMAL_FUSE_765g-130i-38c-333a-20h-2r-4a2-2h1-OL.solution",
+    "lastModified": "2026-12-14T08:08:19.597343241Z"
+}
