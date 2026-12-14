@@ -1,0 +1,36 @@
+{
+    "puzzle": "LAMBENT_II_IX",
+    "score": {
+        "cost": 350,
+        "instructions": 127,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 101,
+        "area": 65,
+        "height": 10,
+        "width": 7.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 16.0,
+        "areaINF": {
+            "level": 0,
+            "value": 65.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 7.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/FK97wL4B/715-Lambent-II-IX-B-RG-350G-101C-65A-127I-24P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/ce41736f/P058/350g-127i-101c-65a-10h-7.5w-8b-16r-65a-10h-7.5w-8b-L",
+    "dataPath": "JOURNAL_I/LAMBENT_II_IX/LAMBENT_II_IX_350g-127i-101c-65a-10h-7.5w-8b-16r-65a-10h-7.5w-8b-L.solution",
+    "lastModified": "2026-12-14T08:06:41.338401784Z"
+}
