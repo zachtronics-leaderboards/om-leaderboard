@@ -1,0 +1,36 @@
+{
+    "puzzle": "LEAVENING_AGENT",
+    "score": {
+        "cost": 630,
+        "instructions": 139,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 58,
+        "area": 59,
+        "height": 11,
+        "width": 8.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 8.0,
+        "areaINF": {
+            "level": 0,
+            "value": 59.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/630g-58c-59a-139i-T-5ab0fd0a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5801998f/P287/630g-139i-58c-59a-11h-8.5w-7b-8r-59a-11h-8.5w-7b-TL",
+    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_630g-139i-58c-59a-11h-8.5w-7b-8r-59a-11h-8.5w-7b-TL.solution",
+    "lastModified": "2026-12-14T12:16:12.268355017Z"
+}
