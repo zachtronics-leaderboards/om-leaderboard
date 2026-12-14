@@ -1,0 +1,30 @@
+{
+    "puzzle": "THERMAL_FUSE",
+    "score": {
+        "cost": 815,
+        "instructions": 118,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 38,
+        "area": 387,
+        "height": 22,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 2.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/Z53y3mbB/OVERLAP-857-Thermal-Fuse-B-RX-4A-815G-38o-387A-118I-48P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/8c1db127/w3210188410/815g-118i-38c-387a-22h-2r-4a2-2h1-OL",
+    "dataPath": "TOURNAMENT_2024/THERMAL_FUSE/THERMAL_FUSE_815g-118i-38c-387a-22h-2r-4a2-2h1-OL.solution",
+    "lastModified": "2026-12-14T08:08:43.174489461Z"
+}
