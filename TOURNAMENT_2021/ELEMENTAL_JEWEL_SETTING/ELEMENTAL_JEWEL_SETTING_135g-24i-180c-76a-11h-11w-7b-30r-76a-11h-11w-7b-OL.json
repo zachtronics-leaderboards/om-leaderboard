@@ -6,7 +6,7 @@
         "overlap": true,
         "trackless": false,
         "cycles": 180,
-        "area": 79,
+        "area": 76,
         "height": 11,
         "width": 11.0,
         "boundingHex": 7,
@@ -14,7 +14,7 @@
         "rate": 30.0,
         "areaINF": {
             "level": 0,
-            "value": 79.0
+            "value": 76.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/ELEMENTAL_JEWEL_SETTING/135g-180c-79a-24i-O-b08fc1ad.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/d71e3c4d/w2450512809/135g-24i-180c-79a-11h-11w-7b-30r-79a-11h-11w-7b-OL",
-    "dataPath": "TOURNAMENT_2021/ELEMENTAL_JEWEL_SETTING/ELEMENTAL_JEWEL_SETTING_135g-24i-180c-79a-11h-11w-7b-30r-79a-11h-11w-7b-OL.solution",
-    "lastModified": "2026-12-13T12:39:08.534656313Z"
+    "displayLink": "https://i.postimg.cc/7ZVwjtXn/OVERLAP-978-21W8-Eleme-Jewel-B-S-S4-135G-180o-76A-24I-9P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/fcacc92d/w2450512809/135g-24i-180c-76a-11h-11w-7b-30r-76a-11h-11w-7b-OL",
+    "dataPath": "TOURNAMENT_2021/ELEMENTAL_JEWEL_SETTING/ELEMENTAL_JEWEL_SETTING_135g-24i-180c-76a-11h-11w-7b-30r-76a-11h-11w-7b-OL.solution",
+    "lastModified": "2026-12-14T08:09:44.532253574Z"
 }
