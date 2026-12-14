@@ -1,0 +1,36 @@
+{
+    "puzzle": "EYEDROPS_OF_IRRITATION",
+    "score": {
+        "cost": 530,
+        "instructions": 12,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 115,
+        "area": 85,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 18.0,
+        "areaINF": {
+            "level": 0,
+            "value": 85.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/EYEDROPS_OF_IRRITATION/530g-115c-85a-12i-OT-3ed97b6d.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/46fff57f/w3817959733/530g-12i-115c-85a-11h-10w-7b-18r-85a-11h-10w-7b-OTL",
+    "dataPath": "WEEKLIES_2/EYEDROPS_OF_IRRITATION/EYEDROPS_OF_IRRITATION_530g-12i-115c-85a-11h-10w-7b-18r-85a-11h-10w-7b-OTL.solution",
+    "lastModified": "2026-12-14T07:22:17.213434828Z"
+}
