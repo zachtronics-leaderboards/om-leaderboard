@@ -1,7 +1,7 @@
 {
     "puzzle": "LEAVENING_AGENT",
     "score": {
-        "cost": 730,
+        "cost": 710,
         "instructions": 145,
         "overlap": false,
         "trackless": true,
@@ -29,8 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/730g-58c-67a-145i-T-3ca6445c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/a66d4404/P287/730g-145i-58c-67a-11h-8.5w-8b-8r-67a-11h-8.5w-8b-TL",
-    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_730g-145i-58c-67a-11h-8.5w-8b-8r-67a-11h-8.5w-8b-TL.solution",
-    "lastModified": "2026-12-14T08:16:15.662902352Z"
+    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/710g-58c-67a-145i-T-2569b0fd.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a1cbeb8d/P287/710g-145i-58c-67a-11h-8.5w-8b-8r-67a-11h-8.5w-8b-TL",
+    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_710g-145i-58c-67a-11h-8.5w-8b-8r-67a-11h-8.5w-8b-TL.solution",
+    "lastModified": "2026-12-14T08:18:05.305249129Z"
 }
