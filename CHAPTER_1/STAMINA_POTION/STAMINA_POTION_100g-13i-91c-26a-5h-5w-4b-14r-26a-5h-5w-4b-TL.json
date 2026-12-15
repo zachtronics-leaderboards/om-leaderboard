@@ -1,0 +1,36 @@
+{
+    "puzzle": "STAMINA_POTION",
+    "score": {
+        "cost": 100,
+        "instructions": 13,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 91,
+        "area": 26,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 14.0,
+        "areaINF": {
+            "level": 0,
+            "value": 26.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/STAMINA_POTION/100g-91c-26a-13i-T-8e97669e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e5187b4a/P015/100g-13i-91c-26a-5h-5w-4b-14r-26a-5h-5w-4b-TL",
+    "dataPath": "CHAPTER_1/STAMINA_POTION/STAMINA_POTION_100g-13i-91c-26a-5h-5w-4b-14r-26a-5h-5w-4b-TL.solution",
+    "lastModified": "2026-12-15T07:12:26.443228747Z"
+}
