@@ -1,7 +1,7 @@
 {
     "puzzle": "VOLATILITY_AND_TRANQUILITY",
     "score": {
-        "cost": 315,
+        "cost": 295,
         "instructions": 27,
         "overlap": true,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/VOLATILITY_AND_TRANQUILITY/315g-75c-44a-27i-O-22b9f888.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/de56a97a/w2501727977/315g-27i-75c-44a-8h-6.5w-5b-12r-44a-8h-6.5w-5b-OL",
-    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_315g-27i-75c-44a-8h-6.5w-5b-12r-44a-8h-6.5w-5b-OL.solution",
-    "lastModified": "2026-12-15T20:13:01.208928398Z"
+    "displayLink": "https://files.mors.technology/VOLATILITY_AND_TRANQUILITY/295g-75c-44a-27i-O-c2bb0177.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/fccae8a1/w2501727977/295g-27i-75c-44a-8h-6.5w-5b-12r-44a-8h-6.5w-5b-OL",
+    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_295g-27i-75c-44a-8h-6.5w-5b-12r-44a-8h-6.5w-5b-OL.solution",
+    "lastModified": "2026-12-15T20:51:15.889172618Z"
 }
