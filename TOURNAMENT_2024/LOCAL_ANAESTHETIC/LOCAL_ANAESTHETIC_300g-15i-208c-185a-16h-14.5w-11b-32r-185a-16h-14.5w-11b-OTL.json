@@ -1,0 +1,36 @@
+{
+    "puzzle": "LOCAL_ANAESTHETIC",
+    "score": {
+        "cost": 300,
+        "instructions": 15,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 208,
+        "area": 185,
+        "height": 16,
+        "width": 14.5,
+        "boundingHex": 11,
+        "looping": true,
+        "rate": 32.0,
+        "areaINF": {
+            "level": 0,
+            "value": 185.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 16.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 14.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 11.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LOCAL_ANAESTHETIC/300g-208c-185a-15i-OT-f40b07e7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ba29b8cd/w3210168922/300g-15i-208c-185a-16h-14.5w-11b-32r-185a-16h-14.5w-11b-OTL",
+    "dataPath": "TOURNAMENT_2024/LOCAL_ANAESTHETIC/LOCAL_ANAESTHETIC_300g-15i-208c-185a-16h-14.5w-11b-32r-185a-16h-14.5w-11b-OTL.solution",
+    "lastModified": "2026-12-15T03:34:29.940045180Z"
+}
