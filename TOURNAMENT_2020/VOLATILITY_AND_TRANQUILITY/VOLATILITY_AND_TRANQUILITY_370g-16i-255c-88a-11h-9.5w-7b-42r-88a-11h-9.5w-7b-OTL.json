@@ -5,7 +5,7 @@
         "instructions": 16,
         "overlap": true,
         "trackless": true,
-        "cycles": 257,
+        "cycles": 255,
         "area": 88,
         "height": 11,
         "width": 9.5,
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/VOLATILITY_AND_TRANQUILITY/370g-257c-88a-16i-OT-1be53040.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/b3254e02/w2501727977/370g-16i-257c-88a-11h-9.5w-7b-42r-88a-11h-9.5w-7b-OTL",
-    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_370g-16i-257c-88a-11h-9.5w-7b-42r-88a-11h-9.5w-7b-OTL.solution",
-    "lastModified": "2026-12-15T09:16:51.739603508Z"
+    "displayLink": "https://files.mors.technology/VOLATILITY_AND_TRANQUILITY/370g-255c-88a-16i-OT-c555c927.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/77c3921f/w2501727977/370g-16i-255c-88a-11h-9.5w-7b-42r-88a-11h-9.5w-7b-OTL",
+    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_370g-16i-255c-88a-11h-9.5w-7b-42r-88a-11h-9.5w-7b-OTL.solution",
+    "lastModified": "2026-12-15T20:01:25.943034973Z"
 }
