@@ -1,0 +1,24 @@
+{
+    "puzzle": "REFINED_BRONZE",
+    "score": {
+        "cost": 270,
+        "instructions": 853,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 190,
+        "area": 117,
+        "height": 15,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/YSRGhWZc/734-Refined-Bronze-B-X-S-NL-E-270G-190C-117A-853I-21P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/94a130bd/P067/270g-853i-190c-117a-15h",
+    "dataPath": "JOURNAL_III/REFINED_BRONZE/REFINED_BRONZE_270g-853i-190c-117a-15h.solution",
+    "lastModified": "2026-12-15T11:50:36.683579496Z"
+}
