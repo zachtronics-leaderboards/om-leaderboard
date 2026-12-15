@@ -5,13 +5,13 @@
         "instructions": 124,
         "overlap": false,
         "trackless": true,
-        "cycles": 205,
+        "cycles": 190,
         "area": 77,
         "height": 9,
         "width": 10.5,
         "boundingHex": 8,
         "looping": true,
-        "rate": 30.0,
+        "rate": 27.0,
         "areaINF": {
             "level": 0,
             "value": 77.0
@@ -29,8 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNIVERSAL_SOLVENT/300g-205c-77a-124i-T-8483178c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/170b4bf3/P043/300g-124i-205c-77a-9h-10.5w-8b-30r-77a-9h-10.5w-8b-TL",
-    "dataPath": "CHAPTER_5/UNIVERSAL_SOLVENT/UNIVERSAL_SOLVENT_300g-124i-205c-77a-9h-10.5w-8b-30r-77a-9h-10.5w-8b-TL.solution",
-    "lastModified": "2026-12-15T06:35:43.615721495Z"
+    "displayLink": "https://files.mors.technology/UNIVERSAL_SOLVENT/300g-190c-77a-124i-T-50d15552.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b7ae6262/P043/300g-124i-190c-77a-9h-10.5w-8b-27r-77a-9h-10.5w-8b-TL",
+    "dataPath": "CHAPTER_5/UNIVERSAL_SOLVENT/UNIVERSAL_SOLVENT_300g-124i-190c-77a-9h-10.5w-8b-27r-77a-9h-10.5w-8b-TL.solution",
+    "lastModified": "2026-12-15T09:12:13.391293623Z"
 }
