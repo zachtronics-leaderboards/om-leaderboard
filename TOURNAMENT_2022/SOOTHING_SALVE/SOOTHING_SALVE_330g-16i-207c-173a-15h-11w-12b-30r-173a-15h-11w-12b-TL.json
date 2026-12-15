@@ -1,0 +1,36 @@
+{
+    "puzzle": "SOOTHING_SALVE",
+    "score": {
+        "cost": 330,
+        "instructions": 16,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 207,
+        "area": 173,
+        "height": 15,
+        "width": 11.0,
+        "boundingHex": 12,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 173.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 15.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 12.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SOOTHING_SALVE/330g-207c-173a-16i-T-c3c7b257.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/dd77fa0e/w2788066865/330g-16i-207c-173a-15h-11w-12b-30r-173a-15h-11w-12b-TL",
+    "dataPath": "TOURNAMENT_2022/SOOTHING_SALVE/SOOTHING_SALVE_330g-16i-207c-173a-15h-11w-12b-30r-173a-15h-11w-12b-TL.solution",
+    "lastModified": "2026-12-15T02:35:27.284757631Z"
+}
