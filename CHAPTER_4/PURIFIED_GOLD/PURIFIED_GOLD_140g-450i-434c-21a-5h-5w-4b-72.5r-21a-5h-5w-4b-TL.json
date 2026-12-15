@@ -1,0 +1,37 @@
+{
+    "puzzle": "PURIFIED_GOLD",
+    "score": {
+        "cost": 140,
+        "instructions": 450,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 434,
+        "area": 21,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 72.5,
+        "areaINF": {
+            "level": 0,
+            "value": 21.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PURIFIED_GOLD/140g-434c-21a-450i-T-9b1a3ef5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3a0ad78c/P036/140g-450i-434c-21a-5h-5w-4b-72.5r-21a-5h-5w-4b-TL",
+    "dataPath": "CHAPTER_4/PURIFIED_GOLD/PURIFIED_GOLD_140g-450i-434c-21a-5h-5w-4b-72.5r-21a-5h-5w-4b-TL.solution",
+    "lastModified": "2026-12-15T23:14:28.613008885Z",
+    "comment": "By Awebud with cost optimization tip by <@326900967876329473>"
+}
