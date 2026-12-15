@@ -1,0 +1,36 @@
+{
+    "puzzle": "PATTERN_METAL",
+    "score": {
+        "cost": 440,
+        "instructions": 193,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 189,
+        "area": 86,
+        "height": 11,
+        "width": 8.5,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 30.0,
+        "areaINF": {
+            "level": 0,
+            "value": 86.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PATTERN_METAL/440g-189c-86a-193i-36448477.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8d4ee9c7/P221/440g-193i-189c-86a-11h-8.5w-9b-30r-86a-11h-8.5w-9b-L",
+    "dataPath": "DRM_CHAPTER_3/PATTERN_METAL/PATTERN_METAL_440g-193i-189c-86a-11h-8.5w-9b-30r-86a-11h-8.5w-9b-L.solution",
+    "lastModified": "2026-12-15T23:23:38.846337569Z"
+}
