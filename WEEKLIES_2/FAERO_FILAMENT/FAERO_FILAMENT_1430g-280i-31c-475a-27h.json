@@ -1,0 +1,25 @@
+{
+    "puzzle": "FAERO_FILAMENT",
+    "score": {
+        "cost": 1430,
+        "instructions": 280,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 31,
+        "area": 475,
+        "height": 27,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/FAERO_FILAMENT/1430g-31c-475a-280i-0fe96015.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/de64ed25/w3817956797/1430g-280i-31c-475a-27h",
+    "dataPath": "WEEKLIES_2/FAERO_FILAMENT/FAERO_FILAMENT_1430g-280i-31c-475a-27h.solution",
+    "lastModified": "2026-12-15T08:05:43.594662619Z",
+    "comment": "25c is theory min but the geometry and spacing to get the second polymer in that time is extremely tricky. needs revision by a C-main"
+}
