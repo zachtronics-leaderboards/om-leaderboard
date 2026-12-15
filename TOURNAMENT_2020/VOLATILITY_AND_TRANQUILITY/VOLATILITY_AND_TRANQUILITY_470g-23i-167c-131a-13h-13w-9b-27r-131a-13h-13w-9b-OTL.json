@@ -1,0 +1,36 @@
+{
+    "puzzle": "VOLATILITY_AND_TRANQUILITY",
+    "score": {
+        "cost": 470,
+        "instructions": 23,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 167,
+        "area": 131,
+        "height": 13,
+        "width": 13.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 27.0,
+        "areaINF": {
+            "level": 0,
+            "value": 131.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VOLATILITY_AND_TRANQUILITY/470g-167c-131a-23i-OT-b3316ad7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0ff3220f/w2501727977/470g-23i-167c-131a-13h-13w-9b-27r-131a-13h-13w-9b-OTL",
+    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_470g-23i-167c-131a-13h-13w-9b-27r-131a-13h-13w-9b-OTL.solution",
+    "lastModified": "2026-12-15T07:40:14.422215844Z"
+}
