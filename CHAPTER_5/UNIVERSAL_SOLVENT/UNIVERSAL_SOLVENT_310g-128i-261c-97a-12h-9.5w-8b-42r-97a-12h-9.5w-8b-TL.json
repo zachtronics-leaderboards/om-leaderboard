@@ -2,7 +2,7 @@
     "puzzle": "UNIVERSAL_SOLVENT",
     "score": {
         "cost": 310,
-        "instructions": 130,
+        "instructions": 128,
         "overlap": false,
         "trackless": true,
         "cycles": 261,
@@ -29,8 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNIVERSAL_SOLVENT/310g-261c-97a-130i-T-260441da.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/b2c96e79/P043/310g-130i-261c-97a-12h-9.5w-8b-42r-97a-12h-9.5w-8b-TL",
-    "dataPath": "CHAPTER_5/UNIVERSAL_SOLVENT/UNIVERSAL_SOLVENT_310g-130i-261c-97a-12h-9.5w-8b-42r-97a-12h-9.5w-8b-TL.solution",
-    "lastModified": "2026-12-15T00:51:44.183749422Z"
+    "displayLink": "https://files.mors.technology/UNIVERSAL_SOLVENT/310g-261c-97a-128i-T-4244c6ce.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4457c9a3/P043/310g-128i-261c-97a-12h-9.5w-8b-42r-97a-12h-9.5w-8b-TL",
+    "dataPath": "CHAPTER_5/UNIVERSAL_SOLVENT/UNIVERSAL_SOLVENT_310g-128i-261c-97a-12h-9.5w-8b-42r-97a-12h-9.5w-8b-TL.solution",
+    "lastModified": "2026-12-15T02:27:38.957937817Z"
 }
