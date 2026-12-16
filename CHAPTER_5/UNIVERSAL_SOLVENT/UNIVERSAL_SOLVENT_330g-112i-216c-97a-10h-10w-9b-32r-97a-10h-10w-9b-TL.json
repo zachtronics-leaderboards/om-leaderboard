@@ -1,0 +1,36 @@
+{
+    "puzzle": "UNIVERSAL_SOLVENT",
+    "score": {
+        "cost": 330,
+        "instructions": 112,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 216,
+        "area": 97,
+        "height": 10,
+        "width": 10.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 32.0,
+        "areaINF": {
+            "level": 0,
+            "value": 97.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/UNIVERSAL_SOLVENT/330g-216c-97a-112i-T-f02e8115.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e4bdcecc/P043/330g-112i-216c-97a-10h-10w-9b-32r-97a-10h-10w-9b-TL",
+    "dataPath": "CHAPTER_5/UNIVERSAL_SOLVENT/UNIVERSAL_SOLVENT_330g-112i-216c-97a-10h-10w-9b-32r-97a-10h-10w-9b-TL.solution",
+    "lastModified": "2026-12-16T03:32:06.186504696Z"
+}
