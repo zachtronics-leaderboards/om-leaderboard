@@ -1,0 +1,27 @@
+{
+    "puzzle": "ALCHEMIST_S_CLAY",
+    "score": {
+        "cost": 220,
+        "instructions": 22,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 432,
+        "area": 82,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 72.0,
+        "areaINF": {
+            "level": 0,
+            "value": 82.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ALCHEMIST_S_CLAY/220g-432c-82a-22i-T-5fe5392e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6ad32ef0/w3728200093/220g-22i-432c-82a-72r-82a-TL",
+    "dataPath": "TOURNAMENT_2026/ALCHEMIST_S_CLAY/ALCHEMIST_S_CLAY_220g-22i-432c-82a-72r-82a-TL.solution",
+    "lastModified": "2026-12-16T15:05:45.780264499Z"
+}
