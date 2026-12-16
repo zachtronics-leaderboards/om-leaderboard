@@ -1,0 +1,24 @@
+{
+    "puzzle": "REACTIVE_CINNABAR",
+    "score": {
+        "cost": 1245,
+        "instructions": 142,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 24,
+        "area": 149,
+        "height": 15,
+        "width": 13.0,
+        "boundingHex": 10,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/REACTIVE_CINNABAR/1245g-24c-149a-142i-O-895a0483.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0f78d7c7/P056/1245g-142i-24c-149a-15h-13w-10b-O",
+    "dataPath": "JOURNAL_I/REACTIVE_CINNABAR/REACTIVE_CINNABAR_1245g-142i-24c-149a-15h-13w-10b-O.solution",
+    "lastModified": "2026-12-16T13:19:59.864178449Z"
+}
