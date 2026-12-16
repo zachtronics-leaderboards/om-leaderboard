@@ -1,0 +1,36 @@
+{
+    "puzzle": "PURIFIED_GOLD",
+    "score": {
+        "cost": 80,
+        "instructions": 64,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 768,
+        "area": 8,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 128.0,
+        "areaINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PURIFIED_GOLD/80g-768c-8a-64i-OT-e975f5da.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e36f3aa5/P036/80g-64i-768c-8a-3h-3w-3b-128r-8a-3h-3w-3b-OTL",
+    "dataPath": "CHAPTER_4/PURIFIED_GOLD/PURIFIED_GOLD_80g-64i-768c-8a-3h-3w-3b-128r-8a-3h-3w-3b-OTL.solution",
+    "lastModified": "2026-12-16T01:20:48.212454385Z"
+}
