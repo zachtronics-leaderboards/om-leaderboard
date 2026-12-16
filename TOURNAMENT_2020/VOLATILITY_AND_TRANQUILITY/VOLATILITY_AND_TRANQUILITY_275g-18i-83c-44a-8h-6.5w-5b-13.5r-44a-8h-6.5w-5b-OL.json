@@ -1,0 +1,36 @@
+{
+    "puzzle": "VOLATILITY_AND_TRANQUILITY",
+    "score": {
+        "cost": 275,
+        "instructions": 18,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 83,
+        "area": 44,
+        "height": 8,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 13.5,
+        "areaINF": {
+            "level": 0,
+            "value": 44.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/ncBtzzxf/OVERLAP-944-20W4-Volatility-And-Tranquility-B-S4-2-3T-275G-83o-44A-18I-22P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/8e86d518/w2501727977/275g-18i-83c-44a-8h-6.5w-5b-13.5r-44a-8h-6.5w-5b-OL",
+    "dataPath": "TOURNAMENT_2020/VOLATILITY_AND_TRANQUILITY/VOLATILITY_AND_TRANQUILITY_275g-18i-83c-44a-8h-6.5w-5b-13.5r-44a-8h-6.5w-5b-OL.solution",
+    "lastModified": "2026-12-16T05:40:32.437132892Z"
+}
