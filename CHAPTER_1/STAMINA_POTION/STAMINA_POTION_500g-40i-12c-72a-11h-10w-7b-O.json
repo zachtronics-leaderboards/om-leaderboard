@@ -1,0 +1,24 @@
+{
+    "puzzle": "STAMINA_POTION",
+    "score": {
+        "cost": 500,
+        "instructions": 40,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 12,
+        "area": 72,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 7,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/pLHnSpCs/OVERLAP-108-Stamina-Potion-B-CX-NL-E-500G-12o-72A-40I-40P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/44a52eb2/P015/500g-40i-12c-72a-11h-10w-7b-O",
+    "dataPath": "CHAPTER_1/STAMINA_POTION/STAMINA_POTION_500g-40i-12c-72a-11h-10w-7b-O.solution",
+    "lastModified": "2026-12-16T05:39:39.962478024Z"
+}
