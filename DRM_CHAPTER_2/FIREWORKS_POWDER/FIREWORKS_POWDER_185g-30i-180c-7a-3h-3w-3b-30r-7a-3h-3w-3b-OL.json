@@ -1,17 +1,17 @@
 {
     "puzzle": "FIREWORKS_POWDER",
     "score": {
-        "cost": 225,
-        "instructions": 32,
+        "cost": 185,
+        "instructions": 30,
         "overlap": true,
         "trackless": false,
-        "cycles": 192,
+        "cycles": 180,
         "area": 7,
         "height": 3,
         "width": 3.0,
         "boundingHex": 3,
         "looping": true,
-        "rate": 32.0,
+        "rate": 30.0,
         "areaINF": {
             "level": 0,
             "value": 7.0
@@ -29,8 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/FIREWORKS_POWDER/225g-192c-7a-32i-O-2ace1873.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/97055c1e/P211/225g-32i-192c-7a-3h-3w-3b-32r-7a-3h-3w-3b-OL",
-    "dataPath": "DRM_CHAPTER_2/FIREWORKS_POWDER/FIREWORKS_POWDER_225g-32i-192c-7a-3h-3w-3b-32r-7a-3h-3w-3b-OL.solution",
-    "lastModified": "2026-12-17T21:14:00.516539074Z"
+    "displayLink": "https://files.mors.technology/FIREWORKS_POWDER/185g-180c-7a-30i-O-154cdff6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b5cd3f4f/P211/185g-30i-180c-7a-3h-3w-3b-30r-7a-3h-3w-3b-OL",
+    "dataPath": "DRM_CHAPTER_2/FIREWORKS_POWDER/FIREWORKS_POWDER_185g-30i-180c-7a-3h-3w-3b-30r-7a-3h-3w-3b-OL.solution",
+    "lastModified": "2026-12-17T21:33:35.835629964Z"
 }
