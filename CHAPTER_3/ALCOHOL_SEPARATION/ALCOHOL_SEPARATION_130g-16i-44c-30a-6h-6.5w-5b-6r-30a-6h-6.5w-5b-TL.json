@@ -1,0 +1,36 @@
+{
+    "puzzle": "ALCOHOL_SEPARATION",
+    "score": {
+        "cost": 130,
+        "instructions": 16,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 44,
+        "area": 30,
+        "height": 6,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 30.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ALCOHOL_SEPARATION/130g-44c-30a-16i-T-86e4afb8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3d869862/P024/130g-16i-44c-30a-6h-6.5w-5b-6r-30a-6h-6.5w-5b-TL",
+    "dataPath": "CHAPTER_3/ALCOHOL_SEPARATION/ALCOHOL_SEPARATION_130g-16i-44c-30a-6h-6.5w-5b-6r-30a-6h-6.5w-5b-TL.solution",
+    "lastModified": "2026-12-17T02:47:41.056692443Z"
+}
