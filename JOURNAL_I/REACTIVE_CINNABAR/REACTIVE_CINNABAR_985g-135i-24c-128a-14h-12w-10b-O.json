@@ -1,0 +1,24 @@
+{
+    "puzzle": "REACTIVE_CINNABAR",
+    "score": {
+        "cost": 985,
+        "instructions": 135,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 24,
+        "area": 128,
+        "height": 14,
+        "width": 12.0,
+        "boundingHex": 10,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/KYGfB1SZ/OVERLAP-713-Reactive-Cinnabar-B-CAX-NL-E-985G-24o-128A-135I-67P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/d4a07f8c/P056/985g-135i-24c-128a-14h-12w-10b-O",
+    "dataPath": "JOURNAL_I/REACTIVE_CINNABAR/REACTIVE_CINNABAR_985g-135i-24c-128a-14h-12w-10b-O.solution",
+    "lastModified": "2026-12-17T07:57:43.148253258Z"
+}
