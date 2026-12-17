@@ -1,0 +1,37 @@
+{
+    "puzzle": "MARTIAL_REGULUS",
+    "score": {
+        "cost": 110,
+        "instructions": 30,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 71,
+        "area": 21,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 12.0,
+        "areaINF": {
+            "level": 0,
+            "value": 21.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/110g-71c-21a-30i-OT-9b6282b6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a76fa228/w2827119474/110g-30i-71c-21a-5h-5w-4b-12r-21a-5h-5w-4b-OTL",
+    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_110g-30i-71c-21a-5h-5w-4b-12r-21a-5h-5w-4b-OTL.solution",
+    "lastModified": "2026-12-17T22:29:01.725797757Z",
+    "comment": "baby's first category record (it was just regular sum before)"
+}
