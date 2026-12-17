@@ -5,7 +5,7 @@
         "instructions": 15,
         "overlap": true,
         "trackless": true,
-        "cycles": 90,
+        "cycles": 89,
         "area": 20,
         "height": 5,
         "width": 5.0,
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/60g-90c-20a-15i-OT-259cc6e2.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/82229505/w2827119474/60g-15i-90c-20a-5h-5w-4b-15r-20a-5h-5w-4b-OTL",
-    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_60g-15i-90c-20a-5h-5w-4b-15r-20a-5h-5w-4b-OTL.solution",
-    "lastModified": "2026-12-17T23:53:08.704233650Z"
+    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/60g-89c-20a-15i-OT-fcf0eea5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b43b15c2/w2827119474/60g-15i-89c-20a-5h-5w-4b-15r-20a-5h-5w-4b-OTL",
+    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_60g-15i-89c-20a-5h-5w-4b-15r-20a-5h-5w-4b-OTL.solution",
+    "lastModified": "2026-12-17T23:55:15.077237663Z"
 }
