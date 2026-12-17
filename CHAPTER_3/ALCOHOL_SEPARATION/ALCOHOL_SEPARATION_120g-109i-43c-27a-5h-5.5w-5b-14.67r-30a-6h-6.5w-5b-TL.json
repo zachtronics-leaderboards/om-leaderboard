@@ -11,7 +11,7 @@
         "width": 5.5,
         "boundingHex": 5,
         "looping": true,
-        "rate": 21.0,
+        "rate": 14.67,
         "areaINF": {
             "level": 0,
             "value": 30.0
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/ALCOHOL_SEPARATION/120g-43c-27a-109i-T-b31ce282.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/f1354838/P024/120g-109i-43c-27a-5h-5.5w-5b-21r-30a-6h-6.5w-5b-TL",
-    "dataPath": "CHAPTER_3/ALCOHOL_SEPARATION/ALCOHOL_SEPARATION_120g-109i-43c-27a-5h-5.5w-5b-21r-30a-6h-6.5w-5b-TL.solution",
-    "lastModified": "2026-12-17T12:34:08.817835620Z"
+    "displayLink": "https://files.mors.technology/ALCOHOL_SEPARATION/120g-43c-27a-109i-T-2e8db5b2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/92efebc9/P024/120g-109i-43c-27a-5h-5.5w-5b-14.67r-30a-6h-6.5w-5b-TL",
+    "dataPath": "CHAPTER_3/ALCOHOL_SEPARATION/ALCOHOL_SEPARATION_120g-109i-43c-27a-5h-5.5w-5b-14.67r-30a-6h-6.5w-5b-TL.solution",
+    "lastModified": "2026-12-17T13:27:41.986472394Z"
 }
