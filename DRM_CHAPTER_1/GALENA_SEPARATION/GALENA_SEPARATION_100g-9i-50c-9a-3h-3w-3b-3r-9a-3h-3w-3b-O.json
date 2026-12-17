@@ -8,7 +8,7 @@
         "cycles": 50,
         "area": 9,
         "height": 3,
-        "width": 3.5,
+        "width": 3.0,
         "boundingHex": 3,
         "looping": false,
         "rate": 3.0,
@@ -22,14 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 3.5
+            "value": 3.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/GALENA_SEPARATION/100g-50c-9a-9i-O-3e5498e1.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P207/100g-9i-50c-9a-3h-3.5w-3b-3r-9a-3h-3.5w-3b-O",
-    "dataPath": "DRM_CHAPTER_1/GALENA_SEPARATION/GALENA_SEPARATION_100g-9i-50c-9a-3h-3.5w-3b-3r-9a-3h-3.5w-3b-O.solution"
+    "displayLink": "https://files.mors.technology/GALENA_SEPARATION/100g-50c-9a-9i-O-399c0d74.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2af1200c/P207/100g-9i-50c-9a-3h-3w-3b-3r-9a-3h-3w-3b-O",
+    "dataPath": "DRM_CHAPTER_1/GALENA_SEPARATION/GALENA_SEPARATION_100g-9i-50c-9a-3h-3w-3b-3r-9a-3h-3w-3b-O.solution",
+    "lastModified": "2026-12-17T06:00:29.432305534Z"
 }
