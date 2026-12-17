@@ -1,0 +1,30 @@
+{
+    "puzzle": "CELESTIAL_THREAD",
+    "score": {
+        "cost": 220,
+        "instructions": 78,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 166,
+        "area": 97,
+        "height": 8,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 23.0,
+        "areaINF": {
+            "level": 1,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/CELESTIAL_THREAD/220g-166c-97a-78i-9ba825dd.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6891d326/P101/220g-78i-166c-97a-8h-23r-8a1-8h-L",
+    "dataPath": "JOURNAL_VIII/CELESTIAL_THREAD/CELESTIAL_THREAD_220g-78i-166c-97a-8h-23r-8a1-8h-L.solution",
+    "lastModified": "2026-12-17T23:59:05.162267777Z"
+}
