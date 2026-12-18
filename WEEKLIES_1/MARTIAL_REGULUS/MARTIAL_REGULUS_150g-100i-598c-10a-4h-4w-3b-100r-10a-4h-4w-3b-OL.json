@@ -1,0 +1,36 @@
+{
+    "puzzle": "MARTIAL_REGULUS",
+    "score": {
+        "cost": 150,
+        "instructions": 100,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 598,
+        "area": 10,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 100.0,
+        "areaINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/150g-598c-10a-100i-O-2203eb7a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7e3d23b6/w2827119474/150g-100i-598c-10a-4h-4w-3b-100r-10a-4h-4w-3b-OL",
+    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_150g-100i-598c-10a-4h-4w-3b-100r-10a-4h-4w-3b-OL.solution",
+    "lastModified": "2026-12-18T02:10:18.004703427Z"
+}
