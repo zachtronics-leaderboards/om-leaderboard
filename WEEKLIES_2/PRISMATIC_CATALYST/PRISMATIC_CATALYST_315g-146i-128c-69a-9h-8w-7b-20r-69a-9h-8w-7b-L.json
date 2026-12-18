@@ -1,0 +1,36 @@
+{
+    "puzzle": "PRISMATIC_CATALYST",
+    "score": {
+        "cost": 315,
+        "instructions": 146,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 128,
+        "area": 69,
+        "height": 9,
+        "width": 8.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 20.0,
+        "areaINF": {
+            "level": 0,
+            "value": 69.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/PRISMATIC_CATALYST/315g-128c-69a-146i-32d1cf47.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/60816a6e/w3817955190/315g-146i-128c-69a-9h-8w-7b-20r-69a-9h-8w-7b-L",
+    "dataPath": "WEEKLIES_2/PRISMATIC_CATALYST/PRISMATIC_CATALYST_315g-146i-128c-69a-9h-8w-7b-20r-69a-9h-8w-7b-L.solution",
+    "lastModified": "2026-12-18T05:52:36.718839042Z"
+}
