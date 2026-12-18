@@ -1,0 +1,25 @@
+{
+    "puzzle": "RUST_REMOVAL",
+    "score": {
+        "cost": 70,
+        "instructions": 308,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 308,
+        "area": 32,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/RUST_REMOVAL/70g-308c-32a-308i-cd5a7009.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/923ea6f6/w2788066771/70g-308i-308c-32a-3h",
+    "dataPath": "TOURNAMENT_2022/RUST_REMOVAL/RUST_REMOVAL_70g-308i-308c-32a-3h.solution",
+    "lastModified": "2026-12-18T10:01:13.483250309Z",
+    "comment": "Better 70G 3H"
+}
