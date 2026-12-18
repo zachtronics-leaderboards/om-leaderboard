@@ -1,0 +1,36 @@
+{
+    "puzzle": "MILD_STEEL",
+    "score": {
+        "cost": 275,
+        "instructions": 139,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 254,
+        "area": 38,
+        "height": 3,
+        "width": 8.0,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 42.0,
+        "areaINF": {
+            "level": 0,
+            "value": 38.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MILD_STEEL/275g-254c-38a-139i-7f91ccaa.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/31a1a14a/P308/275g-139i-254c-38a-3h-8w-9b-42r-38a-3h-8w-9b-L",
+    "dataPath": "JOURNAL_CVIII_XI/MILD_STEEL/MILD_STEEL_275g-139i-254c-38a-3h-8w-9b-42r-38a-3h-8w-9b-L.solution",
+    "lastModified": "2026-12-18T21:54:51.983150112Z"
+}
