@@ -1,0 +1,36 @@
+{
+    "puzzle": "ELEMENTAL_COPPER",
+    "score": {
+        "cost": 100,
+        "instructions": 24,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 37,
+        "area": 10,
+        "height": 2,
+        "width": 3.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 2.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ELEMENTAL_COPPER/100g-37c-10a-24i-T-74fbdab5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/edb644e9/P202/100g-24i-37c-10a-2h-3.5w-4b-6r-10a-2h-3.5w-4b-TL",
+    "dataPath": "DRM_CHAPTER_1/ELEMENTAL_COPPER/ELEMENTAL_COPPER_100g-24i-37c-10a-2h-3.5w-4b-6r-10a-2h-3.5w-4b-TL.solution",
+    "lastModified": "2026-12-18T17:41:28.712685667Z"
+}
