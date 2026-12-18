@@ -1,0 +1,27 @@
+{
+    "puzzle": "VISCOUS_SLUDGE",
+    "score": {
+        "cost": 90,
+        "instructions": 65,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 226,
+        "area": 51,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 37.0,
+        "areaINF": {
+            "level": 0,
+            "value": 51.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/VISCOUS_SLUDGE/90g-226c-51a-65i-T-3022abda.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a275d69c/P080/90g-65i-226c-51a-37r-51a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/VISCOUS_SLUDGE/VISCOUS_SLUDGE_90g-65i-226c-51a-37r-51a-TL.solution",
+    "lastModified": "2026-12-18T12:49:21.094113155Z"
+}
