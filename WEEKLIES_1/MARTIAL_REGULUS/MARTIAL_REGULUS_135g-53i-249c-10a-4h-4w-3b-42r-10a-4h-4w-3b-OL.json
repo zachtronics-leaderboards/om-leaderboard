@@ -1,17 +1,17 @@
 {
     "puzzle": "MARTIAL_REGULUS",
     "score": {
-        "cost": 145,
-        "instructions": 83,
+        "cost": 135,
+        "instructions": 53,
         "overlap": true,
         "trackless": false,
-        "cycles": 496,
+        "cycles": 249,
         "area": 10,
         "height": 4,
         "width": 4.0,
         "boundingHex": 3,
         "looping": true,
-        "rate": 83.0,
+        "rate": 42.0,
         "areaINF": {
             "level": 0,
             "value": 10.0
@@ -29,8 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/145g-496c-10a-83i-O-5476aec0.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/3cd19708/w2827119474/145g-83i-496c-10a-4h-4w-3b-83r-10a-4h-4w-3b-OL",
-    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_145g-83i-496c-10a-4h-4w-3b-83r-10a-4h-4w-3b-OL.solution",
-    "lastModified": "2026-12-18T02:24:38.486090812Z"
+    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/135g-249c-10a-53i-O-4d959b1e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/33205c09/w2827119474/135g-53i-249c-10a-4h-4w-3b-42r-10a-4h-4w-3b-OL",
+    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_135g-53i-249c-10a-4h-4w-3b-42r-10a-4h-4w-3b-OL.solution",
+    "lastModified": "2026-12-18T02:37:17.370146548Z"
 }
