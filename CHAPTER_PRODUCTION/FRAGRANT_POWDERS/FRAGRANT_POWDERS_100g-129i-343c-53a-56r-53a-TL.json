@@ -1,0 +1,27 @@
+{
+    "puzzle": "FRAGRANT_POWDERS",
+    "score": {
+        "cost": 100,
+        "instructions": 129,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 343,
+        "area": 53,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 56.0,
+        "areaINF": {
+            "level": 0,
+            "value": 53.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/FRAGRANT_POWDERS/100g-343c-53a-129i-T-d658fe90.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7ad7bcd1/P075/100g-129i-343c-53a-56r-53a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/FRAGRANT_POWDERS/FRAGRANT_POWDERS_100g-129i-343c-53a-56r-53a-TL.solution",
+    "lastModified": "2026-12-18T15:01:08.954781686Z"
+}
