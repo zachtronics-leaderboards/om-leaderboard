@@ -1,12 +1,12 @@
 {
     "puzzle": "QUIET_HOURS",
     "score": {
-        "cost": 290,
-        "instructions": 386,
+        "cost": 250,
+        "instructions": 356,
         "overlap": false,
         "trackless": false,
-        "cycles": 318,
-        "area": 36,
+        "cycles": 316,
+        "area": 34,
         "height": 7,
         "width": 6.5,
         "boundingHex": 4,
@@ -14,7 +14,7 @@
         "rate": 52.0,
         "areaINF": {
             "level": 0,
-            "value": 36.0
+            "value": 34.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/QUIET_HOURS/290g-318c-36a-386i-3cf59280.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728199426/290g-386i-318c-36a-7h-6.5w-4b-52r-36a-7h-6.5w-4b-L",
-    "dataPath": "TOURNAMENT_2026/QUIET_HOURS/QUIET_HOURS_290g-386i-318c-36a-7h-6.5w-4b-52r-36a-7h-6.5w-4b-L.solution"
+    "displayLink": "https://i.postimg.cc/FFcx2qST/881-Quiet-Hours-B-B4CR-52-250G-316C-34A-356I-25P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/f82eea69/w3728199426/250g-356i-316c-34a-7h-6.5w-4b-52r-34a-7h-6.5w-4b-L",
+    "dataPath": "TOURNAMENT_2026/QUIET_HOURS/QUIET_HOURS_250g-356i-316c-34a-7h-6.5w-4b-52r-34a-7h-6.5w-4b-L.solution",
+    "lastModified": "2026-12-19T06:46:16.809464509Z"
 }
