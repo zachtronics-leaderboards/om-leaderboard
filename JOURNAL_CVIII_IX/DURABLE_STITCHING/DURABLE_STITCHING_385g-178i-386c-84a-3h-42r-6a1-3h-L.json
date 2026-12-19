@@ -2,16 +2,16 @@
     "puzzle": "DURABLE_STITCHING",
     "score": {
         "cost": 385,
-        "instructions": 183,
+        "instructions": 178,
         "overlap": false,
         "trackless": false,
-        "cycles": 434,
+        "cycles": 386,
         "area": 84,
         "height": 3,
         "width": null,
         "boundingHex": null,
         "looping": true,
-        "rate": 48.0,
+        "rate": 42.0,
         "areaINF": {
             "level": 1,
             "value": 6.0
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/DURABLE_STITCHING/385g-434c-84a-183i-8fa24e6d.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/2be5ef20/P296/385g-183i-434c-84a-3h-48r-6a1-3h-L",
-    "dataPath": "JOURNAL_CVIII_IX/DURABLE_STITCHING/DURABLE_STITCHING_385g-183i-434c-84a-3h-48r-6a1-3h-L.solution",
-    "lastModified": "2026-12-19T00:49:48.590716297Z"
+    "displayLink": "https://files.mors.technology/DURABLE_STITCHING/385g-386c-84a-178i-1cdb08e8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/47aa926e/P296/385g-178i-386c-84a-3h-42r-6a1-3h-L",
+    "dataPath": "JOURNAL_CVIII_IX/DURABLE_STITCHING/DURABLE_STITCHING_385g-178i-386c-84a-3h-42r-6a1-3h-L.solution",
+    "lastModified": "2026-12-19T01:25:58.430548946Z"
 }
