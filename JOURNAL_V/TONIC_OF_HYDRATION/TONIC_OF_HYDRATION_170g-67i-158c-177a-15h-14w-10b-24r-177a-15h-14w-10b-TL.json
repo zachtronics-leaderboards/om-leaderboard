@@ -1,0 +1,36 @@
+{
+    "puzzle": "TONIC_OF_HYDRATION",
+    "score": {
+        "cost": 170,
+        "instructions": 67,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 158,
+        "area": 177,
+        "height": 15,
+        "width": 14.0,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 24.0,
+        "areaINF": {
+            "level": 0,
+            "value": 177.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 15.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/TONIC_OF_HYDRATION/170g-158c-177a-67i-T-21476d20.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/60011226/P089/170g-67i-158c-177a-15h-14w-10b-24r-177a-15h-14w-10b-TL",
+    "dataPath": "JOURNAL_V/TONIC_OF_HYDRATION/TONIC_OF_HYDRATION_170g-67i-158c-177a-15h-14w-10b-24r-177a-15h-14w-10b-TL.solution",
+    "lastModified": "2026-12-19T15:28:49.921205803Z"
+}
