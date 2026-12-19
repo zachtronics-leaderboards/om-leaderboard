@@ -1,0 +1,36 @@
+{
+    "puzzle": "QUIET_HOURS",
+    "score": {
+        "cost": 650,
+        "instructions": 3110,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 330,
+        "area": 135,
+        "height": 2,
+        "width": 53.0,
+        "boundingHex": 54,
+        "looping": true,
+        "rate": 52.0,
+        "areaINF": {
+            "level": 1,
+            "value": 13.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 2.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 6.5
+        }
+    },
+    "displayLink": "https://i.postimg.cc/6309FJDg/881-Quiet-Hours-B-H2R52-5T-650G-330C-135A-3110I-35P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/8c306bfd/w3728199426/650g-3110i-330c-135a-2h-53w-54b-52r-13a1-2h-6.5w1-6.5b1-L",
+    "dataPath": "TOURNAMENT_2026/QUIET_HOURS/QUIET_HOURS_650g-3110i-330c-135a-2h-53w-54b-52r-13a1-2h-6.5w1-6.5b1-L.solution",
+    "lastModified": "2026-12-19T06:51:25.915167965Z"
+}
