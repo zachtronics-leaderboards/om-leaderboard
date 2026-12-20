@@ -1,0 +1,36 @@
+{
+    "puzzle": "SILVER_DUST",
+    "score": {
+        "cost": 130,
+        "instructions": 21,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 213,
+        "area": 36,
+        "height": 6,
+        "width": 6.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 0,
+            "value": 36.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SILVER_DUST/130g-213c-36a-21i-T-3c31b74e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/05697c8f/P203/130g-21i-213c-36a-6h-6w-5b-36r-36a-6h-6w-5b-TL",
+    "dataPath": "DRM_CHAPTER_1/SILVER_DUST/SILVER_DUST_130g-21i-213c-36a-6h-6w-5b-36r-36a-6h-6w-5b-TL.solution",
+    "lastModified": "2026-12-20T01:51:28.671505559Z"
+}
