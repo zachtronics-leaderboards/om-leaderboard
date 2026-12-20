@@ -1,0 +1,25 @@
+{
+    "puzzle": "BUOYANT_CABLE",
+    "score": {
+        "cost": 345,
+        "instructions": 287,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 287,
+        "area": 73,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/BUOYANT_CABLE/345g-287c-73a-287i-O-108ee23b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/493f1daf/P062/345g-287i-287c-73a-3h-O",
+    "dataPath": "JOURNAL_II/BUOYANT_CABLE/BUOYANT_CABLE_345g-287i-287c-73a-3h-O.solution",
+    "lastModified": "2026-12-20T17:55:10.347368384Z",
+    "comment": "Area may potentially be reduced by avoiding sliding"
+}
