@@ -1,0 +1,36 @@
+{
+    "puzzle": "CALLIGRAPHER_S_INK",
+    "score": {
+        "cost": 865,
+        "instructions": 356,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 277,
+        "area": 108,
+        "height": 3,
+        "width": 24.0,
+        "boundingHex": 24,
+        "looping": true,
+        "rate": 39.0,
+        "areaINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 1.0
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 1.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/CALLIGRAPHER_S_INK/865g-277c-108a-356i-33cf196a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/3e68c1fd/P277/865g-356i-277c-108a-3h-24w-24b-39r-2a1-3h-1w1-1b1-L",
+    "dataPath": "JOURNAL_CVIII_V/CALLIGRAPHER_S_INK/CALLIGRAPHER_S_INK_865g-356i-277c-108a-3h-24w-24b-39r-2a1-3h-1w1-1b1-L.solution",
+    "lastModified": "2026-12-20T10:48:09.246941130Z"
+}
