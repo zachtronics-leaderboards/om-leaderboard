@@ -1,0 +1,36 @@
+{
+    "puzzle": "METALLIC_TINCTURE",
+    "score": {
+        "cost": 150,
+        "instructions": 59,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 138,
+        "area": 24,
+        "height": 4,
+        "width": 4.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 22.0,
+        "areaINF": {
+            "level": 0,
+            "value": 24.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/METALLIC_TINCTURE/150g-138c-24a-59i-T-8fc455ca.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/99f298cf/P206/150g-59i-138c-24a-4h-4.5w-5b-22r-24a-4h-4.5w-5b-TL",
+    "dataPath": "DRM_CHAPTER_1/METALLIC_TINCTURE/METALLIC_TINCTURE_150g-59i-138c-24a-4h-4.5w-5b-22r-24a-4h-4.5w-5b-TL.solution",
+    "lastModified": "2026-12-20T03:36:29.506835700Z"
+}
