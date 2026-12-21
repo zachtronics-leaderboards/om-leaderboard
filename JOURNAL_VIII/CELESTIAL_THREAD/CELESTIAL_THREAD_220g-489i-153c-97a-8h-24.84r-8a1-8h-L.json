@@ -1,0 +1,30 @@
+{
+    "puzzle": "CELESTIAL_THREAD",
+    "score": {
+        "cost": 220,
+        "instructions": 489,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 153,
+        "area": 97,
+        "height": 8,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 24.84,
+        "areaINF": {
+            "level": 1,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/FHgyjWYB/782-Celestial-Thread-B-X-S-6T-220G-153C-97A-489I-16P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/f18516bc/P101/220g-489i-153c-97a-8h-24.84r-8a1-8h-L",
+    "dataPath": "JOURNAL_VIII/CELESTIAL_THREAD/CELESTIAL_THREAD_220g-489i-153c-97a-8h-24.84r-8a1-8h-L.solution",
+    "lastModified": "2026-12-21T08:02:56.005344448Z"
+}
