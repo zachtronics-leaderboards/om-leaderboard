@@ -2,16 +2,16 @@
     "puzzle": "INVISIBLE_INK",
     "score": {
         "cost": 80,
-        "instructions": 52,
+        "instructions": 49,
         "overlap": false,
         "trackless": false,
-        "cycles": 631,
+        "cycles": 595,
         "area": 30,
         "height": 6,
         "width": 6.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 104.0,
+        "rate": 98.0,
         "areaINF": {
             "level": 0,
             "value": 30.0
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/INVISIBLE_INK/80g-631c-30a-52i-31ac3af5.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P032/80g-52i-631c-30a-6h-6w-5b-104r-30a-6h-6w-5b-L",
-    "dataPath": "CHAPTER_4/INVISIBLE_INK/INVISIBLE_INK_80g-52i-631c-30a-6h-6w-5b-104r-30a-6h-6w-5b-L.solution"
+    "displayLink": "https://i.postimg.cc/m29h9PPK/404-Invisible-Ink-B-GI49-1-2T-80G-595C-30A-49I-8P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/97da196f/P032/80g-49i-595c-30a-6h-6w-5b-98r-30a-6h-6w-5b-L",
+    "dataPath": "CHAPTER_4/INVISIBLE_INK/INVISIBLE_INK_80g-49i-595c-30a-6h-6w-5b-98r-30a-6h-6w-5b-L.solution",
+    "lastModified": "2026-12-21T08:01:18.384289812Z"
 }
