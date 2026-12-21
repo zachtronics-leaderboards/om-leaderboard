@@ -1,0 +1,36 @@
+{
+    "puzzle": "MARTIAL_REGULUS",
+    "score": {
+        "cost": 155,
+        "instructions": 59,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 214,
+        "area": 10,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/g265Jngz/OVERLAP-835-Martial-Regul-B-AC-155G-214o-10A-59I-10P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/f1f9ae85/w2827119474/155g-59i-214c-10a-4h-4w-3b-36r-10a-4h-4w-3b-OL",
+    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_155g-59i-214c-10a-4h-4w-3b-36r-10a-4h-4w-3b-OL.solution",
+    "lastModified": "2026-12-21T08:03:22.807961821Z"
+}
