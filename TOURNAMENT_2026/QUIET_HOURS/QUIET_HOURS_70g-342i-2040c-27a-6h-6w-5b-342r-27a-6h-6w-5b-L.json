@@ -2,16 +2,16 @@
     "puzzle": "QUIET_HOURS",
     "score": {
         "cost": 70,
-        "instructions": 344,
+        "instructions": 342,
         "overlap": false,
         "trackless": false,
-        "cycles": 2052,
+        "cycles": 2040,
         "area": 27,
         "height": 6,
-        "width": 6.5,
+        "width": 6.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 344.0,
+        "rate": 342.0,
         "areaINF": {
             "level": 0,
             "value": 27.0
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 6.5
+            "value": 6.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 5.0
         }
     },
-    "displayLink": "https://i.postimg.cc/9XTBvS9z/881-Quiet-Hours-B-AG-AI344-70G-2052C-27A-344I-18P.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/36c69112/w3728199426/70g-344i-2052c-27a-6h-6.5w-5b-344r-27a-6h-6.5w-5b-L",
-    "dataPath": "TOURNAMENT_2026/QUIET_HOURS/QUIET_HOURS_70g-344i-2052c-27a-6h-6.5w-5b-344r-27a-6h-6.5w-5b-L.solution",
-    "lastModified": "2026-12-19T06:45:55.006814976Z"
+    "displayLink": "https://i.postimg.cc/W4Hnr7TJ/881-Quiet-Hours-B-AI342-70G-2040C-27A-342I-18P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/8f17e292/w3728199426/70g-342i-2040c-27a-6h-6w-5b-342r-27a-6h-6w-5b-L",
+    "dataPath": "TOURNAMENT_2026/QUIET_HOURS/QUIET_HOURS_70g-342i-2040c-27a-6h-6w-5b-342r-27a-6h-6w-5b-L.solution",
+    "lastModified": "2026-12-21T01:22:37.417646686Z"
 }
