@@ -5,13 +5,13 @@
         "instructions": 6,
         "overlap": true,
         "trackless": true,
-        "cycles": 140,
+        "cycles": 106,
         "area": 26,
         "height": 6,
         "width": 5.0,
         "boundingHex": 4,
         "looping": true,
-        "rate": 24.0,
+        "rate": 18.0,
         "areaINF": {
             "level": 0,
             "value": 26.0
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/120g-140c-26a-6i-OT-fdf175be.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/ea4ae794/w2827119474/120g-6i-140c-26a-6h-5w-4b-24r-26a-6h-5w-4b-OTL",
-    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_120g-6i-140c-26a-6h-5w-4b-24r-26a-6h-5w-4b-OTL.solution",
-    "lastModified": "2026-12-21T09:07:23.820500848Z"
+    "displayLink": "https://files.mors.technology/MARTIAL_REGULUS/120g-106c-26a-6i-OT-4ac955e0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/799beb9a/w2827119474/120g-6i-106c-26a-6h-5w-4b-18r-26a-6h-5w-4b-OTL",
+    "dataPath": "WEEKLIES_1/MARTIAL_REGULUS/MARTIAL_REGULUS_120g-6i-106c-26a-6h-5w-4b-18r-26a-6h-5w-4b-OTL.solution",
+    "lastModified": "2026-12-21T09:08:43.883292702Z"
 }
