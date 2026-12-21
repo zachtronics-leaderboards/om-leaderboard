@@ -1,0 +1,36 @@
+{
+    "puzzle": "CURIOUS_LIPSTICK",
+    "score": {
+        "cost": 120,
+        "instructions": 101,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 3556,
+        "area": 95,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 594.0,
+        "areaINF": {
+            "level": 0,
+            "value": 95.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/y8vJ1wgc/505-Curious-Lipstick-B-GI101-1-6T-120G-3556C-95A-101I-9P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/9568f8b9/P041/120g-101i-3556c-95a-11h-10w-8b-594r-95a-11h-10w-8b-L",
+    "dataPath": "CHAPTER_5/CURIOUS_LIPSTICK/CURIOUS_LIPSTICK_120g-101i-3556c-95a-11h-10w-8b-594r-95a-11h-10w-8b-L.solution",
+    "lastModified": "2026-12-21T08:01:44.570321563Z"
+}
