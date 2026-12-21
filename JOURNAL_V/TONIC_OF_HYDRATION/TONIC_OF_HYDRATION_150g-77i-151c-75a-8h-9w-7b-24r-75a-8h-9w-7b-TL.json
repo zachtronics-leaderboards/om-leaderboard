@@ -1,0 +1,36 @@
+{
+    "puzzle": "TONIC_OF_HYDRATION",
+    "score": {
+        "cost": 150,
+        "instructions": 77,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 151,
+        "area": 75,
+        "height": 8,
+        "width": 9.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 24.0,
+        "areaINF": {
+            "level": 0,
+            "value": 75.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/N06z2ktf/755-Tonic-of-Hydration-B-S-150G-151C-75A-77I-14P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/ca45d52b/P089/150g-77i-151c-75a-8h-9w-7b-24r-75a-8h-9w-7b-TL",
+    "dataPath": "JOURNAL_V/TONIC_OF_HYDRATION/TONIC_OF_HYDRATION_150g-77i-151c-75a-8h-9w-7b-24r-75a-8h-9w-7b-TL.solution",
+    "lastModified": "2026-12-21T08:02:26.331455043Z"
+}
