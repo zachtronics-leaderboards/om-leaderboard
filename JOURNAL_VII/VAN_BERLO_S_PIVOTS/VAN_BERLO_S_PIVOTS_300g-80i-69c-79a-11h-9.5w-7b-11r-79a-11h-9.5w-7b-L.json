@@ -1,0 +1,36 @@
+{
+    "puzzle": "VAN_BERLO_S_PIVOTS",
+    "score": {
+        "cost": 300,
+        "instructions": 80,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 69,
+        "area": 79,
+        "height": 11,
+        "width": 9.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 11.0,
+        "areaINF": {
+            "level": 0,
+            "value": 79.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VAN_BERLO_S_PIVOTS/300g-69c-79a-80i-e02a1b34.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/0fb2379f/P096/300g-80i-69c-79a-11h-9.5w-7b-11r-79a-11h-9.5w-7b-L",
+    "dataPath": "JOURNAL_VII/VAN_BERLO_S_PIVOTS/VAN_BERLO_S_PIVOTS_300g-80i-69c-79a-11h-9.5w-7b-11r-79a-11h-9.5w-7b-L.solution",
+    "lastModified": "2026-12-22T12:57:09.840775821Z"
+}
