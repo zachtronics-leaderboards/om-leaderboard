@@ -1,0 +1,36 @@
+{
+    "puzzle": "SPYGLASS_CRYSTAL",
+    "score": {
+        "cost": 390,
+        "instructions": 118,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 703,
+        "area": 20,
+        "height": 5,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 118.0,
+        "areaINF": {
+            "level": 0,
+            "value": 20.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SPYGLASS_CRYSTAL/390g-703c-20a-118i-O-fb717b4e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/809251bc/P063/390g-118i-703c-20a-5h-5w-4b-118r-20a-5h-5w-4b-OL",
+    "dataPath": "JOURNAL_II/SPYGLASS_CRYSTAL/SPYGLASS_CRYSTAL_390g-118i-703c-20a-5h-5w-4b-118r-20a-5h-5w-4b-OL.solution",
+    "lastModified": "2026-12-22T13:53:28.676622478Z"
+}
