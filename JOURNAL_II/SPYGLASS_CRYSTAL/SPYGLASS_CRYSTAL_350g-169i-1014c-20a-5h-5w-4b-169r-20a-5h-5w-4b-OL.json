@@ -1,7 +1,7 @@
 {
     "puzzle": "SPYGLASS_CRYSTAL",
     "score": {
-        "cost": 355,
+        "cost": 350,
         "instructions": 169,
         "overlap": true,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/SPYGLASS_CRYSTAL/355g-1014c-20a-169i-O-e51c5c7e.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/ac803a16/P063/355g-169i-1014c-20a-5h-5w-4b-169r-20a-5h-5w-4b-OL",
-    "dataPath": "JOURNAL_II/SPYGLASS_CRYSTAL/SPYGLASS_CRYSTAL_355g-169i-1014c-20a-5h-5w-4b-169r-20a-5h-5w-4b-OL.solution",
-    "lastModified": "2026-12-22T05:07:33.903919876Z"
+    "displayLink": "https://files.mors.technology/SPYGLASS_CRYSTAL/350g-1014c-20a-169i-O-1e406157.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a0b44a84/P063/350g-169i-1014c-20a-5h-5w-4b-169r-20a-5h-5w-4b-OL",
+    "dataPath": "JOURNAL_II/SPYGLASS_CRYSTAL/SPYGLASS_CRYSTAL_350g-169i-1014c-20a-5h-5w-4b-169r-20a-5h-5w-4b-OL.solution",
+    "lastModified": "2026-12-22T05:16:12.844005776Z"
 }
