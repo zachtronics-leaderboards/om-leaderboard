@@ -1,0 +1,27 @@
+{
+    "puzzle": "ALCHEMIST_S_CLAY",
+    "score": {
+        "cost": 205,
+        "instructions": 5,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 78,
+        "area": 63,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 12.0,
+        "areaINF": {
+            "level": 0,
+            "value": 63.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/9fXTzL9G/OVERLAP-882-Alchemist-s-Clay-B-TI5-205G-78o-5I-19P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/eaaab5cd/w3728200093/205g-5i-78c-63a-12r-63a-OL",
+    "dataPath": "TOURNAMENT_2026/ALCHEMIST_S_CLAY/ALCHEMIST_S_CLAY_205g-5i-78c-63a-12r-63a-OL.solution",
+    "lastModified": "2026-12-22T07:59:49.389305363Z"
+}
