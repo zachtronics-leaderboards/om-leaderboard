@@ -1,0 +1,36 @@
+{
+    "puzzle": "ROSHAMBONITE",
+    "score": {
+        "cost": 70,
+        "instructions": 129,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 772,
+        "area": 32,
+        "height": 7,
+        "width": 6.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 129.0,
+        "areaINF": {
+            "level": 0,
+            "value": 32.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/qMCGBNTR/883-Roshambonite-B-B4G-70G-772C-32A-129I-14P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/f258ff5b/w3728200145/70g-129i-772c-32a-7h-6w-4b-129r-32a-7h-6w-4b-L",
+    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_70g-129i-772c-32a-7h-6w-4b-129r-32a-7h-6w-4b-L.solution",
+    "lastModified": "2026-12-23T07:23:13.163760825Z"
+}
