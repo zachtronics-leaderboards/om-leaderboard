@@ -2,7 +2,7 @@
     "puzzle": "ROSHAMBONITE",
     "score": {
         "cost": 130,
-        "instructions": 118,
+        "instructions": 57,
         "overlap": true,
         "trackless": false,
         "cycles": 118,
@@ -29,7 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/ROSHAMBONITE/130g-118c-44a-118i-O-bb05da18.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200145/130g-118i-118c-44a-7h-7w-5b-19r-44a-7h-7w-5b-OL",
-    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_130g-118i-118c-44a-7h-7w-5b-19r-44a-7h-7w-5b-OL.solution"
+    "displayLink": "https://i.postimg.cc/kGLFFmW0/OVERLAP-883-Roshambonite-B-S-S4-130G-118o-44A-57I-10P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/489610be/w3728200145/130g-57i-118c-44a-7h-7w-5b-19r-44a-7h-7w-5b-OL",
+    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_130g-57i-118c-44a-7h-7w-5b-19r-44a-7h-7w-5b-OL.solution",
+    "lastModified": "2026-12-23T07:33:37.071401863Z"
 }
