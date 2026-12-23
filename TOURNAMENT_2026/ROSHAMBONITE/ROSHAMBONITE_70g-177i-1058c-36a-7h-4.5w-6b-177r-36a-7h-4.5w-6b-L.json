@@ -2,16 +2,16 @@
     "puzzle": "ROSHAMBONITE",
     "score": {
         "cost": 70,
-        "instructions": 200,
+        "instructions": 177,
         "overlap": false,
         "trackless": false,
-        "cycles": 1195,
+        "cycles": 1058,
         "area": 36,
         "height": 7,
         "width": 4.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 200.0,
+        "rate": 177.0,
         "areaINF": {
             "level": 0,
             "value": 36.0
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/ROSHAMBONITE/70g-1195c-36a-200i-ec43859c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/a74fd37f/w3728200145/70g-200i-1195c-36a-7h-4.5w-6b-200r-36a-7h-4.5w-6b-L",
-    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_70g-200i-1195c-36a-7h-4.5w-6b-200r-36a-7h-4.5w-6b-L.solution",
-    "lastModified": "2026-12-13T15:01:09.926957056Z"
+    "displayLink": "https://i.postimg.cc/gJSKjRjw/883-Roshambonite-B-W4-5G-70G-1058C-36A-177I-16P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/4d5a1317/w3728200145/70g-177i-1058c-36a-7h-4.5w-6b-177r-36a-7h-4.5w-6b-L",
+    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_70g-177i-1058c-36a-7h-4.5w-6b-177r-36a-7h-4.5w-6b-L.solution",
+    "lastModified": "2026-12-23T07:30:50.163129077Z"
 }
