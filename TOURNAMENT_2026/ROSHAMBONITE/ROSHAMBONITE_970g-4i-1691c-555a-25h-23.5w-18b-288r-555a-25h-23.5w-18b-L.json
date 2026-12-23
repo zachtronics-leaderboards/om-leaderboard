@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 1691,
-        "area": 560,
+        "area": 555,
         "height": 25,
         "width": 23.5,
         "boundingHex": 18,
@@ -14,7 +14,7 @@
         "rate": 288.0,
         "areaINF": {
             "level": 0,
-            "value": 560.0
+            "value": 555.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 18.0
         }
     },
-    "displayLink": "https://files.mors.technology/ROSHAMBONITE/970g-1691c-560a-4i-6cc90098.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200145/970g-4i-1691c-560a-25h-23.5w-18b-288r-560a-25h-23.5w-18b-L",
-    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_970g-4i-1691c-560a-25h-23.5w-18b-288r-560a-25h-23.5w-18b-L.solution"
+    "displayLink": "https://i.postimg.cc/SK4dvk3w/883-Roshambonite-B-I4G-970G-1691C-555A-4I-38P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/6eb08968/w3728200145/970g-4i-1691c-555a-25h-23.5w-18b-288r-555a-25h-23.5w-18b-L",
+    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_970g-4i-1691c-555a-25h-23.5w-18b-288r-555a-25h-23.5w-18b-L.solution",
+    "lastModified": "2026-12-23T07:25:26.526078546Z"
 }
