@@ -8,7 +8,7 @@
         "cycles": 13,
         "area": 19,
         "height": 5,
-        "width": 5.0,
+        "width": 4.5,
         "boundingHex": 4,
         "looping": false,
         "rate": 0.5,
@@ -22,14 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 5.0
+            "value": 4.5
         },
         "boundingHexINF": {
             "level": 0,
             "value": 4.0
         }
     },
-    "displayLink": "https://files.mors.technology/ALCOHOL_SEPARATION/175g-13c-19a-2i-O-8e2d38d4.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P024/175g-2i-13c-19a-5h-5w-4b-0.5r-19a-5h-5w-4b-O",
-    "dataPath": "CHAPTER_3/ALCOHOL_SEPARATION/ALCOHOL_SEPARATION_175g-2i-13c-19a-5h-5w-4b-0.5r-19a-5h-5w-4b-O.solution"
+    "displayLink": "https://files.mors.technology/ALCOHOL_SEPARATION/175g-13c-19a-2i-O-9fb233d7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6b1d22cb/P024/175g-2i-13c-19a-5h-4.5w-4b-0.5r-19a-5h-4.5w-4b-O",
+    "dataPath": "CHAPTER_3/ALCOHOL_SEPARATION/ALCOHOL_SEPARATION_175g-2i-13c-19a-5h-4.5w-4b-0.5r-19a-5h-4.5w-4b-O.solution",
+    "lastModified": "2026-12-23T10:50:03.304886081Z"
 }
