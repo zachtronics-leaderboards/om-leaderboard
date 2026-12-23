@@ -1,0 +1,36 @@
+{
+    "puzzle": "INVIGORATING_TONIC",
+    "score": {
+        "cost": 190,
+        "instructions": 81,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 132,
+        "area": 72,
+        "height": 9,
+        "width": 9.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 20.0,
+        "areaINF": {
+            "level": 0,
+            "value": 72.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/INVIGORATING_TONIC/190g-132c-72a-81i-6574cec9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/55441a3e/P291/190g-81i-132c-72a-9h-9.5w-8b-20r-72a-9h-9.5w-8b-L",
+    "dataPath": "JOURNAL_CVIII_VIII/INVIGORATING_TONIC/INVIGORATING_TONIC_190g-81i-132c-72a-9h-9.5w-8b-20r-72a-9h-9.5w-8b-L.solution",
+    "lastModified": "2026-12-23T05:39:30.990431498Z"
+}
