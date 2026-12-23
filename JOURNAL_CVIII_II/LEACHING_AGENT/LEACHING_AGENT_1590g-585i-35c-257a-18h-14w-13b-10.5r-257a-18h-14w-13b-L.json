@@ -1,0 +1,36 @@
+{
+    "puzzle": "LEACHING_AGENT",
+    "score": {
+        "cost": 1590,
+        "instructions": 585,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 35,
+        "area": 257,
+        "height": 18,
+        "width": 14.0,
+        "boundingHex": 13,
+        "looping": true,
+        "rate": 10.5,
+        "areaINF": {
+            "level": 0,
+            "value": 257.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 18.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 14.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 13.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LEACHING_AGENT/1590g-35c-257a-585i-8498b04b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/841f0102/P263/1590g-585i-35c-257a-18h-14w-13b-10.5r-257a-18h-14w-13b-L",
+    "dataPath": "JOURNAL_CVIII_II/LEACHING_AGENT/LEACHING_AGENT_1590g-585i-35c-257a-18h-14w-13b-10.5r-257a-18h-14w-13b-L.solution",
+    "lastModified": "2026-12-23T18:57:40.921550257Z"
+}
