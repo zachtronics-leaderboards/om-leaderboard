@@ -6,15 +6,15 @@
         "overlap": true,
         "trackless": false,
         "cycles": 78,
-        "area": 53,
+        "area": 49,
         "height": 8,
         "width": 7.0,
-        "boundingHex": 7,
+        "boundingHex": 6,
         "looping": true,
         "rate": 12.0,
         "areaINF": {
             "level": 0,
-            "value": 53.0
+            "value": 49.0
         },
         "heightINF": {
             "level": 0,
@@ -26,11 +26,11 @@
         },
         "boundingHexINF": {
             "level": 0,
-            "value": 7.0
+            "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/INVIGORATING_TONIC/240g-78c-53a-46i-O-c9b2f976.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/7972c2bc/P291/240g-46i-78c-53a-8h-7w-7b-12r-53a-8h-7w-7b-OL",
-    "dataPath": "JOURNAL_CVIII_VIII/INVIGORATING_TONIC/INVIGORATING_TONIC_240g-46i-78c-53a-8h-7w-7b-12r-53a-8h-7w-7b-OL.solution",
-    "lastModified": "2026-12-23T06:52:03.233812442Z"
+    "displayLink": "https://files.mors.technology/INVIGORATING_TONIC/240g-78c-49a-46i-O-471ea4cb.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/86826064/P291/240g-46i-78c-49a-8h-7w-6b-12r-49a-8h-7w-6b-OL",
+    "dataPath": "JOURNAL_CVIII_VIII/INVIGORATING_TONIC/INVIGORATING_TONIC_240g-46i-78c-49a-8h-7w-6b-12r-49a-8h-7w-6b-OL.solution",
+    "lastModified": "2026-12-23T06:57:29.630190046Z"
 }
