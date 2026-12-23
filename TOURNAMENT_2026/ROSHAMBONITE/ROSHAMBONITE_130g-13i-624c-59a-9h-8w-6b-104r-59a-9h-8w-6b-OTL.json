@@ -5,13 +5,13 @@
         "instructions": 13,
         "overlap": true,
         "trackless": true,
-        "cycles": 778,
+        "cycles": 624,
         "area": 59,
         "height": 9,
         "width": 8.0,
         "boundingHex": 6,
         "looping": true,
-        "rate": 130.0,
+        "rate": 104.0,
         "areaINF": {
             "level": 0,
             "value": 59.0
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/ROSHAMBONITE/130g-778c-59a-13i-OT-142e792d.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5cbb8e8f/w3728200145/130g-13i-778c-59a-9h-8w-6b-130r-59a-9h-8w-6b-OTL",
-    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_130g-13i-778c-59a-9h-8w-6b-130r-59a-9h-8w-6b-OTL.solution",
-    "lastModified": "2026-10-30T18:30:19.817737796Z"
+    "displayLink": "https://i.postimg.cc/8zQm7TpW/OVERLAP-883-Roshambonite-B-TI13-130G-624o-59A-13I-10P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/88976542/w3728200145/130g-13i-624c-59a-9h-8w-6b-104r-59a-9h-8w-6b-OTL",
+    "dataPath": "TOURNAMENT_2026/ROSHAMBONITE/ROSHAMBONITE_130g-13i-624c-59a-9h-8w-6b-104r-59a-9h-8w-6b-OTL.solution",
+    "lastModified": "2026-12-23T07:34:02.288712361Z"
 }
