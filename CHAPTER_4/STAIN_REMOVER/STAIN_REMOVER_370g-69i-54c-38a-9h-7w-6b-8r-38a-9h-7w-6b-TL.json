@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": true,
         "cycles": 54,
-        "area": 39,
+        "area": 38,
         "height": 9,
         "width": 7.0,
         "boundingHex": 6,
@@ -14,7 +14,7 @@
         "rate": 8.0,
         "areaINF": {
             "level": 0,
-            "value": 39.0
+            "value": 38.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/STAIN_REMOVER/370g-54c-39a-69i-T-8cd7fc66.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P034/370g-69i-54c-39a-9h-7w-6b-8r-39a-9h-7w-6b-TL",
-    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_370g-69i-54c-39a-9h-7w-6b-8r-39a-9h-7w-6b-TL.solution"
+    "displayLink": "https://files.mors.technology/STAIN_REMOVER/370g-54c-38a-69i-T-1bd525b4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/59df3958/P034/370g-69i-54c-38a-9h-7w-6b-8r-38a-9h-7w-6b-TL",
+    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_370g-69i-54c-38a-9h-7w-6b-8r-38a-9h-7w-6b-TL.solution",
+    "lastModified": "2026-12-24T05:08:25.863686171Z"
 }
