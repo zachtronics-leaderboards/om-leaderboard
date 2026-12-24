@@ -1,0 +1,37 @@
+{
+    "puzzle": "UNIVERSAL_COMPOUND",
+    "score": {
+        "cost": 275,
+        "instructions": 235,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1311,
+        "area": 23,
+        "height": 6,
+        "width": 5.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 219.0,
+        "areaINF": {
+            "level": 0,
+            "value": 23.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/UNIVERSAL_COMPOUND/275g-1311c-23a-235i-O-478df1e4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/03e0467b/P072/275g-235i-1311c-23a-6h-5w-5b-219r-23a-6h-5w-5b-OL",
+    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_275g-235i-1311c-23a-6h-5w-5b-219r-23a-6h-5w-5b-OL.solution",
+    "lastModified": "2026-12-24T22:15:33.472187538Z",
+    "comment": "22a is likely possible with more clever bonding, though I doubt 21a is."
+}
