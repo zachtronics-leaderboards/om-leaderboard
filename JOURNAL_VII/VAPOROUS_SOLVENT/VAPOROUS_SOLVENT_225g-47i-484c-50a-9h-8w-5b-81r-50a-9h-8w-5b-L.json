@@ -1,7 +1,7 @@
 {
     "puzzle": "VAPOROUS_SOLVENT",
     "score": {
-        "cost": 230,
+        "cost": 225,
         "instructions": 47,
         "overlap": false,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/VAPOROUS_SOLVENT/230g-484c-50a-47i-ff0865d7.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/a38e1b98/P098/230g-47i-484c-50a-9h-8w-5b-81r-50a-9h-8w-5b-L",
-    "dataPath": "JOURNAL_VII/VAPOROUS_SOLVENT/VAPOROUS_SOLVENT_230g-47i-484c-50a-9h-8w-5b-81r-50a-9h-8w-5b-L.solution",
-    "lastModified": "2026-12-24T23:00:15.862485055Z"
+    "displayLink": "https://files.mors.technology/VAPOROUS_SOLVENT/225g-484c-50a-47i-25782c18.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/94ba9fbe/P098/225g-47i-484c-50a-9h-8w-5b-81r-50a-9h-8w-5b-L",
+    "dataPath": "JOURNAL_VII/VAPOROUS_SOLVENT/VAPOROUS_SOLVENT_225g-47i-484c-50a-9h-8w-5b-81r-50a-9h-8w-5b-L.solution",
+    "lastModified": "2026-12-24T23:05:31.234981622Z"
 }
