@@ -1,0 +1,24 @@
+{
+    "puzzle": "FAERO_FILAMENT",
+    "score": {
+        "cost": 1910,
+        "instructions": 311,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 25,
+        "area": 602,
+        "height": 26,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/FAERO_FILAMENT/1910g-25c-602a-311i-c65b83e6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/20184958/w3817956797/1910g-311i-25c-602a-26h",
+    "dataPath": "WEEKLIES_2/FAERO_FILAMENT/FAERO_FILAMENT_1910g-311i-25c-602a-26h.solution",
+    "lastModified": "2026-12-24T08:18:42.104899828Z"
+}
