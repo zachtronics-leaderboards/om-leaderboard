@@ -1,0 +1,24 @@
+{
+    "puzzle": "SOLDER_WIRE",
+    "score": {
+        "cost": 155,
+        "instructions": 190,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 190,
+        "area": 27,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SOLDER_WIRE/155g-190c-27a-190i-O-09a6bbb8.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/72af5a5c/P209/155g-190i-190c-27a-3h-O",
+    "dataPath": "DRM_CHAPTER_2/SOLDER_WIRE/SOLDER_WIRE_155g-190i-190c-27a-3h-O.solution",
+    "lastModified": "2026-12-24T20:09:14.442175499Z"
+}
