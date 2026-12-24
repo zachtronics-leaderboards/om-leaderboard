@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 51,
-        "area": 56,
+        "area": 54,
         "height": 9,
         "width": 8.5,
         "boundingHex": 7,
@@ -14,7 +14,7 @@
         "rate": 8.0,
         "areaINF": {
             "level": 0,
-            "value": 56.0
+            "value": 54.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/STAIN_REMOVER/310g-51c-56a-55i-10af36ee.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5a288eef/P034/310g-55i-51c-56a-9h-8.5w-7b-8r-56a-9h-8.5w-7b-L",
-    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_310g-55i-51c-56a-9h-8.5w-7b-8r-56a-9h-8.5w-7b-L.solution",
-    "lastModified": "2026-12-24T07:20:24.269054539Z"
+    "displayLink": "https://files.mors.technology/STAIN_REMOVER/310g-51c-54a-55i-dbb1a330.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/aa7efcff/P034/310g-55i-51c-54a-9h-8.5w-7b-8r-54a-9h-8.5w-7b-L",
+    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_310g-55i-51c-54a-9h-8.5w-7b-8r-54a-9h-8.5w-7b-L.solution",
+    "lastModified": "2026-12-24T10:01:19.123332613Z"
 }
