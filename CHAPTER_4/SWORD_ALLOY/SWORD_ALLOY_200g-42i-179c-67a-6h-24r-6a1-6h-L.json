@@ -5,7 +5,7 @@
         "instructions": 42,
         "overlap": false,
         "trackless": false,
-        "cycles": 180,
+        "cycles": 179,
         "area": 67,
         "height": 6,
         "width": null,
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/SWORD_ALLOY/200g-180c-67a-42i-9d94f189.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/90ebdbee/P033/200g-42i-180c-67a-6h-24r-6a1-6h-L",
-    "dataPath": "CHAPTER_4/SWORD_ALLOY/SWORD_ALLOY_200g-42i-180c-67a-6h-24r-6a1-6h-L.solution",
-    "lastModified": "2026-12-24T05:17:15.386612773Z"
+    "displayLink": "https://files.mors.technology/SWORD_ALLOY/200g-179c-67a-42i-3f139c13.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/699058f3/P033/200g-42i-179c-67a-6h-24r-6a1-6h-L",
+    "dataPath": "CHAPTER_4/SWORD_ALLOY/SWORD_ALLOY_200g-42i-179c-67a-6h-24r-6a1-6h-L.solution",
+    "lastModified": "2026-12-24T16:48:19.471540812Z"
 }
