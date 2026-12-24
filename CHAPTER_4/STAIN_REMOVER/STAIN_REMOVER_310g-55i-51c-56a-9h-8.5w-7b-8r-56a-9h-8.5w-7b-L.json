@@ -1,7 +1,7 @@
 {
     "puzzle": "STAIN_REMOVER",
     "score": {
-        "cost": 320,
+        "cost": 310,
         "instructions": 55,
         "overlap": false,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/STAIN_REMOVER/320g-51c-56a-55i-eb3cdca7.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/ab90e304/P034/320g-55i-51c-56a-9h-8.5w-7b-8r-56a-9h-8.5w-7b-L",
-    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_320g-55i-51c-56a-9h-8.5w-7b-8r-56a-9h-8.5w-7b-L.solution",
-    "lastModified": "2026-12-24T07:07:06.764582677Z"
+    "displayLink": "https://files.mors.technology/STAIN_REMOVER/310g-51c-56a-55i-10af36ee.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5a288eef/P034/310g-55i-51c-56a-9h-8.5w-7b-8r-56a-9h-8.5w-7b-L",
+    "dataPath": "CHAPTER_4/STAIN_REMOVER/STAIN_REMOVER_310g-55i-51c-56a-9h-8.5w-7b-8r-56a-9h-8.5w-7b-L.solution",
+    "lastModified": "2026-12-24T07:20:24.269054539Z"
 }
