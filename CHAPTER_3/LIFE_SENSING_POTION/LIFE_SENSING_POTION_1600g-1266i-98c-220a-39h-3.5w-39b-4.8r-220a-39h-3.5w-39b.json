@@ -1,0 +1,36 @@
+{
+    "puzzle": "LIFE_SENSING_POTION",
+    "score": {
+        "cost": 1600,
+        "instructions": 1266,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 98,
+        "area": 220,
+        "height": 39,
+        "width": 3.5,
+        "boundingHex": 39,
+        "looping": false,
+        "rate": 4.8,
+        "areaINF": {
+            "level": 0,
+            "value": 220.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 39.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 39.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LIFE_SENSING_POTION/1600g-98c-220a-1266i-125e1484.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/edb564e3/P030b/1600g-1266i-98c-220a-39h-3.5w-39b-4.8r-220a-39h-3.5w-39b",
+    "dataPath": "CHAPTER_3/LIFE_SENSING_POTION/LIFE_SENSING_POTION_1600g-1266i-98c-220a-39h-3.5w-39b-4.8r-220a-39h-3.5w-39b.solution",
+    "lastModified": "2026-12-25T21:51:09.724521884Z"
+}
