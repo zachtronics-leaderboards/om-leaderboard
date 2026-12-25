@@ -1,0 +1,37 @@
+{
+    "puzzle": "EMBALMING_FLUID",
+    "score": {
+        "cost": 360,
+        "instructions": 176,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1029,
+        "area": 18,
+        "height": 5,
+        "width": 4.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 172.0,
+        "areaINF": {
+            "level": 0,
+            "value": 18.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/EMBALMING_FLUID/360g-1029c-18a-176i-O-ffbd6282.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/320cdcc0/P108/360g-176i-1029c-18a-5h-4.5w-4b-172r-18a-5h-4.5w-4b-OL",
+    "dataPath": "JOURNAL_IX/EMBALMING_FLUID/EMBALMING_FLUID_360g-176i-1029c-18a-5h-4.5w-4b-172r-18a-5h-4.5w-4b-OL.solution",
+    "lastModified": "2026-12-25T19:31:43.777398077Z",
+    "comment": "17a might be possible as a tinker to this solution, but moving the final tin is difficult."
+}
