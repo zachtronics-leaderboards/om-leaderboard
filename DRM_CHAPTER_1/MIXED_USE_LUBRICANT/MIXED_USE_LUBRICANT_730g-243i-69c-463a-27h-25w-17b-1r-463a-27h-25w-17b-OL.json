@@ -1,0 +1,36 @@
+{
+    "puzzle": "MIXED_USE_LUBRICANT",
+    "score": {
+        "cost": 730,
+        "instructions": 243,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 69,
+        "area": 463,
+        "height": 27,
+        "width": 25.0,
+        "boundingHex": 17,
+        "looping": true,
+        "rate": 1.0,
+        "areaINF": {
+            "level": 0,
+            "value": 463.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 27.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 25.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 17.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/BbBHRpZV/OVERLAP-625-Mixed-Use-Lubr-B-RG-730G-69o-463A-243I-49P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/e5261b9a/P205/730g-243i-69c-463a-27h-25w-17b-1r-463a-27h-25w-17b-OL",
+    "dataPath": "DRM_CHAPTER_1/MIXED_USE_LUBRICANT/MIXED_USE_LUBRICANT_730g-243i-69c-463a-27h-25w-17b-1r-463a-27h-25w-17b-OL.solution",
+    "lastModified": "2026-12-26T08:23:29.754213808Z"
+}
