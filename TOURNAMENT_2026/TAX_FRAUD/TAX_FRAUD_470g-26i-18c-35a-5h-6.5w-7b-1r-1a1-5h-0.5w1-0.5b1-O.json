@@ -1,11 +1,11 @@
 {
     "puzzle": "TAX_FRAUD",
     "score": {
-        "cost": 475,
-        "instructions": 30,
+        "cost": 470,
+        "instructions": 26,
         "overlap": true,
         "trackless": false,
-        "cycles": 16,
+        "cycles": 18,
         "area": 35,
         "height": 5,
         "width": 6.5,
@@ -29,7 +29,8 @@
             "value": 0.5
         }
     },
-    "displayLink": "https://files.mors.technology/TAX_FRAUD/475g-16c-35a-30i-O-ffd73cca.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200215/475g-30i-16c-35a-5h-6.5w-7b-1r-1a1-5h-0.5w1-0.5b1-O",
-    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_475g-30i-16c-35a-5h-6.5w-7b-1r-1a1-5h-0.5w1-0.5b1-O.solution"
+    "displayLink": "https://i.postimg.cc/0Qr4k6KH/OVERLAP-884-Tax-Fraud-B-RX-1A-E-470G-18o-35A-26I-27P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/74eb5feb/w3728200215/470g-26i-18c-35a-5h-6.5w-7b-1r-1a1-5h-0.5w1-0.5b1-O",
+    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_470g-26i-18c-35a-5h-6.5w-7b-1r-1a1-5h-0.5w1-0.5b1-O.solution",
+    "lastModified": "2026-12-26T08:22:08.963248407Z"
 }
