@@ -1,12 +1,12 @@
 {
     "puzzle": "MIXED_USE_LUBRICANT",
     "score": {
-        "cost": 800,
-        "instructions": 234,
+        "cost": 765,
+        "instructions": 223,
         "overlap": true,
         "trackless": false,
-        "cycles": 70,
-        "area": 488,
+        "cycles": 64,
+        "area": 472,
         "height": 27,
         "width": 25.0,
         "boundingHex": 17,
@@ -14,7 +14,7 @@
         "rate": 1.0,
         "areaINF": {
             "level": 0,
-            "value": 488.0
+            "value": 472.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 17.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIXED_USE_LUBRICANT/800g-70c-488a-234i-O-34dc737f.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P205/800g-234i-70c-488a-27h-25w-17b-1r-488a-27h-25w-17b-OL",
-    "dataPath": "DRM_CHAPTER_1/MIXED_USE_LUBRICANT/MIXED_USE_LUBRICANT_800g-234i-70c-488a-27h-25w-17b-1r-488a-27h-25w-17b-OL.solution"
+    "displayLink": "https://i.postimg.cc/5ySLDg9r/OVERLAP-625-Mixed-Use-Lubr-B-RX-765G-64o-472A-223I-50P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/c7e441e4/P205/765g-223i-64c-472a-27h-25w-17b-1r-472a-27h-25w-17b-OL",
+    "dataPath": "DRM_CHAPTER_1/MIXED_USE_LUBRICANT/MIXED_USE_LUBRICANT_765g-223i-64c-472a-27h-25w-17b-1r-472a-27h-25w-17b-OL.solution",
+    "lastModified": "2026-12-26T08:24:22.881239469Z"
 }
