@@ -1,0 +1,36 @@
+{
+    "puzzle": "RIBBED_FLETCHING",
+    "score": {
+        "cost": 300,
+        "instructions": 114,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 103,
+        "area": 186,
+        "height": 15,
+        "width": 13.0,
+        "boundingHex": 13,
+        "looping": true,
+        "rate": 16.0,
+        "areaINF": {
+            "level": 0,
+            "value": 186.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 15.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 13.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/RIBBED_FLETCHING/300g-103c-186a-114i-T-33280168.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/20a071cc/P273/300g-114i-103c-186a-15h-13w-13b-16r-186a-15h-13w-13b-TL",
+    "dataPath": "JOURNAL_CVIII_IV/RIBBED_FLETCHING/RIBBED_FLETCHING_300g-114i-103c-186a-15h-13w-13b-16r-186a-15h-13w-13b-TL.solution",
+    "lastModified": "2026-12-26T00:17:45.683272113Z"
+}
