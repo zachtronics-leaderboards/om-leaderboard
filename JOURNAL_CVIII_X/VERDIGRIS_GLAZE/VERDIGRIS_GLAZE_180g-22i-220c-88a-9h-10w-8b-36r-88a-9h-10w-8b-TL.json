@@ -1,0 +1,36 @@
+{
+    "puzzle": "VERDIGRIS_GLAZE",
+    "score": {
+        "cost": 180,
+        "instructions": 22,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 220,
+        "area": 88,
+        "height": 9,
+        "width": 10.0,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 36.0,
+        "areaINF": {
+            "level": 0,
+            "value": 88.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VERDIGRIS_GLAZE/180g-220c-88a-22i-T-1fc1488b.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a3944649/P302/180g-22i-220c-88a-9h-10w-8b-36r-88a-9h-10w-8b-TL",
+    "dataPath": "JOURNAL_CVIII_X/VERDIGRIS_GLAZE/VERDIGRIS_GLAZE_180g-22i-220c-88a-9h-10w-8b-36r-88a-9h-10w-8b-TL.solution",
+    "lastModified": "2026-12-26T18:23:59.657979610Z"
+}
