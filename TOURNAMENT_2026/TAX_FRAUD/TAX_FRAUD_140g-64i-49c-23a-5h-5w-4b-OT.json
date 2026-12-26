@@ -2,7 +2,7 @@
     "puzzle": "TAX_FRAUD",
     "score": {
         "cost": 140,
-        "instructions": 65,
+        "instructions": 64,
         "overlap": true,
         "trackless": true,
         "cycles": 49,
@@ -17,7 +17,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/TAX_FRAUD/140g-49c-23a-65i-O-T-8ce057ea.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200215/140g-65i-49c-23a-5h-5w-4b-OT",
-    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_140g-65i-49c-23a-5h-5w-4b-OT.solution"
+    "displayLink": "https://i.postimg.cc/pTTm4B7q/OVERLAP-884-Tax-Fraud-B-S-140G-49o-23A-64I-11P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/00b6e7f9/w3728200215/140g-64i-49c-23a-5h-5w-4b-OT",
+    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_140g-64i-49c-23a-5h-5w-4b-OT.solution",
+    "lastModified": "2026-12-26T08:21:35.032742703Z"
 }
