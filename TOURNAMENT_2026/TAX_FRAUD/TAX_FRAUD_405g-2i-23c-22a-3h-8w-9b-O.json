@@ -1,0 +1,24 @@
+{
+    "puzzle": "TAX_FRAUD",
+    "score": {
+        "cost": 405,
+        "instructions": 2,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 23,
+        "area": 22,
+        "height": 3,
+        "width": 8.0,
+        "boundingHex": 9,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/d05XcR30/OVERLAP-884-Tax-Fraud-B-I2C-NL-405G-23o-22A-2I-20P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/076866bd/w3728200215/405g-2i-23c-22a-3h-8w-9b-O",
+    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_405g-2i-23c-22a-3h-8w-9b-O.solution",
+    "lastModified": "2026-12-26T08:11:29.485240132Z"
+}
