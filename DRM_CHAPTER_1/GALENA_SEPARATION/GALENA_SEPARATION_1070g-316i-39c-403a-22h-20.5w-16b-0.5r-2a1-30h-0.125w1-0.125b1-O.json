@@ -1,0 +1,36 @@
+{
+    "puzzle": "GALENA_SEPARATION",
+    "score": {
+        "cost": 1070,
+        "instructions": 316,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 39,
+        "area": 403,
+        "height": 22,
+        "width": 20.5,
+        "boundingHex": 16,
+        "looping": false,
+        "rate": 0.5,
+        "areaINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 30.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 0.125
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 0.125
+        }
+    },
+    "displayLink": "https://i.postimg.cc/ZnxpXHYg/OVERLAP-627-Galena-Separation-B-RG-2A-E-1070G-39o-403A-316I-104P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/b74391ef/P207/1070g-316i-39c-403a-22h-20.5w-16b-0.5r-2a1-30h-0.125w1-0.125b1-O",
+    "dataPath": "DRM_CHAPTER_1/GALENA_SEPARATION/GALENA_SEPARATION_1070g-316i-39c-403a-22h-20.5w-16b-0.5r-2a1-30h-0.125w1-0.125b1-O.solution",
+    "lastModified": "2026-12-26T08:25:01.525982995Z"
+}
