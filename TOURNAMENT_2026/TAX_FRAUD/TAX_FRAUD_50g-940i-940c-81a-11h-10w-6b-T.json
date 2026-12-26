@@ -1,0 +1,24 @@
+{
+    "puzzle": "TAX_FRAUD",
+    "score": {
+        "cost": 50,
+        "instructions": 940,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 940,
+        "area": 81,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 6,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/X7Zwpnsk/884-Tax-Fraud-B-GA-NL-50G-940C-81A-940I-9P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/c99e4556/w3728200215/50g-940i-940c-81a-11h-10w-6b-T",
+    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_50g-940i-940c-81a-11h-10w-6b-T.solution",
+    "lastModified": "2026-12-26T08:05:31.222140068Z"
+}
