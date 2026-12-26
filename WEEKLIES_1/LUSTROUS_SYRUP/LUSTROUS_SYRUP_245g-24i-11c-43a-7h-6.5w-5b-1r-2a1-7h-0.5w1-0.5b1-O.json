@@ -1,15 +1,15 @@
 {
     "puzzle": "LUSTROUS_SYRUP",
     "score": {
-        "cost": 295,
-        "instructions": 31,
+        "cost": 245,
+        "instructions": 24,
         "overlap": true,
         "trackless": false,
-        "cycles": 22,
-        "area": 41,
+        "cycles": 11,
+        "area": 43,
         "height": 7,
         "width": 6.5,
-        "boundingHex": 6,
+        "boundingHex": 5,
         "looping": false,
         "rate": 1.0,
         "areaINF": {
@@ -29,7 +29,8 @@
             "value": 0.5
         }
     },
-    "displayLink": "https://files.mors.technology/LUSTROUS_SYRUP/295g-22c-41a-31i-O-d80e990b.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w2868331650/295g-31i-22c-41a-7h-6.5w-6b-1r-2a1-7h-0.5w1-0.5b1-O",
-    "dataPath": "WEEKLIES_1/LUSTROUS_SYRUP/LUSTROUS_SYRUP_295g-31i-22c-41a-7h-6.5w-6b-1r-2a1-7h-0.5w1-0.5b1-O.solution"
+    "displayLink": "https://i.postimg.cc/d1z5J5Yv/OVERLAP-840-Lustrous-Syrup-B-R1-2A-E-245G-11o-43A-24I-22P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/975b951d/w2868331650/245g-24i-11c-43a-7h-6.5w-5b-1r-2a1-7h-0.5w1-0.5b1-O",
+    "dataPath": "WEEKLIES_1/LUSTROUS_SYRUP/LUSTROUS_SYRUP_245g-24i-11c-43a-7h-6.5w-5b-1r-2a1-7h-0.5w1-0.5b1-O.solution",
+    "lastModified": "2026-12-26T08:22:56.757807205Z"
 }
