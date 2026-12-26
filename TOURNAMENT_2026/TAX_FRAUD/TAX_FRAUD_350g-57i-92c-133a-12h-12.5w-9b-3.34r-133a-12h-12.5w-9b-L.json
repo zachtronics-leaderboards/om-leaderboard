@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 92,
-        "area": 134,
+        "area": 133,
         "height": 12,
         "width": 12.5,
         "boundingHex": 9,
@@ -14,7 +14,7 @@
         "rate": 3.34,
         "areaINF": {
             "level": 0,
-            "value": 134.0
+            "value": 133.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 9.0
         }
     },
-    "displayLink": "https://files.mors.technology/TAX_FRAUD/350g-92c-134a-57i-2f2b7f1c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200215/350g-57i-92c-134a-12h-12.5w-9b-3.34r-134a-12h-12.5w-9b-L",
-    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_350g-57i-92c-134a-12h-12.5w-9b-3.34r-134a-12h-12.5w-9b-L.solution"
+    "displayLink": "https://i.postimg.cc/rpTWnxMZ/884-Tax-Fraud-B-RG-3T-350G-92C-133A-57I-16P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/572d1fd9/w3728200215/350g-57i-92c-133a-12h-12.5w-9b-3.34r-133a-12h-12.5w-9b-L",
+    "dataPath": "TOURNAMENT_2026/TAX_FRAUD/TAX_FRAUD_350g-57i-92c-133a-12h-12.5w-9b-3.34r-133a-12h-12.5w-9b-L.solution",
+    "lastModified": "2026-12-26T08:08:35.183168297Z"
 }
