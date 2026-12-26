@@ -1,0 +1,36 @@
+{
+    "puzzle": "VISILLARY_ANAESTHETIC",
+    "score": {
+        "cost": 190,
+        "instructions": 220,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1316,
+        "area": 10,
+        "height": 3,
+        "width": 3.5,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 220.0,
+        "areaINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VISILLARY_ANAESTHETIC/190g-1316c-10a-220i-O-7707cb8c.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9ede04fd/P102/190g-220i-1316c-10a-3h-3.5w-3b-220r-10a-3h-3.5w-3b-OL",
+    "dataPath": "JOURNAL_VIII/VISILLARY_ANAESTHETIC/VISILLARY_ANAESTHETIC_190g-220i-1316c-10a-3h-3.5w-3b-220r-10a-3h-3.5w-3b-OL.solution",
+    "lastModified": "2026-12-26T05:56:11.598817034Z"
+}
