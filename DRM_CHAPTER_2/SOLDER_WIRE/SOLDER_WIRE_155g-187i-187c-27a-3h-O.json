@@ -1,0 +1,24 @@
+{
+    "puzzle": "SOLDER_WIRE",
+    "score": {
+        "cost": 155,
+        "instructions": 187,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 187,
+        "area": 27,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/B6BDGVYG/OVERLAP-631-Solder-Wire-B-A-NL-155G-187o-27A-187I-14P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/41c014f3/P209/155g-187i-187c-27a-3h-O",
+    "dataPath": "DRM_CHAPTER_2/SOLDER_WIRE/SOLDER_WIRE_155g-187i-187c-27a-3h-O.solution",
+    "lastModified": "2026-12-27T11:02:42.292082503Z"
+}
