@@ -1,0 +1,25 @@
+{
+    "puzzle": "NIGHTMARE_FUEL",
+    "score": {
+        "cost": 245,
+        "instructions": 596,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 596,
+        "area": 17,
+        "height": 5,
+        "width": 4.5,
+        "boundingHex": 3,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/NIGHTMARE_FUEL/245g-596c-17a-596i-O-49e241b4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ad39c378/w2829050875/245g-596i-596c-17a-5h-4.5w-3b-O",
+    "dataPath": "WEEKLIES_1/NIGHTMARE_FUEL/NIGHTMARE_FUEL_245g-596i-596c-17a-5h-4.5w-3b-O.solution",
+    "lastModified": "2026-12-27T05:18:28.624263800Z",
+    "comment": "very basic OA solve. please lower this!"
+}
