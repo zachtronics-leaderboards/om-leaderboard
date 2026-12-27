@@ -1,17 +1,17 @@
 {
     "puzzle": "HORN_SILVER",
     "score": {
-        "cost": 260,
-        "instructions": 89,
+        "cost": 250,
+        "instructions": 84,
         "overlap": true,
         "trackless": false,
-        "cycles": 533,
+        "cycles": 503,
         "area": 10,
         "height": 3,
         "width": 3.0,
         "boundingHex": 3,
         "looping": true,
-        "rate": 89.0,
+        "rate": 84.0,
         "areaINF": {
             "level": 0,
             "value": 10.0
@@ -29,8 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/HORN_SILVER/260g-533c-10a-89i-O-acd1ce79.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/ae1a1384/w2513871683/260g-89i-533c-10a-3h-3w-3b-89r-10a-3h-3w-3b-OL",
-    "dataPath": "WEEKLIES_1/HORN_SILVER/HORN_SILVER_260g-89i-533c-10a-3h-3w-3b-89r-10a-3h-3w-3b-OL.solution",
-    "lastModified": "2026-12-26T18:39:42.884131185Z"
+    "displayLink": "https://files.mors.technology/HORN_SILVER/250g-503c-10a-84i-O-1b429fb1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/77e116f9/w2513871683/250g-84i-503c-10a-3h-3w-3b-84r-10a-3h-3w-3b-OL",
+    "dataPath": "WEEKLIES_1/HORN_SILVER/HORN_SILVER_250g-84i-503c-10a-3h-3w-3b-84r-10a-3h-3w-3b-OL.solution",
+    "lastModified": "2026-12-27T11:05:20.322526890Z"
 }
