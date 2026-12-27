@@ -1,0 +1,36 @@
+{
+    "puzzle": "GREEN_VITRIOL",
+    "score": {
+        "cost": 135,
+        "instructions": 77,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 230,
+        "area": 8,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 38.5,
+        "areaINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/wjN1prMb/OVERLAP-656-Green-Vitriol-B-A-2T-135G-230o-8A-77I-12P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/7103f70a/P240/135g-77i-230c-8a-3h-3w-3b-38.5r-8a-3h-3w-3b-OL",
+    "dataPath": "JOURNAL_XI/GREEN_VITRIOL/GREEN_VITRIOL_135g-77i-230c-8a-3h-3w-3b-38.5r-8a-3h-3w-3b-OL.solution",
+    "lastModified": "2026-12-27T11:03:18.760674230Z"
+}
