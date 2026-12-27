@@ -2,16 +2,16 @@
     "puzzle": "UNIVERSAL_COMPOUND",
     "score": {
         "cost": 305,
-        "instructions": 237,
+        "instructions": 215,
         "overlap": true,
         "trackless": false,
-        "cycles": 1323,
+        "cycles": 1179,
         "area": 21,
         "height": 6,
         "width": 5.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 221.0,
+        "rate": 197.0,
         "areaINF": {
             "level": 0,
             "value": 21.0
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/UNIVERSAL_COMPOUND/305g-1323c-21a-237i-O-b236284d.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/39443506/P072/305g-237i-1323c-21a-6h-5w-5b-221r-21a-6h-5w-5b-OL",
-    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_305g-237i-1323c-21a-6h-5w-5b-221r-21a-6h-5w-5b-OL.solution",
-    "lastModified": "2026-12-25T11:12:18.482311722Z"
+    "displayLink": "https://i.postimg.cc/tCjq6g4V/OVERLAP-744-Universal-Compound-B-A-305G-1179o-21A-215I-23P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/91f6c493/P072/305g-215i-1179c-21a-6h-5w-5b-197r-21a-6h-5w-5b-OL",
+    "dataPath": "JOURNAL_IV/UNIVERSAL_COMPOUND/UNIVERSAL_COMPOUND_305g-215i-1179c-21a-6h-5w-5b-197r-21a-6h-5w-5b-OL.solution",
+    "lastModified": "2026-12-27T11:03:54.670838755Z"
 }
