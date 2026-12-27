@@ -1,0 +1,36 @@
+{
+    "puzzle": "UNSTABLE_COMPOUND",
+    "score": {
+        "cost": 380,
+        "instructions": 54,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 321,
+        "area": 11,
+        "height": 5,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 54.0,
+        "areaINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/ZRtFm3Jr/OVERLAP-504-Unstable-Compound-B-ACX-380G-321o-11A-54I-26P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/6241c590/P040/380g-54i-321c-11a-5h-4w-3b-54r-11a-5h-4w-3b-OL",
+    "dataPath": "CHAPTER_5/UNSTABLE_COMPOUND/UNSTABLE_COMPOUND_380g-54i-321c-11a-5h-4w-3b-54r-11a-5h-4w-3b-OL.solution",
+    "lastModified": "2026-12-27T11:01:50.650074715Z"
+}
