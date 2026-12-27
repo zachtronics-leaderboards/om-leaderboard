@@ -1,0 +1,36 @@
+{
+    "puzzle": "SYNTHESIS_VIA_ALCOHOL",
+    "score": {
+        "cost": 145,
+        "instructions": 40,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 159,
+        "area": 30,
+        "height": 6,
+        "width": 6.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 25.0,
+        "areaINF": {
+            "level": 0,
+            "value": 30.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SYNTHESIS_VIA_ALCOHOL/145g-159c-30a-40i-d16b5ffc.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2dbde336/P071/145g-40i-159c-30a-6h-6w-5b-25r-30a-6h-6w-5b-L",
+    "dataPath": "JOURNAL_IV/SYNTHESIS_VIA_ALCOHOL/SYNTHESIS_VIA_ALCOHOL_145g-40i-159c-30a-6h-6w-5b-25r-30a-6h-6w-5b-L.solution",
+    "lastModified": "2026-12-27T19:03:31.186556213Z"
+}
