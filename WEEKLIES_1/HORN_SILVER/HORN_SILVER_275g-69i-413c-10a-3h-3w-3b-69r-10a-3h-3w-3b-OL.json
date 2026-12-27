@@ -1,0 +1,36 @@
+{
+    "puzzle": "HORN_SILVER",
+    "score": {
+        "cost": 275,
+        "instructions": 69,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 413,
+        "area": 10,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 69.0,
+        "areaINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/W3yVt2fd/OVERLAP-831-Horn-Silver-B-AC-275G-413o-10A-69I-23P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/035740d3/w2513871683/275g-69i-413c-10a-3h-3w-3b-69r-10a-3h-3w-3b-OL",
+    "dataPath": "WEEKLIES_1/HORN_SILVER/HORN_SILVER_275g-69i-413c-10a-3h-3w-3b-69r-10a-3h-3w-3b-OL.solution",
+    "lastModified": "2026-12-27T11:06:39.193444522Z"
+}
