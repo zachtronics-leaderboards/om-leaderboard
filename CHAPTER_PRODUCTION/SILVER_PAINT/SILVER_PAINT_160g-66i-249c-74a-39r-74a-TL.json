@@ -1,0 +1,27 @@
+{
+    "puzzle": "SILVER_PAINT",
+    "score": {
+        "cost": 160,
+        "instructions": 66,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 249,
+        "area": 74,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 39.0,
+        "areaINF": {
+            "level": 0,
+            "value": 74.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SILVER_PAINT/160g-249c-74a-66i-T-8b9b2314.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/22a79514/P076/160g-66i-249c-74a-39r-74a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/SILVER_PAINT/SILVER_PAINT_160g-66i-249c-74a-39r-74a-TL.solution",
+    "lastModified": "2026-12-28T23:18:56.770197096Z"
+}
