@@ -1,0 +1,36 @@
+{
+    "puzzle": "ALCHEMICAL_SLAG",
+    "score": {
+        "cost": 245,
+        "instructions": 142,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 879,
+        "area": 66,
+        "height": 9,
+        "width": 8.5,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 73.0,
+        "areaINF": {
+            "level": 0,
+            "value": 66.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ALCHEMICAL_SLAG/245g-879c-66a-142i-8fa55e90.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/db1a2081/P099/245g-142i-879c-66a-9h-8.5w-7b-73r-66a-9h-8.5w-7b-L",
+    "dataPath": "JOURNAL_VII/ALCHEMICAL_SLAG/ALCHEMICAL_SLAG_245g-142i-879c-66a-9h-8.5w-7b-73r-66a-9h-8.5w-7b-L.solution",
+    "lastModified": "2026-12-28T20:23:34.796210601Z"
+}
