@@ -1,0 +1,36 @@
+{
+    "puzzle": "ABLATIVE_CRYSTAL",
+    "score": {
+        "cost": 300,
+        "instructions": 155,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 518,
+        "area": 122,
+        "height": 12,
+        "width": 10.0,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 84.0,
+        "areaINF": {
+            "level": 0,
+            "value": 122.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/ABLATIVE_CRYSTAL/300g-518c-122a-155i-T-c190649f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/efd72ca7/P068/300g-155i-518c-122a-12h-10w-10b-84r-122a-12h-10w-10b-TL",
+    "dataPath": "JOURNAL_III/ABLATIVE_CRYSTAL/ABLATIVE_CRYSTAL_300g-155i-518c-122a-12h-10w-10b-84r-122a-12h-10w-10b-TL.solution",
+    "lastModified": "2026-12-28T22:08:39.474303380Z"
+}
