@@ -1,0 +1,36 @@
+{
+    "puzzle": "MIST_OF_HALLUCINATION",
+    "score": {
+        "cost": 120,
+        "instructions": 18,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 38,
+        "area": 16,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 16.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIST_OF_HALLUCINATION/120g-38c-16a-18i-OT-2ce1dd9a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/750673ce/P038/120g-18i-38c-16a-4h-4w-4b-6r-16a-4h-4w-4b-OTL",
+    "dataPath": "CHAPTER_5/MIST_OF_HALLUCINATION/MIST_OF_HALLUCINATION_120g-18i-38c-16a-4h-4w-4b-6r-16a-4h-4w-4b-OTL.solution",
+    "lastModified": "2026-12-28T13:57:46.530161637Z"
+}
