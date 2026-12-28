@@ -1,0 +1,36 @@
+{
+    "puzzle": "UMBRAL_MASCARA",
+    "score": {
+        "cost": 280,
+        "instructions": 112,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 108,
+        "area": 93,
+        "height": 11,
+        "width": 11.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 16.0,
+        "areaINF": {
+            "level": 0,
+            "value": 93.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/UMBRAL_MASCARA/280g-108c-93a-112i-a069e415.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/4b8a0799/P292/280g-112i-108c-93a-11h-11w-7b-16r-93a-11h-11w-7b-L",
+    "dataPath": "JOURNAL_CVIII_VIII/UMBRAL_MASCARA/UMBRAL_MASCARA_280g-112i-108c-93a-11h-11w-7b-16r-93a-11h-11w-7b-L.solution",
+    "lastModified": "2026-12-28T12:36:27.306510083Z"
+}
