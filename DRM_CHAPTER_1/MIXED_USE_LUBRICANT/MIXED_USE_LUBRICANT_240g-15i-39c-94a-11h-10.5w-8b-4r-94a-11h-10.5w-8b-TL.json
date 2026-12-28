@@ -1,0 +1,36 @@
+{
+    "puzzle": "MIXED_USE_LUBRICANT",
+    "score": {
+        "cost": 240,
+        "instructions": 15,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 39,
+        "area": 94,
+        "height": 11,
+        "width": 10.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 4.0,
+        "areaINF": {
+            "level": 0,
+            "value": 94.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIXED_USE_LUBRICANT/240g-39c-94a-15i-T-27abe4e6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/fae2ce06/P205/240g-15i-39c-94a-11h-10.5w-8b-4r-94a-11h-10.5w-8b-TL",
+    "dataPath": "DRM_CHAPTER_1/MIXED_USE_LUBRICANT/MIXED_USE_LUBRICANT_240g-15i-39c-94a-11h-10.5w-8b-4r-94a-11h-10.5w-8b-TL.solution",
+    "lastModified": "2026-12-28T18:55:04.846676917Z"
+}
