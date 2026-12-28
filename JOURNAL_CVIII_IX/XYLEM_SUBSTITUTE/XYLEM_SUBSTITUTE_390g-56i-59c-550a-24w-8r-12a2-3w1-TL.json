@@ -2,7 +2,7 @@
     "puzzle": "XYLEM_SUBSTITUTE",
     "score": {
         "cost": 390,
-        "instructions": 112,
+        "instructions": 56,
         "overlap": false,
         "trackless": true,
         "cycles": 59,
@@ -23,8 +23,8 @@
         },
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/XYLEM_SUBSTITUTE/390g-59c-550a-112i-T-4cce2a05.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/037f65d2/P297/390g-112i-59c-550a-24w-8r-12a2-3w1-TL",
-    "dataPath": "JOURNAL_CVIII_IX/XYLEM_SUBSTITUTE/XYLEM_SUBSTITUTE_390g-112i-59c-550a-24w-8r-12a2-3w1-TL.solution",
-    "lastModified": "2026-12-28T15:20:38.446005917Z"
+    "displayLink": "https://files.mors.technology/XYLEM_SUBSTITUTE/390g-59c-550a-56i-T-8f71c813.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9e523e2f/P297/390g-56i-59c-550a-24w-8r-12a2-3w1-TL",
+    "dataPath": "JOURNAL_CVIII_IX/XYLEM_SUBSTITUTE/XYLEM_SUBSTITUTE_390g-56i-59c-550a-24w-8r-12a2-3w1-TL.solution",
+    "lastModified": "2026-12-28T15:26:50.760037526Z"
 }
