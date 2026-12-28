@@ -5,8 +5,8 @@
         "instructions": 67,
         "overlap": false,
         "trackless": false,
-        "cycles": 113,
-        "area": 83,
+        "cycles": 106,
+        "area": 82,
         "height": 10,
         "width": null,
         "boundingHex": null,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/BANDAGE_THREAD/230g-113c-83a-67i-6283d8c1.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P248/230g-67i-113c-83a-10h-13r-6a1-10h-L",
-    "dataPath": "JOURNAL_X/BANDAGE_THREAD/BANDAGE_THREAD_230g-67i-113c-83a-10h-13r-6a1-10h-L.solution"
+    "displayLink": "https://files.mors.technology/BANDAGE_THREAD/230g-106c-82a-67i-44fe3742.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/bfdeb6aa/P248/230g-67i-106c-82a-10h-13r-6a1-10h-L",
+    "dataPath": "JOURNAL_X/BANDAGE_THREAD/BANDAGE_THREAD_230g-67i-106c-82a-10h-13r-6a1-10h-L.solution",
+    "lastModified": "2026-12-28T00:17:13.547479018Z"
 }
