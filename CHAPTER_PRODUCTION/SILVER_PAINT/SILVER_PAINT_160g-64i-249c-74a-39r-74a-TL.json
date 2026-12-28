@@ -2,7 +2,7 @@
     "puzzle": "SILVER_PAINT",
     "score": {
         "cost": 160,
-        "instructions": 66,
+        "instructions": 64,
         "overlap": false,
         "trackless": true,
         "cycles": 249,
@@ -20,8 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/SILVER_PAINT/160g-249c-74a-66i-T-8b9b2314.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/22a79514/P076/160g-66i-249c-74a-39r-74a-TL",
-    "dataPath": "CHAPTER_PRODUCTION/SILVER_PAINT/SILVER_PAINT_160g-66i-249c-74a-39r-74a-TL.solution",
-    "lastModified": "2026-12-28T23:18:56.770197096Z"
+    "displayLink": "https://files.mors.technology/SILVER_PAINT/160g-249c-74a-64i-T-0b4614f5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/66b2a316/P076/160g-64i-249c-74a-39r-74a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/SILVER_PAINT/SILVER_PAINT_160g-64i-249c-74a-39r-74a-TL.solution",
+    "lastModified": "2026-12-28T23:40:36.729075716Z"
 }
