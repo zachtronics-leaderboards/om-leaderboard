@@ -1,0 +1,36 @@
+{
+    "puzzle": "EXPLOSIVE_VICTRITE",
+    "score": {
+        "cost": 110,
+        "instructions": 36,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 367,
+        "area": 48,
+        "height": 8,
+        "width": 7.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 52.0,
+        "areaINF": {
+            "level": 0,
+            "value": 48.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/EXPLOSIVE_VICTRITE/110g-367c-48a-36i-T-f1ea4a02.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6be378ac/P100/110g-36i-367c-48a-8h-7w-5b-52r-48a-8h-7w-5b-TL",
+    "dataPath": "JOURNAL_VIII/EXPLOSIVE_VICTRITE/EXPLOSIVE_VICTRITE_110g-36i-367c-48a-8h-7w-5b-52r-48a-8h-7w-5b-TL.solution",
+    "lastModified": "2026-12-28T13:44:34.452203880Z"
+}
