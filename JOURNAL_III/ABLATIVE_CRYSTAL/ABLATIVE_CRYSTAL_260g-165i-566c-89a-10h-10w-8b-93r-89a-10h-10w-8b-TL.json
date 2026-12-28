@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": true,
         "cycles": 566,
-        "area": 91,
+        "area": 89,
         "height": 10,
         "width": 10.0,
         "boundingHex": 8,
@@ -14,7 +14,7 @@
         "rate": 93.0,
         "areaINF": {
             "level": 0,
-            "value": 91.0
+            "value": 89.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 8.0
         }
     },
-    "displayLink": "https://files.mors.technology/ABLATIVE_CRYSTAL/260g-566c-91a-165i-T-b65cdd14.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/17a8a5bc/P068/260g-165i-566c-91a-10h-10w-8b-93r-91a-10h-10w-8b-TL",
-    "dataPath": "JOURNAL_III/ABLATIVE_CRYSTAL/ABLATIVE_CRYSTAL_260g-165i-566c-91a-10h-10w-8b-93r-91a-10h-10w-8b-TL.solution",
-    "lastModified": "2026-12-28T20:36:20.122735363Z"
+    "displayLink": "https://files.mors.technology/ABLATIVE_CRYSTAL/260g-566c-89a-165i-T-cdd1e5cc.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/c480c3d9/P068/260g-165i-566c-89a-10h-10w-8b-93r-89a-10h-10w-8b-TL",
+    "dataPath": "JOURNAL_III/ABLATIVE_CRYSTAL/ABLATIVE_CRYSTAL_260g-165i-566c-89a-10h-10w-8b-93r-89a-10h-10w-8b-TL.solution",
+    "lastModified": "2026-12-28T20:59:22.356950898Z"
 }
