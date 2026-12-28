@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 27,
-        "area": 51,
+        "area": 50,
         "height": 8,
         "width": 8.5,
         "boundingHex": 6,
@@ -14,7 +14,7 @@
         "rate": 4.0,
         "areaINF": {
             "level": 0,
-            "value": 51.0
+            "value": 50.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/MIXED_USE_LUBRICANT/305g-27c-51a-60i-a1444254.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/d2064541/P205/305g-60i-27c-51a-8h-8.5w-6b-4r-51a-8h-8.5w-6b-L",
-    "dataPath": "DRM_CHAPTER_1/MIXED_USE_LUBRICANT/MIXED_USE_LUBRICANT_305g-60i-27c-51a-8h-8.5w-6b-4r-51a-8h-8.5w-6b-L.solution",
-    "lastModified": "2026-12-28T02:48:28.540644509Z"
+    "displayLink": "https://files.mors.technology/MIXED_USE_LUBRICANT/305g-27c-50a-60i-224f5e07.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/dfd5a899/P205/305g-60i-27c-50a-8h-8.5w-6b-4r-50a-8h-8.5w-6b-L",
+    "dataPath": "DRM_CHAPTER_1/MIXED_USE_LUBRICANT/MIXED_USE_LUBRICANT_305g-60i-27c-50a-8h-8.5w-6b-4r-50a-8h-8.5w-6b-L.solution",
+    "lastModified": "2026-12-28T03:08:26.889156725Z"
 }
