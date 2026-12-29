@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": true,
         "cycles": 178,
-        "area": 34,
+        "area": 32,
         "height": 5,
-        "width": 6.5,
+        "width": 6.0,
         "boundingHex": 5,
         "looping": true,
         "rate": 28.0,
         "areaINF": {
             "level": 0,
-            "value": 34.0
+            "value": 32.0
         },
         "heightINF": {
             "level": 0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 6.5
+            "value": 6.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/210g-178c-34a-73i-T-6ef09494.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/4ec57b0d/P247/210g-73i-178c-34a-5h-6.5w-5b-28r-34a-5h-6.5w-5b-TL",
-    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_210g-73i-178c-34a-5h-6.5w-5b-28r-34a-5h-6.5w-5b-TL.solution",
-    "lastModified": "2026-12-29T02:24:41.459010150Z"
+    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/210g-178c-32a-73i-T-b28fc1bc.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9dc14169/P247/210g-73i-178c-32a-5h-6w-5b-28r-32a-5h-6w-5b-TL",
+    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_210g-73i-178c-32a-5h-6w-5b-28r-32a-5h-6w-5b-TL.solution",
+    "lastModified": "2026-12-29T02:30:30.077622245Z"
 }
