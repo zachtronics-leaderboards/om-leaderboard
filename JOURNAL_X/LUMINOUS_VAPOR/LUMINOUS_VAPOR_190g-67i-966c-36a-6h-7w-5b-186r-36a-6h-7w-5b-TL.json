@@ -1,0 +1,36 @@
+{
+    "puzzle": "LUMINOUS_VAPOR",
+    "score": {
+        "cost": 190,
+        "instructions": 67,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 966,
+        "area": 36,
+        "height": 6,
+        "width": 7.0,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 186.0,
+        "areaINF": {
+            "level": 0,
+            "value": 36.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://youtu.be/r3K1bgFeJo0",
+    "dataLink": "https://zlbb.faendir.com/l/om/22db24bb/P247/190g-67i-966c-36a-6h-7w-5b-186r-36a-6h-7w-5b-TL",
+    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_190g-67i-966c-36a-6h-7w-5b-186r-36a-6h-7w-5b-TL.solution",
+    "lastModified": "2026-12-29T07:24:04.941157876Z"
+}
