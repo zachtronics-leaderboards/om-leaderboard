@@ -1,0 +1,36 @@
+{
+    "puzzle": "NIGHTMARE_FUEL",
+    "score": {
+        "cost": 320,
+        "instructions": 74,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 150,
+        "area": 100,
+        "height": 10,
+        "width": 11.5,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 22.0,
+        "areaINF": {
+            "level": 0,
+            "value": 100.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/NIGHTMARE_FUEL/320g-150c-100a-74i-f80eb302.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/be0decaa/w2829050875/320g-74i-150c-100a-10h-11.5w-9b-22r-100a-10h-11.5w-9b-L",
+    "dataPath": "WEEKLIES_1/NIGHTMARE_FUEL/NIGHTMARE_FUEL_320g-74i-150c-100a-10h-11.5w-9b-22r-100a-10h-11.5w-9b-L.solution",
+    "lastModified": "2026-12-29T22:59:13.059602061Z"
+}
