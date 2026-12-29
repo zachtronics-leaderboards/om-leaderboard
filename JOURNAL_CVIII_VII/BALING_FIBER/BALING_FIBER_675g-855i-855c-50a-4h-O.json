@@ -1,0 +1,24 @@
+{
+    "puzzle": "BALING_FIBER",
+    "score": {
+        "cost": 675,
+        "instructions": 855,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 855,
+        "area": 50,
+        "height": 4,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/BALING_FIBER/675g-855c-50a-855i-O-aa9cac1e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/36fda1a8/P286/675g-855i-855c-50a-4h-O",
+    "dataPath": "JOURNAL_CVIII_VII/BALING_FIBER/BALING_FIBER_675g-855i-855c-50a-4h-O.solution",
+    "lastModified": "2026-12-29T04:13:29.328469067Z"
+}
