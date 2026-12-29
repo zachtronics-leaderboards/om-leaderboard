@@ -1,0 +1,31 @@
+{
+    "puzzle": "DURABLE_STITCHING",
+    "score": {
+        "cost": 975,
+        "instructions": 133,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 37,
+        "area": 252,
+        "height": 24,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 2.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/DURABLE_STITCHING/975g-37c-252a-133i-O-359aba92.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/610a24cd/P296/975g-133i-37c-252a-24h-2r-4a2-2h1-OL",
+    "dataPath": "JOURNAL_CVIII_IX/DURABLE_STITCHING/DURABLE_STITCHING_975g-133i-37c-252a-24h-2r-4a2-2h1-OL.solution",
+    "lastModified": "2026-12-29T21:57:54.334224256Z",
+    "comment": "Regretfully my first solve of this puzzle is overlap. :("
+}
