@@ -1,0 +1,36 @@
+{
+    "puzzle": "HIGH_EXPLOSIVE",
+    "score": {
+        "cost": 475,
+        "instructions": 25,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 146,
+        "area": 11,
+        "height": 4,
+        "width": 2.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 25.0,
+        "areaINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 2.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/HIGH_EXPLOSIVE/475g-146c-11a-25i-O-2a518a35.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2f722c69/P271/475g-25i-146c-11a-4h-2.5w-4b-25r-11a-4h-2.5w-4b-OL",
+    "dataPath": "JOURNAL_CVIII_IV/HIGH_EXPLOSIVE/HIGH_EXPLOSIVE_475g-25i-146c-11a-4h-2.5w-4b-25r-11a-4h-2.5w-4b-OL.solution",
+    "lastModified": "2026-12-29T12:42:20.074670665Z"
+}
