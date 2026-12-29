@@ -1,0 +1,28 @@
+{
+    "puzzle": "EYEDROPS_OF_REVELATION",
+    "score": {
+        "cost": 340,
+        "instructions": 88,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 96,
+        "area": 77,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 15.0,
+        "areaINF": {
+            "level": 0,
+            "value": 77.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/EYEDROPS_OF_REVELATION/340g-96c-77a-88i-T-37fe2e2e.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/507106e9/P081/340g-88i-96c-77a-15r-77a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/EYEDROPS_OF_REVELATION/EYEDROPS_OF_REVELATION_340g-88i-96c-77a-15r-77a-TL.solution",
+    "lastModified": "2026-12-29T08:38:10.919298809Z",
+    "comment": "Submit on behalf of others"
+}
