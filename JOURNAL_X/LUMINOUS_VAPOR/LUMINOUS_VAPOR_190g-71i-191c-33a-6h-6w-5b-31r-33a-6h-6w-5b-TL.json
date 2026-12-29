@@ -2,19 +2,19 @@
     "puzzle": "LUMINOUS_VAPOR",
     "score": {
         "cost": 190,
-        "instructions": 72,
+        "instructions": 71,
         "overlap": false,
         "trackless": true,
-        "cycles": 221,
-        "area": 34,
+        "cycles": 191,
+        "area": 33,
         "height": 6,
         "width": 6.0,
         "boundingHex": 5,
         "looping": true,
-        "rate": 36.0,
+        "rate": 31.0,
         "areaINF": {
             "level": 0,
-            "value": 34.0
+            "value": 33.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/190g-221c-34a-72i-T-0e829cec.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/f985cb44/P247/190g-72i-221c-34a-6h-6w-5b-36r-34a-6h-6w-5b-TL",
-    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_190g-72i-221c-34a-6h-6w-5b-36r-34a-6h-6w-5b-TL.solution",
-    "lastModified": "2026-12-29T01:39:47.978785081Z"
+    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/190g-191c-33a-71i-T-ed705e75.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2aa86fda/P247/190g-71i-191c-33a-6h-6w-5b-31r-33a-6h-6w-5b-TL",
+    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_190g-71i-191c-33a-6h-6w-5b-31r-33a-6h-6w-5b-TL.solution",
+    "lastModified": "2026-12-29T01:44:13.436188559Z"
 }
