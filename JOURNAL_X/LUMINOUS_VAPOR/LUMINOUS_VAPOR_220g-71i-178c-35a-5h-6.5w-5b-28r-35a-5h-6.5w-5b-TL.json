@@ -1,0 +1,36 @@
+{
+    "puzzle": "LUMINOUS_VAPOR",
+    "score": {
+        "cost": 220,
+        "instructions": 71,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 178,
+        "area": 35,
+        "height": 5,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 28.0,
+        "areaINF": {
+            "level": 0,
+            "value": 35.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/220g-178c-35a-71i-T-b6267f45.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/40c28523/P247/220g-71i-178c-35a-5h-6.5w-5b-28r-35a-5h-6.5w-5b-TL",
+    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_220g-71i-178c-35a-5h-6.5w-5b-28r-35a-5h-6.5w-5b-TL.solution",
+    "lastModified": "2026-12-29T02:34:12.495844441Z"
+}
