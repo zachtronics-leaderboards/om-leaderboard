@@ -2,11 +2,11 @@
     "puzzle": "LUMINOUS_VAPOR",
     "score": {
         "cost": 200,
-        "instructions": 72,
+        "instructions": 70,
         "overlap": false,
         "trackless": true,
         "cycles": 878,
-        "area": 34,
+        "area": 35,
         "height": 5,
         "width": 6.5,
         "boundingHex": 5,
@@ -14,7 +14,7 @@
         "rate": 168.0,
         "areaINF": {
             "level": 0,
-            "value": 34.0
+            "value": 35.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/200g-878c-34a-72i-T-b4a36f1b.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/47e5ae0d/P247/200g-72i-878c-34a-5h-6.5w-5b-168r-34a-5h-6.5w-5b-TL",
-    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_200g-72i-878c-34a-5h-6.5w-5b-168r-34a-5h-6.5w-5b-TL.solution",
-    "lastModified": "2026-12-29T07:53:46.801112090Z"
+    "displayLink": "https://files.mors.technology/LUMINOUS_VAPOR/200g-878c-35a-70i-T-5237d901.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5005497e/P247/200g-70i-878c-35a-5h-6.5w-5b-168r-35a-5h-6.5w-5b-TL",
+    "dataPath": "JOURNAL_X/LUMINOUS_VAPOR/LUMINOUS_VAPOR_200g-70i-878c-35a-5h-6.5w-5b-168r-35a-5h-6.5w-5b-TL.solution",
+    "lastModified": "2026-12-29T08:01:58.340733502Z"
 }
