@@ -1,0 +1,36 @@
+{
+    "puzzle": "ABLATIVE_CRYSTAL",
+    "score": {
+        "cost": 270,
+        "instructions": 158,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 2618,
+        "area": 122,
+        "height": 12,
+        "width": 10.0,
+        "boundingHex": 10,
+        "looping": true,
+        "rate": 504.0,
+        "areaINF": {
+            "level": 0,
+            "value": 122.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 12.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 10.0
+        }
+    },
+    "displayLink": "https://youtu.be/zijesu_fVB8",
+    "dataLink": "https://zlbb.faendir.com/l/om/7240eb12/P068/270g-158i-2618c-122a-12h-10w-10b-504r-122a-12h-10w-10b-TL",
+    "dataPath": "JOURNAL_III/ABLATIVE_CRYSTAL/ABLATIVE_CRYSTAL_270g-158i-2618c-122a-12h-10w-10b-504r-122a-12h-10w-10b-TL.solution",
+    "lastModified": "2026-12-29T06:35:52.871795633Z"
+}
