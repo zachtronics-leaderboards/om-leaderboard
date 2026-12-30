@@ -1,0 +1,24 @@
+{
+    "puzzle": "DURABLE_STITCHING",
+    "score": {
+        "cost": 705,
+        "instructions": 45,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 267,
+        "area": 39,
+        "height": 3,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/DURABLE_STITCHING/705g-267c-39a-45i-O-e625d120.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/a60eebe7/P296/705g-45i-267c-39a-3h-O",
+    "dataPath": "JOURNAL_CVIII_IX/DURABLE_STITCHING/DURABLE_STITCHING_705g-45i-267c-39a-3h-O.solution",
+    "lastModified": "2026-12-30T04:24:17.151332236Z"
+}
