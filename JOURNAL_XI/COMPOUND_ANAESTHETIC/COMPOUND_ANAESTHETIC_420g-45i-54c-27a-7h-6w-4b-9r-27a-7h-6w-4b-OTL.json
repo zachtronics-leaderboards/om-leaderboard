@@ -1,0 +1,36 @@
+{
+    "puzzle": "COMPOUND_ANAESTHETIC",
+    "score": {
+        "cost": 420,
+        "instructions": 45,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 54,
+        "area": 27,
+        "height": 7,
+        "width": 6.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 9.0,
+        "areaINF": {
+            "level": 0,
+            "value": 27.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/COMPOUND_ANAESTHETIC/420g-54c-27a-45i-OT-32b679a3.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/54addcc4/P244/420g-45i-54c-27a-7h-6w-4b-9r-27a-7h-6w-4b-OTL",
+    "dataPath": "JOURNAL_XI/COMPOUND_ANAESTHETIC/COMPOUND_ANAESTHETIC_420g-45i-54c-27a-7h-6w-4b-9r-27a-7h-6w-4b-OTL.solution",
+    "lastModified": "2026-12-30T21:38:15.041682080Z"
+}
