@@ -1,0 +1,36 @@
+{
+    "puzzle": "SAVERIO_S_TEST",
+    "score": {
+        "cost": 60,
+        "instructions": 3,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 37,
+        "area": 8,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/SAVERIO_S_TEST/60g-37c-8a-3i-OT-c26bbbe9.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6373b6c5/P201/60g-3i-37c-8a-3h-3w-3b-6r-8a-3h-3w-3b-OTL",
+    "dataPath": "DRM_CHAPTER_1/SAVERIO_S_TEST/SAVERIO_S_TEST_60g-3i-37c-8a-3h-3w-3b-6r-8a-3h-3w-3b-OTL.solution",
+    "lastModified": "2026-12-30T20:15:25.708512555Z"
+}
