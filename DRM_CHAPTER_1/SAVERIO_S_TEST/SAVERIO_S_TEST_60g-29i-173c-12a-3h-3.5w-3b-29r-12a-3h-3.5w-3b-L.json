@@ -2,16 +2,16 @@
     "puzzle": "SAVERIO_S_TEST",
     "score": {
         "cost": 60,
-        "instructions": 31,
+        "instructions": 29,
         "overlap": false,
         "trackless": false,
-        "cycles": 183,
+        "cycles": 173,
         "area": 12,
         "height": 3,
         "width": 3.5,
         "boundingHex": 3,
         "looping": true,
-        "rate": 31.0,
+        "rate": 29.0,
         "areaINF": {
             "level": 0,
             "value": 12.0
@@ -29,7 +29,8 @@
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/SAVERIO_S_TEST/60g-183c-12a-31i-2eef56b3.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P201/60g-31i-183c-12a-3h-3.5w-3b-31r-12a-3h-3.5w-3b-L",
-    "dataPath": "DRM_CHAPTER_1/SAVERIO_S_TEST/SAVERIO_S_TEST_60g-31i-183c-12a-3h-3.5w-3b-31r-12a-3h-3.5w-3b-L.solution"
+    "displayLink": "https://files.mors.technology/SAVERIO_S_TEST/60g-173c-12a-29i-f13b5dcc.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/27db1570/P201/60g-29i-173c-12a-3h-3.5w-3b-29r-12a-3h-3.5w-3b-L",
+    "dataPath": "DRM_CHAPTER_1/SAVERIO_S_TEST/SAVERIO_S_TEST_60g-29i-173c-12a-3h-3.5w-3b-29r-12a-3h-3.5w-3b-L.solution",
+    "lastModified": "2026-12-30T17:36:07.239973503Z"
 }
