@@ -2,7 +2,7 @@
     "puzzle": "MOSAIC_TESSERA",
     "score": {
         "cost": 210,
-        "instructions": 102,
+        "instructions": 100,
         "overlap": false,
         "trackless": false,
         "cycles": 158,
@@ -29,7 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/MOSAIC_TESSERA/210g-158c-68a-102i-ba92971c.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P304/210g-102i-158c-68a-11h-9w-7b-24r-68a-11h-9w-7b-L",
-    "dataPath": "JOURNAL_CVIII_X/MOSAIC_TESSERA/MOSAIC_TESSERA_210g-102i-158c-68a-11h-9w-7b-24r-68a-11h-9w-7b-L.solution"
+    "displayLink": "https://files.mors.technology/MOSAIC_TESSERA/210g-158c-68a-100i-a670e3e1.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/beb2e164/P304/210g-100i-158c-68a-11h-9w-7b-24r-68a-11h-9w-7b-L",
+    "dataPath": "JOURNAL_CVIII_X/MOSAIC_TESSERA/MOSAIC_TESSERA_210g-100i-158c-68a-11h-9w-7b-24r-68a-11h-9w-7b-L.solution",
+    "lastModified": "2026-12-30T02:08:52.067033422Z"
 }
