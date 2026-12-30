@@ -1,0 +1,36 @@
+{
+    "puzzle": "MIST_OF_INCAPACITATION",
+    "score": {
+        "cost": 60,
+        "instructions": 28,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 165,
+        "area": 30,
+        "height": 7,
+        "width": 5.5,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 28.0,
+        "areaINF": {
+            "level": 0,
+            "value": 30.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/MIST_OF_INCAPACITATION/60g-165c-30a-28i-2bddfd15.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/353815dc/P018/60g-28i-165c-30a-7h-5.5w-4b-28r-30a-7h-5.5w-4b-L",
+    "dataPath": "CHAPTER_2/MIST_OF_INCAPACITATION/MIST_OF_INCAPACITATION_60g-28i-165c-30a-7h-5.5w-4b-28r-30a-7h-5.5w-4b-L.solution",
+    "lastModified": "2026-12-30T22:43:40.375420740Z"
+}
