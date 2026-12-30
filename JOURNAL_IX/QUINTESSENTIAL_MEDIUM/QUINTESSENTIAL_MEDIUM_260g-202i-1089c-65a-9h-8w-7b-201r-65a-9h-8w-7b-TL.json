@@ -1,0 +1,36 @@
+{
+    "puzzle": "QUINTESSENTIAL_MEDIUM",
+    "score": {
+        "cost": 260,
+        "instructions": 202,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 1089,
+        "area": 65,
+        "height": 9,
+        "width": 8.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 201.0,
+        "areaINF": {
+            "level": 0,
+            "value": 65.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/260g-1089c-65a-202i-T-ea653f0f.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/938330c9/P107/260g-202i-1089c-65a-9h-8w-7b-201r-65a-9h-8w-7b-TL",
+    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_260g-202i-1089c-65a-9h-8w-7b-201r-65a-9h-8w-7b-TL.solution",
+    "lastModified": "2026-12-30T09:00:43.106048169Z"
+}
