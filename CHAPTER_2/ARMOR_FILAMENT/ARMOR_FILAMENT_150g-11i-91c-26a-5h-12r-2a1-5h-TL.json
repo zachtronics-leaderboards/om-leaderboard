@@ -1,0 +1,30 @@
+{
+    "puzzle": "ARMOR_FILAMENT",
+    "score": {
+        "cost": 150,
+        "instructions": 11,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 91,
+        "area": 26,
+        "height": 5,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 12.0,
+        "areaINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ARMOR_FILAMENT/150g-91c-26a-11i-T-95a36e37.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/2f078c5d/P020/150g-11i-91c-26a-5h-12r-2a1-5h-TL",
+    "dataPath": "CHAPTER_2/ARMOR_FILAMENT/ARMOR_FILAMENT_150g-11i-91c-26a-5h-12r-2a1-5h-TL.solution",
+    "lastModified": "2026-12-31T15:10:12.788622919Z"
+}
