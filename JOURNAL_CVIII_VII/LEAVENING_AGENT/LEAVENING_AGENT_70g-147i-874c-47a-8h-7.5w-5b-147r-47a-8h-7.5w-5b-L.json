@@ -2,16 +2,16 @@
     "puzzle": "LEAVENING_AGENT",
     "score": {
         "cost": 70,
-        "instructions": 148,
+        "instructions": 147,
         "overlap": false,
         "trackless": false,
-        "cycles": 880,
+        "cycles": 874,
         "area": 47,
         "height": 8,
         "width": 7.5,
         "boundingHex": 5,
         "looping": true,
-        "rate": 148.0,
+        "rate": 147.0,
         "areaINF": {
             "level": 0,
             "value": 47.0
@@ -29,8 +29,8 @@
             "value": 5.0
         }
     },
-    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/70g-880c-47a-148i-8012be0e.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/a0349667/P287/70g-148i-880c-47a-8h-7.5w-5b-148r-47a-8h-7.5w-5b-L",
-    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_70g-148i-880c-47a-8h-7.5w-5b-148r-47a-8h-7.5w-5b-L.solution",
-    "lastModified": "2026-12-31T00:25:47.351016311Z"
+    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/70g-874c-47a-147i-c7a63689.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/cc02cdbc/P287/70g-147i-874c-47a-8h-7.5w-5b-147r-47a-8h-7.5w-5b-L",
+    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_70g-147i-874c-47a-8h-7.5w-5b-147r-47a-8h-7.5w-5b-L.solution",
+    "lastModified": "2026-12-31T00:29:24.161413644Z"
 }
