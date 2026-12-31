@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": true,
         "cycles": 130,
-        "area": 121,
+        "area": 120,
         "height": 15,
         "width": null,
         "boundingHex": null,
@@ -23,7 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/Armor-Filament-90g-130c-121a-8i-15h-13.5w-20r-T-3b9920.gif",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P020/90g-8i-130c-121a-15h-20r-4a2-2h1-TL",
-    "dataPath": "CHAPTER_2/ARMOR_FILAMENT/ARMOR_FILAMENT_90g-8i-130c-121a-15h-20r-4a2-2h1-TL.solution"
+    "displayLink": "https://files.mors.technology/ARMOR_FILAMENT/90g-130c-120a-8i-T-90dc5ab6.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/1ac7a6fd/P020/90g-8i-130c-120a-15h-20r-4a2-2h1-TL",
+    "dataPath": "CHAPTER_2/ARMOR_FILAMENT/ARMOR_FILAMENT_90g-8i-130c-120a-15h-20r-4a2-2h1-TL.solution",
+    "lastModified": "2026-12-31T15:07:39.623346015Z"
 }
