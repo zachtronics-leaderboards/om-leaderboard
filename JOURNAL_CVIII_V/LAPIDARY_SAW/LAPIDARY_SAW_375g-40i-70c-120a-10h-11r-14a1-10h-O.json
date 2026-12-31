@@ -1,0 +1,30 @@
+{
+    "puzzle": "LAPIDARY_SAW",
+    "score": {
+        "cost": 375,
+        "instructions": 40,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 70,
+        "area": 120,
+        "height": 10,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": 11.0,
+        "areaINF": {
+            "level": 1,
+            "value": 14.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/LAPIDARY_SAW/375g-70c-120a-40i-O-5be6dc81.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9eb3891d/P278/375g-40i-70c-120a-10h-11r-14a1-10h-O",
+    "dataPath": "JOURNAL_CVIII_V/LAPIDARY_SAW/LAPIDARY_SAW_375g-40i-70c-120a-10h-11r-14a1-10h-O.solution",
+    "lastModified": "2026-12-31T05:00:19.943375159Z"
+}
