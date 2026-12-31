@@ -1,0 +1,36 @@
+{
+    "puzzle": "INVARIANT_METAL",
+    "score": {
+        "cost": 360,
+        "instructions": 16,
+        "overlap": true,
+        "trackless": true,
+        "cycles": 126,
+        "area": 9,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 21.0,
+        "areaINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/INVARIANT_METAL/360g-126c-9a-16i-OT-cbba96b4.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/521730e3/P215/360g-16i-126c-9a-3h-3w-3b-21r-9a-3h-3w-3b-OTL",
+    "dataPath": "DRM_CHAPTER_3/INVARIANT_METAL/INVARIANT_METAL_360g-16i-126c-9a-3h-3w-3b-21r-9a-3h-3w-3b-OTL.solution",
+    "lastModified": "2026-12-31T11:51:38.123779766Z"
+}
