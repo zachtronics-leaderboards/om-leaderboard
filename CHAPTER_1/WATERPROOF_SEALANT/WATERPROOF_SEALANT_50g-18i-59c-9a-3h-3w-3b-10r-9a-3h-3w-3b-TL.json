@@ -1,0 +1,36 @@
+{
+    "puzzle": "WATERPROOF_SEALANT",
+    "score": {
+        "cost": 50,
+        "instructions": 18,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 59,
+        "area": 9,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 10.0,
+        "areaINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/WATERPROOF_SEALANT/50g-59c-9a-18i-T-39218284.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/e028eede/P011/50g-18i-59c-9a-3h-3w-3b-10r-9a-3h-3w-3b-TL",
+    "dataPath": "CHAPTER_1/WATERPROOF_SEALANT/WATERPROOF_SEALANT_50g-18i-59c-9a-3h-3w-3b-10r-9a-3h-3w-3b-TL.solution",
+    "lastModified": "2026-12-31T00:42:51.164561905Z"
+}
