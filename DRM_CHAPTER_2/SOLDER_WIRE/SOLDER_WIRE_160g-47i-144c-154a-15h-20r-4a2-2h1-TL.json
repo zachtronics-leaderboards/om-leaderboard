@@ -1,0 +1,30 @@
+{
+    "puzzle": "SOLDER_WIRE",
+    "score": {
+        "cost": 160,
+        "instructions": 47,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 144,
+        "area": 154,
+        "height": 15,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 20.0,
+        "areaINF": {
+            "level": 2,
+            "value": 4.0
+        },
+        "heightINF": {
+            "level": 1,
+            "value": 2.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/SOLDER_WIRE/160g-144c-154a-47i-T-1d6a20e7.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9ecfb774/P209/160g-47i-144c-154a-15h-20r-4a2-2h1-TL",
+    "dataPath": "DRM_CHAPTER_2/SOLDER_WIRE/SOLDER_WIRE_160g-47i-144c-154a-15h-20r-4a2-2h1-TL.solution",
+    "lastModified": "2027-01-01T15:42:13.129379369Z"
+}
