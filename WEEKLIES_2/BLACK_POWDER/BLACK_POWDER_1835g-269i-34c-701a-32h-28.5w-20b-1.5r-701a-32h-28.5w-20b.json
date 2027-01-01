@@ -1,0 +1,36 @@
+{
+    "puzzle": "BLACK_POWDER",
+    "score": {
+        "cost": 1835,
+        "instructions": 269,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 34,
+        "area": 701,
+        "height": 32,
+        "width": 28.5,
+        "boundingHex": 20,
+        "looping": false,
+        "rate": 1.5,
+        "areaINF": {
+            "level": 0,
+            "value": 701.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 32.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 28.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 20.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/BLACK_POWDER/1835g-34c-701a-269i-6c2be692.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6c5a0e26/w3088257476/1835g-269i-34c-701a-32h-28.5w-20b-1.5r-701a-32h-28.5w-20b",
+    "dataPath": "WEEKLIES_2/BLACK_POWDER/BLACK_POWDER_1835g-269i-34c-701a-32h-28.5w-20b-1.5r-701a-32h-28.5w-20b.solution",
+    "lastModified": "2027-01-01T19:31:40.705282908Z"
+}
