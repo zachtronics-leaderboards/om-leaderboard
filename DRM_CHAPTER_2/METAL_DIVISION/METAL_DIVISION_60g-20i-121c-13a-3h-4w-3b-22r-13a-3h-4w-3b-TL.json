@@ -2,19 +2,19 @@
     "puzzle": "METAL_DIVISION",
     "score": {
         "cost": 60,
-        "instructions": 21,
+        "instructions": 20,
         "overlap": false,
         "trackless": true,
         "cycles": 121,
-        "area": 11,
+        "area": 13,
         "height": 3,
-        "width": 3.5,
+        "width": 4.0,
         "boundingHex": 3,
         "looping": true,
         "rate": 22.0,
         "areaINF": {
             "level": 0,
-            "value": 11.0
+            "value": 13.0
         },
         "heightINF": {
             "level": 0,
@@ -22,15 +22,15 @@
         },
         "widthINF": {
             "level": 0,
-            "value": 3.5
+            "value": 4.0
         },
         "boundingHexINF": {
             "level": 0,
             "value": 3.0
         }
     },
-    "displayLink": "https://files.mors.technology/METAL_DIVISION/60g-121c-11a-21i-T-68f01a1f.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/fc283e0b/P208/60g-21i-121c-11a-3h-3.5w-3b-22r-11a-3h-3.5w-3b-TL",
-    "dataPath": "DRM_CHAPTER_2/METAL_DIVISION/METAL_DIVISION_60g-21i-121c-11a-3h-3.5w-3b-22r-11a-3h-3.5w-3b-TL.solution",
-    "lastModified": "2027-01-01T14:27:11.752530214Z"
+    "displayLink": "https://files.mors.technology/METAL_DIVISION/60g-121c-13a-20i-T-b874b19a.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/66746436/P208/60g-20i-121c-13a-3h-4w-3b-22r-13a-3h-4w-3b-TL",
+    "dataPath": "DRM_CHAPTER_2/METAL_DIVISION/METAL_DIVISION_60g-20i-121c-13a-3h-4w-3b-22r-13a-3h-4w-3b-TL.solution",
+    "lastModified": "2027-01-01T14:29:43.301102053Z"
 }
