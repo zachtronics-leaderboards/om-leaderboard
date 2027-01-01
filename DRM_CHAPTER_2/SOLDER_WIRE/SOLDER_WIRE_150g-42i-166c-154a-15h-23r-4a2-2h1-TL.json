@@ -2,7 +2,7 @@
     "puzzle": "SOLDER_WIRE",
     "score": {
         "cost": 150,
-        "instructions": 44,
+        "instructions": 42,
         "overlap": false,
         "trackless": true,
         "cycles": 166,
@@ -23,8 +23,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/SOLDER_WIRE/150g-166c-154a-44i-T-e99192e7.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/12ac0b15/P209/150g-44i-166c-154a-15h-23r-4a2-2h1-TL",
-    "dataPath": "DRM_CHAPTER_2/SOLDER_WIRE/SOLDER_WIRE_150g-44i-166c-154a-15h-23r-4a2-2h1-TL.solution",
-    "lastModified": "2027-01-01T17:20:45.622688971Z"
+    "displayLink": "https://files.mors.technology/SOLDER_WIRE/150g-166c-154a-42i-T-01afdc82.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/7a675774/P209/150g-42i-166c-154a-15h-23r-4a2-2h1-TL",
+    "dataPath": "DRM_CHAPTER_2/SOLDER_WIRE/SOLDER_WIRE_150g-42i-166c-154a-15h-23r-4a2-2h1-TL.solution",
+    "lastModified": "2027-01-01T17:23:38.518278679Z"
 }
