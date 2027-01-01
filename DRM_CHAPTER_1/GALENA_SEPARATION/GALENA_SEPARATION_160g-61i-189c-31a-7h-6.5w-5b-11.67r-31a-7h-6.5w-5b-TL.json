@@ -1,0 +1,36 @@
+{
+    "puzzle": "GALENA_SEPARATION",
+    "score": {
+        "cost": 160,
+        "instructions": 61,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 189,
+        "area": 31,
+        "height": 7,
+        "width": 6.5,
+        "boundingHex": 5,
+        "looping": true,
+        "rate": 11.67,
+        "areaINF": {
+            "level": 0,
+            "value": 31.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 7.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 6.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 5.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/GALENA_SEPARATION/160g-189c-31a-61i-T-d9359820.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f084abfe/P207/160g-61i-189c-31a-7h-6.5w-5b-11.67r-31a-7h-6.5w-5b-TL",
+    "dataPath": "DRM_CHAPTER_1/GALENA_SEPARATION/GALENA_SEPARATION_160g-61i-189c-31a-7h-6.5w-5b-11.67r-31a-7h-6.5w-5b-TL.solution",
+    "lastModified": "2027-01-01T06:27:32.841758325Z"
+}
