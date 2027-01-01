@@ -1,0 +1,36 @@
+{
+    "puzzle": "METAL_DIVISION",
+    "score": {
+        "cost": 60,
+        "instructions": 19,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 121,
+        "area": 11,
+        "height": 4,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 22.0,
+        "areaINF": {
+            "level": 0,
+            "value": 11.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/METAL_DIVISION/60g-121c-11a-19i-T-a083f6fa.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/5fabc667/P208/60g-19i-121c-11a-4h-3w-3b-22r-11a-4h-3w-3b-TL",
+    "dataPath": "DRM_CHAPTER_2/METAL_DIVISION/METAL_DIVISION_60g-19i-121c-11a-4h-3w-3b-22r-11a-4h-3w-3b-TL.solution",
+    "lastModified": "2027-01-01T14:25:33.827327774Z"
+}
