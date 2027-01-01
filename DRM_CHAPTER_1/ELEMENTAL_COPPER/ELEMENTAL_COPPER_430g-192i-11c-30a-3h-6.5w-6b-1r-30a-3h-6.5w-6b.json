@@ -1,7 +1,7 @@
 {
     "puzzle": "ELEMENTAL_COPPER",
     "score": {
-        "cost": 460,
+        "cost": 430,
         "instructions": 192,
         "overlap": false,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/ELEMENTAL_COPPER/460g-11c-30a-192i-c6091bd4.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/7482050d/P202/460g-192i-11c-30a-3h-6.5w-6b-1r-30a-3h-6.5w-6b",
-    "dataPath": "DRM_CHAPTER_1/ELEMENTAL_COPPER/ELEMENTAL_COPPER_460g-192i-11c-30a-3h-6.5w-6b-1r-30a-3h-6.5w-6b.solution",
-    "lastModified": "2027-01-01T01:50:36.939004828Z"
+    "displayLink": "https://files.mors.technology/ELEMENTAL_COPPER/430g-11c-30a-192i-dbe7ca51.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/f0d2f2f6/P202/430g-192i-11c-30a-3h-6.5w-6b-1r-30a-3h-6.5w-6b",
+    "dataPath": "DRM_CHAPTER_1/ELEMENTAL_COPPER/ELEMENTAL_COPPER_430g-192i-11c-30a-3h-6.5w-6b-1r-30a-3h-6.5w-6b.solution",
+    "lastModified": "2027-01-01T01:55:31.056891731Z"
 }
