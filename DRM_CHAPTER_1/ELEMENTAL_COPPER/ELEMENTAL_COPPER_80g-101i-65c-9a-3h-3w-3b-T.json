@@ -1,0 +1,24 @@
+{
+    "puzzle": "ELEMENTAL_COPPER",
+    "score": {
+        "cost": 80,
+        "instructions": 101,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 65,
+        "area": 9,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/ELEMENTAL_COPPER/80g-65c-9a-101i-T-cffe3cb2.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/8597754e/P202/80g-101i-65c-9a-3h-3w-3b-T",
+    "dataPath": "DRM_CHAPTER_1/ELEMENTAL_COPPER/ELEMENTAL_COPPER_80g-101i-65c-9a-3h-3w-3b-T.solution",
+    "lastModified": "2027-01-01T11:26:30.630055422Z"
+}
