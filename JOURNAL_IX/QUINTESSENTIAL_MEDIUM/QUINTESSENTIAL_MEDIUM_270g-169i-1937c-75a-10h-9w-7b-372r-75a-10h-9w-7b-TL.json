@@ -1,0 +1,36 @@
+{
+    "puzzle": "QUINTESSENTIAL_MEDIUM",
+    "score": {
+        "cost": 270,
+        "instructions": 169,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 1937,
+        "area": 75,
+        "height": 10,
+        "width": 9.0,
+        "boundingHex": 7,
+        "looping": true,
+        "rate": 372.0,
+        "areaINF": {
+            "level": 0,
+            "value": 75.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 7.0
+        }
+    },
+    "displayLink": "https://youtu.be/XFhr2DkFn34",
+    "dataLink": "https://zlbb.faendir.com/l/om/ce3aaeed/P107/270g-169i-1937c-75a-10h-9w-7b-372r-75a-10h-9w-7b-TL",
+    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_270g-169i-1937c-75a-10h-9w-7b-372r-75a-10h-9w-7b-TL.solution",
+    "lastModified": "2027-01-01T03:42:20.126491957Z"
+}
