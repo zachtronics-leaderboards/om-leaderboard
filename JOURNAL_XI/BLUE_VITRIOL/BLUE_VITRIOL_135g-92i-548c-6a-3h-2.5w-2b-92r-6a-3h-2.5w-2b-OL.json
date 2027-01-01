@@ -1,0 +1,36 @@
+{
+    "puzzle": "BLUE_VITRIOL",
+    "score": {
+        "cost": 135,
+        "instructions": 92,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 548,
+        "area": 6,
+        "height": 3,
+        "width": 2.5,
+        "boundingHex": 2,
+        "looping": true,
+        "rate": 92.0,
+        "areaINF": {
+            "level": 0,
+            "value": 6.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 2.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 2.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/BLUE_VITRIOL/135g-548c-6a-92i-O-94415cf3.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/669e829d/P241/135g-92i-548c-6a-3h-2.5w-2b-92r-6a-3h-2.5w-2b-OL",
+    "dataPath": "JOURNAL_XI/BLUE_VITRIOL/BLUE_VITRIOL_135g-92i-548c-6a-3h-2.5w-2b-92r-6a-3h-2.5w-2b-OL.solution",
+    "lastModified": "2027-01-01T13:56:35.365104369Z"
+}
