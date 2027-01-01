@@ -1,12 +1,12 @@
 {
     "puzzle": "LEAVENING_AGENT",
     "score": {
-        "cost": 545,
+        "cost": 540,
         "instructions": 131,
         "overlap": false,
         "trackless": false,
         "cycles": 58,
-        "area": 58,
+        "area": 56,
         "height": 9,
         "width": 8.5,
         "boundingHex": 6,
@@ -14,7 +14,7 @@
         "rate": 8.0,
         "areaINF": {
             "level": 0,
-            "value": 58.0
+            "value": 56.0
         },
         "heightINF": {
             "level": 0,
@@ -29,8 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/545g-58c-58a-131i-1373b732.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/4a31b8d7/P287/545g-131i-58c-58a-9h-8.5w-6b-8r-58a-9h-8.5w-6b-L",
-    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_545g-131i-58c-58a-9h-8.5w-6b-8r-58a-9h-8.5w-6b-L.solution",
-    "lastModified": "2027-01-01T04:17:01.778201996Z"
+    "displayLink": "https://files.mors.technology/LEAVENING_AGENT/540g-58c-56a-131i-87266235.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/ae26d5f9/P287/540g-131i-58c-56a-9h-8.5w-6b-8r-56a-9h-8.5w-6b-L",
+    "dataPath": "JOURNAL_CVIII_VII/LEAVENING_AGENT/LEAVENING_AGENT_540g-131i-58c-56a-9h-8.5w-6b-8r-56a-9h-8.5w-6b-L.solution",
+    "lastModified": "2027-01-01T04:29:29.808163040Z"
 }
