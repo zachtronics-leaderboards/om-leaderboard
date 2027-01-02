@@ -6,7 +6,7 @@
         "overlap": false,
         "trackless": false,
         "cycles": 50,
-        "area": 73,
+        "area": 72,
         "height": 10,
         "width": 9.0,
         "boundingHex": 7,
@@ -14,7 +14,7 @@
         "rate": 6.0,
         "areaINF": {
             "level": 0,
-            "value": 73.0
+            "value": 72.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/LIGHTHOUSE_MIRROR/735g-50c-73a-170i-0b3a615e.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/P258/735g-170i-50c-73a-10h-9w-7b-6r-73a-10h-9w-7b-L",
-    "dataPath": "JOURNAL_CVIII_I/LIGHTHOUSE_MIRROR/LIGHTHOUSE_MIRROR_735g-170i-50c-73a-10h-9w-7b-6r-73a-10h-9w-7b-L.solution"
+    "displayLink": "https://files.mors.technology/LIGHTHOUSE_MIRROR/735g-50c-72a-170i-23e52a69.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/6c523d70/P258/735g-170i-50c-72a-10h-9w-7b-6r-72a-10h-9w-7b-L",
+    "dataPath": "JOURNAL_CVIII_I/LIGHTHOUSE_MIRROR/LIGHTHOUSE_MIRROR_735g-170i-50c-72a-10h-9w-7b-6r-72a-10h-9w-7b-L.solution",
+    "lastModified": "2027-01-02T09:41:11.801823433Z"
 }
