@@ -1,0 +1,36 @@
+{
+    "puzzle": "AMELIA_S_CATALYST",
+    "score": {
+        "cost": 410,
+        "instructions": 80,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 63,
+        "area": 100,
+        "height": 13,
+        "width": 11.5,
+        "boundingHex": 8,
+        "looping": true,
+        "rate": 8.0,
+        "areaINF": {
+            "level": 0,
+            "value": 100.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 11.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 8.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/Z5J5mfFg/885-Amelia-s-Catalyst-B-TC-410G-63C-100A-80I-23P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/4bae6e1b/w3728200264/410g-80i-63c-100a-13h-11.5w-8b-8r-100a-13h-11.5w-8b-TL",
+    "dataPath": "TOURNAMENT_2026/AMELIA_S_CATALYST/AMELIA_S_CATALYST_410g-80i-63c-100a-13h-11.5w-8b-8r-100a-13h-11.5w-8b-TL.solution",
+    "lastModified": "2027-01-02T01:00:13.234337167Z"
+}
