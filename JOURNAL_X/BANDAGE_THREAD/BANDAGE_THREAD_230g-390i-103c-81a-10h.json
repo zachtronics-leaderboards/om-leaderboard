@@ -1,0 +1,24 @@
+{
+    "puzzle": "BANDAGE_THREAD",
+    "score": {
+        "cost": 230,
+        "instructions": 390,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 103,
+        "area": 81,
+        "height": 10,
+        "width": null,
+        "boundingHex": null,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/3xfsS0Ls/654-Bandage-Thread-B-S-6T-230G-103C-81A-390I-18P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/a46d913f/P248/230g-390i-103c-81a-10h",
+    "dataPath": "JOURNAL_X/BANDAGE_THREAD/BANDAGE_THREAD_230g-390i-103c-81a-10h.solution",
+    "lastModified": "2027-01-02T00:57:27.970972919Z"
+}
