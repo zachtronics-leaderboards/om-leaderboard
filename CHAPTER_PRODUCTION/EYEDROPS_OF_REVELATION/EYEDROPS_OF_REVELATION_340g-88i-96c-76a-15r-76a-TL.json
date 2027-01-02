@@ -1,0 +1,27 @@
+{
+    "puzzle": "EYEDROPS_OF_REVELATION",
+    "score": {
+        "cost": 340,
+        "instructions": 88,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 96,
+        "area": 76,
+        "height": null,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 15.0,
+        "areaINF": {
+            "level": 0,
+            "value": 76.0
+        },
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/VvZKDZgL/608-Eyedrops-of-Revelation-B-TC-340G-96C-88I-19P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/a64c2dad/P081/340g-88i-96c-76a-15r-76a-TL",
+    "dataPath": "CHAPTER_PRODUCTION/EYEDROPS_OF_REVELATION/EYEDROPS_OF_REVELATION_340g-88i-96c-76a-15r-76a-TL.solution",
+    "lastModified": "2027-01-02T00:56:24.118066017Z"
+}
