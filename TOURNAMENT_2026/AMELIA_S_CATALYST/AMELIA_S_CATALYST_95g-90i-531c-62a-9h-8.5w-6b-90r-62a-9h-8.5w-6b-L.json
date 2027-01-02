@@ -2,19 +2,19 @@
     "puzzle": "AMELIA_S_CATALYST",
     "score": {
         "cost": 95,
-        "instructions": 94,
+        "instructions": 90,
         "overlap": false,
         "trackless": false,
-        "cycles": 555,
-        "area": 63,
+        "cycles": 531,
+        "area": 62,
         "height": 9,
         "width": 8.5,
         "boundingHex": 6,
         "looping": true,
-        "rate": 94.0,
+        "rate": 90.0,
         "areaINF": {
             "level": 0,
-            "value": 63.0
+            "value": 62.0
         },
         "heightINF": {
             "level": 0,
@@ -29,7 +29,8 @@
             "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/AMELIA_S_CATALYST/95g-555c-63a-94i-66887fa3.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/5565748b/w3728200264/95g-94i-555c-63a-9h-8.5w-6b-94r-63a-9h-8.5w-6b-L",
-    "dataPath": "TOURNAMENT_2026/AMELIA_S_CATALYST/AMELIA_S_CATALYST_95g-94i-555c-63a-9h-8.5w-6b-94r-63a-9h-8.5w-6b-L.solution"
+    "displayLink": "https://i.postimg.cc/nLPFvnbf/885-Amelia-s-Catalyst-B-GC-95G-531C-62A-90I-9P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/2c614532/w3728200264/95g-90i-531c-62a-9h-8.5w-6b-90r-62a-9h-8.5w-6b-L",
+    "dataPath": "TOURNAMENT_2026/AMELIA_S_CATALYST/AMELIA_S_CATALYST_95g-90i-531c-62a-9h-8.5w-6b-90r-62a-9h-8.5w-6b-L.solution",
+    "lastModified": "2027-01-02T00:59:11.641631352Z"
 }
