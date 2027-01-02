@@ -1,0 +1,24 @@
+{
+    "puzzle": "NIGHTMARE_FUEL",
+    "score": {
+        "cost": 365,
+        "instructions": 1036,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1021,
+        "area": 13,
+        "height": 4,
+        "width": 4.0,
+        "boundingHex": 3,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://i.postimg.cc/nLvV7c93/OVERLAP-837-Nightmare-Fuel-B-AC-6T-365G-1021o-13A-1036I-31P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/c4b371a3/w2829050875/365g-1036i-1021c-13a-4h-4w-3b-O",
+    "dataPath": "WEEKLIES_1/NIGHTMARE_FUEL/NIGHTMARE_FUEL_365g-1036i-1021c-13a-4h-4w-3b-O.solution",
+    "lastModified": "2027-01-02T01:08:12.481030213Z"
+}
