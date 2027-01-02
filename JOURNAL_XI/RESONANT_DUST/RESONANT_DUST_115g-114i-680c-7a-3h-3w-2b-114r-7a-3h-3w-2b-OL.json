@@ -1,7 +1,7 @@
 {
     "puzzle": "RESONANT_DUST",
     "score": {
-        "cost": 135,
+        "cost": 115,
         "instructions": 114,
         "overlap": true,
         "trackless": false,
@@ -29,8 +29,8 @@
             "value": 2.0
         }
     },
-    "displayLink": "https://files.mors.technology/RESONANT_DUST/135g-680c-7a-114i-O-7e6c88a1.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/37bb5ccb/P243/135g-114i-680c-7a-3h-3w-2b-114r-7a-3h-3w-2b-OL",
-    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_135g-114i-680c-7a-3h-3w-2b-114r-7a-3h-3w-2b-OL.solution",
-    "lastModified": "2027-01-02T11:37:07.146431711Z"
+    "displayLink": "https://files.mors.technology/RESONANT_DUST/115g-680c-7a-114i-O-2fdebf17.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b6dcf2f5/P243/115g-114i-680c-7a-3h-3w-2b-114r-7a-3h-3w-2b-OL",
+    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_115g-114i-680c-7a-3h-3w-2b-114r-7a-3h-3w-2b-OL.solution",
+    "lastModified": "2027-01-02T11:59:18.649928980Z"
 }
