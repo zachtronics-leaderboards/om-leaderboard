@@ -1,0 +1,36 @@
+{
+    "puzzle": "RESONANT_DUST",
+    "score": {
+        "cost": 200,
+        "instructions": 94,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 563,
+        "area": 8,
+        "height": 3,
+        "width": 3.0,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 94.0,
+        "areaINF": {
+            "level": 0,
+            "value": 8.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/7YxV24xJ/OVERLAP-658-Resonant-Dust-B-AC-200G-563o-8A-94I-13P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/2d53bf4f/P243/200g-94i-563c-8a-3h-3w-3b-94r-8a-3h-3w-3b-OL",
+    "dataPath": "JOURNAL_XI/RESONANT_DUST/RESONANT_DUST_200g-94i-563c-8a-3h-3w-3b-94r-8a-3h-3w-3b-OL.solution",
+    "lastModified": "2027-01-02T01:04:56.523055587Z"
+}
