@@ -1,0 +1,24 @@
+{
+    "puzzle": "AMELIA_S_CATALYST",
+    "score": {
+        "cost": 100,
+        "instructions": 2218,
+        "overlap": false,
+        "trackless": true,
+        "cycles": 1822,
+        "area": 90,
+        "height": 11,
+        "width": 10.0,
+        "boundingHex": 7,
+        "looping": false,
+        "rate": null,
+        "areaINF": null,
+        "heightINF": null,
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://od.lk/s/MV8zNjcyMzY2MjhfNWd0SjI/885_Amelia%27s%20Catalyst_B_TG_100G_1822C_90A_2239I_8P.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/819e9584/w3728200264/100g-2218i-1822c-90a-11h-10w-7b-T",
+    "dataPath": "TOURNAMENT_2026/AMELIA_S_CATALYST/AMELIA_S_CATALYST_100g-2218i-1822c-90a-11h-10w-7b-T.solution",
+    "lastModified": "2027-01-02T01:01:21.285585530Z"
+}
