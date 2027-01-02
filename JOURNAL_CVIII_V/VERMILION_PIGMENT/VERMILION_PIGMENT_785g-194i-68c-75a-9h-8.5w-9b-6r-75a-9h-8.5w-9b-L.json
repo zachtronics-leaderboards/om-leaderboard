@@ -1,0 +1,36 @@
+{
+    "puzzle": "VERMILION_PIGMENT",
+    "score": {
+        "cost": 785,
+        "instructions": 194,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 68,
+        "area": 75,
+        "height": 9,
+        "width": 8.5,
+        "boundingHex": 9,
+        "looping": true,
+        "rate": 6.0,
+        "areaINF": {
+            "level": 0,
+            "value": 75.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 9.0
+        }
+    },
+    "displayLink": "https://files.mors.technology/VERMILION_PIGMENT/785g-68c-75a-194i-56b78e09.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/b1758b4f/P276/785g-194i-68c-75a-9h-8.5w-9b-6r-75a-9h-8.5w-9b-L",
+    "dataPath": "JOURNAL_CVIII_V/VERMILION_PIGMENT/VERMILION_PIGMENT_785g-194i-68c-75a-9h-8.5w-9b-6r-75a-9h-8.5w-9b-L.solution",
+    "lastModified": "2027-01-02T10:07:19.310222677Z"
+}
