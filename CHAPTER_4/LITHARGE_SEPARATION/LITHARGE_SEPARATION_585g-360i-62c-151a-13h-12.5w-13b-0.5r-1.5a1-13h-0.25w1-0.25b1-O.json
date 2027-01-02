@@ -1,0 +1,36 @@
+{
+    "puzzle": "LITHARGE_SEPARATION",
+    "score": {
+        "cost": 585,
+        "instructions": 360,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 62,
+        "area": 151,
+        "height": 13,
+        "width": 12.5,
+        "boundingHex": 13,
+        "looping": false,
+        "rate": 0.5,
+        "areaINF": {
+            "level": 1,
+            "value": 1.5
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 13.0
+        },
+        "widthINF": {
+            "level": 1,
+            "value": 0.25
+        },
+        "boundingHexINF": {
+            "level": 1,
+            "value": 0.25
+        }
+    },
+    "displayLink": "https://i.postimg.cc/1XRM1J4h/OVERLAP-401-Litharge-Separation-B-RX-1-5A-E-585G-62o-151A-360I-45P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/bd080f62/P031b/585g-360i-62c-151a-13h-12.5w-13b-0.5r-1.5a1-13h-0.25w1-0.25b1-O",
+    "dataPath": "CHAPTER_4/LITHARGE_SEPARATION/LITHARGE_SEPARATION_585g-360i-62c-151a-13h-12.5w-13b-0.5r-1.5a1-13h-0.25w1-0.25b1-O.solution",
+    "lastModified": "2027-01-02T01:02:28.972042493Z"
+}
