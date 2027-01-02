@@ -1,17 +1,17 @@
 {
     "puzzle": "QUINTESSENTIAL_MEDIUM",
     "score": {
-        "cost": 280,
+        "cost": 270,
         "instructions": 180,
         "overlap": false,
         "trackless": true,
-        "cycles": 384,
+        "cycles": 375,
         "area": 54,
         "height": 7,
         "width": 8.0,
         "boundingHex": 7,
         "looping": true,
-        "rate": 61.0,
+        "rate": 60.0,
         "areaINF": {
             "level": 0,
             "value": 54.0
@@ -29,8 +29,8 @@
             "value": 7.0
         }
     },
-    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/280g-384c-54a-180i-T-f939fcad.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/686fa716/P107/280g-180i-384c-54a-7h-8w-7b-61r-54a-7h-8w-7b-TL",
-    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_280g-180i-384c-54a-7h-8w-7b-61r-54a-7h-8w-7b-TL.solution",
-    "lastModified": "2026-12-30T06:27:46.086478865Z"
+    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/270g-375c-54a-180i-T-b6a0d2d0.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/9dd3923b/P107/270g-180i-375c-54a-7h-8w-7b-60r-54a-7h-8w-7b-TL",
+    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_270g-180i-375c-54a-7h-8w-7b-60r-54a-7h-8w-7b-TL.solution",
+    "lastModified": "2027-01-02T07:19:56.664574316Z"
 }
