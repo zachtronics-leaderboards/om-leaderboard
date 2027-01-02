@@ -1,0 +1,36 @@
+{
+    "puzzle": "UNIVERSAL_SOLVENT",
+    "score": {
+        "cost": 235,
+        "instructions": 609,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 166,
+        "area": 56,
+        "height": 9,
+        "width": 8.5,
+        "boundingHex": 6,
+        "looping": true,
+        "rate": 28.0,
+        "areaINF": {
+            "level": 0,
+            "value": 56.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 9.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 8.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 6.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/qRsC46Vq/506-Universal-Solvent-B-S-6T-235G-166C-56A-609I-16P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/b618a252/P043/235g-609i-166c-56a-9h-8.5w-6b-28r-56a-9h-8.5w-6b-L",
+    "dataPath": "CHAPTER_5/UNIVERSAL_SOLVENT/UNIVERSAL_SOLVENT_235g-609i-166c-56a-9h-8.5w-6b-28r-56a-9h-8.5w-6b-L.solution",
+    "lastModified": "2027-01-02T08:01:52.881735028Z"
+}
