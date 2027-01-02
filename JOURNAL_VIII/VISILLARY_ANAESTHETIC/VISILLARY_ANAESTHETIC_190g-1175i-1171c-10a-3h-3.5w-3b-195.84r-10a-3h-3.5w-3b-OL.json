@@ -1,0 +1,36 @@
+{
+    "puzzle": "VISILLARY_ANAESTHETIC",
+    "score": {
+        "cost": 190,
+        "instructions": 1175,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 1171,
+        "area": 10,
+        "height": 3,
+        "width": 3.5,
+        "boundingHex": 3,
+        "looping": true,
+        "rate": 195.84,
+        "areaINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 3.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 3.5
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 3.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/3R8b3KbC/OVERLAP-783-Visillary-Anaesthetic-B-A-6T-190G-1171o-10A-1175I-18P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/693953a9/P102/190g-1175i-1171c-10a-3h-3.5w-3b-195.84r-10a-3h-3.5w-3b-OL",
+    "dataPath": "JOURNAL_VIII/VISILLARY_ANAESTHETIC/VISILLARY_ANAESTHETIC_190g-1175i-1171c-10a-3h-3.5w-3b-195.84r-10a-3h-3.5w-3b-OL.solution",
+    "lastModified": "2027-01-02T01:07:36.912010132Z"
+}
