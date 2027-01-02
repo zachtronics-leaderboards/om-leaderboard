@@ -1,0 +1,30 @@
+{
+    "puzzle": "REFINED_BRONZE",
+    "score": {
+        "cost": 295,
+        "instructions": 75,
+        "overlap": false,
+        "trackless": false,
+        "cycles": 181,
+        "area": 122,
+        "height": 10,
+        "width": null,
+        "boundingHex": null,
+        "looping": true,
+        "rate": 26.0,
+        "areaINF": {
+            "level": 1,
+            "value": 6.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 10.0
+        },
+        "widthINF": null,
+        "boundingHexINF": null
+    },
+    "displayLink": "https://files.mors.technology/REFINED_BRONZE/295g-181c-122a-75i-5afa6c13.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/732750df/P067/295g-75i-181c-122a-10h-26r-6a1-10h-L",
+    "dataPath": "JOURNAL_III/REFINED_BRONZE/REFINED_BRONZE_295g-75i-181c-122a-10h-26r-6a1-10h-L.solution",
+    "lastModified": "2027-01-02T03:20:45.264807247Z"
+}
