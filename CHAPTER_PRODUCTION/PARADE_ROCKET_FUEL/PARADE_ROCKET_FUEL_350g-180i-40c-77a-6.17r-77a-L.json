@@ -2,7 +2,7 @@
     "puzzle": "PARADE_ROCKET_FUEL",
     "score": {
         "cost": 350,
-        "instructions": 182,
+        "instructions": 180,
         "overlap": false,
         "trackless": false,
         "cycles": 40,
@@ -20,9 +20,8 @@
         "widthINF": null,
         "boundingHexINF": null
     },
-    "displayLink": "https://files.mors.technology/PARADE_ROCKET_FUEL/350g-40c-77a-182i-ca8cf0e7.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/c8bcc4f9/P082/350g-182i-40c-77a-6.17r-77a-L",
-    "dataPath": "CHAPTER_PRODUCTION/PARADE_ROCKET_FUEL/PARADE_ROCKET_FUEL_350g-182i-40c-77a-6.17r-77a-L.solution",
-    "lastModified": "2026-12-29T08:25:45.236597420Z",
-    "comment": "Submit on behalf of others"
+    "displayLink": "https://i.postimg.cc/mhxqMn6s/609-Parade-Rocket-Fuel-B-CC-6T-R6-17-350G-40C-180I-20P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/483ad91f/P082/350g-180i-40c-77a-6.17r-77a-L",
+    "dataPath": "CHAPTER_PRODUCTION/PARADE_ROCKET_FUEL/PARADE_ROCKET_FUEL_350g-180i-40c-77a-6.17r-77a-L.solution",
+    "lastModified": "2027-01-02T08:02:24.156570536Z"
 }
