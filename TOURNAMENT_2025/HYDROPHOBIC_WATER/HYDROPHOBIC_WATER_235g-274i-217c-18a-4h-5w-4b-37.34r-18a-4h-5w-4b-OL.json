@@ -1,0 +1,36 @@
+{
+    "puzzle": "HYDROPHOBIC_WATER",
+    "score": {
+        "cost": 235,
+        "instructions": 274,
+        "overlap": true,
+        "trackless": false,
+        "cycles": 217,
+        "area": 18,
+        "height": 4,
+        "width": 5.0,
+        "boundingHex": 4,
+        "looping": true,
+        "rate": 37.34,
+        "areaINF": {
+            "level": 0,
+            "value": 18.0
+        },
+        "heightINF": {
+            "level": 0,
+            "value": 4.0
+        },
+        "widthINF": {
+            "level": 0,
+            "value": 5.0
+        },
+        "boundingHexINF": {
+            "level": 0,
+            "value": 4.0
+        }
+    },
+    "displayLink": "https://i.postimg.cc/QCcYtPsM/OVERLAP-861-Hydrophobic-Water-B-ACX-6T-235G-217o-18A-274I-17P.gif",
+    "dataLink": "https://zlbb.faendir.com/l/om/01c889ba/w3446275126/235g-274i-217c-18a-4h-5w-4b-37.34r-18a-4h-5w-4b-OL",
+    "dataPath": "TOURNAMENT_2025/HYDROPHOBIC_WATER/HYDROPHOBIC_WATER_235g-274i-217c-18a-4h-5w-4b-37.34r-18a-4h-5w-4b-OL.solution",
+    "lastModified": "2027-01-02T01:08:42.376665330Z"
+}
