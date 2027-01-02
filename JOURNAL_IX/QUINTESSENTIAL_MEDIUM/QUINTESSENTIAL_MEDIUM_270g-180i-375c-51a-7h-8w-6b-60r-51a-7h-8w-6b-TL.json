@@ -6,15 +6,15 @@
         "overlap": false,
         "trackless": true,
         "cycles": 375,
-        "area": 54,
+        "area": 51,
         "height": 7,
         "width": 8.0,
-        "boundingHex": 7,
+        "boundingHex": 6,
         "looping": true,
         "rate": 60.0,
         "areaINF": {
             "level": 0,
-            "value": 54.0
+            "value": 51.0
         },
         "heightINF": {
             "level": 0,
@@ -26,11 +26,11 @@
         },
         "boundingHexINF": {
             "level": 0,
-            "value": 7.0
+            "value": 6.0
         }
     },
-    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/270g-375c-54a-180i-T-b6a0d2d0.mp4",
-    "dataLink": "https://zlbb.faendir.com/l/om/9dd3923b/P107/270g-180i-375c-54a-7h-8w-7b-60r-54a-7h-8w-7b-TL",
-    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_270g-180i-375c-54a-7h-8w-7b-60r-54a-7h-8w-7b-TL.solution",
-    "lastModified": "2027-01-02T07:19:56.664574316Z"
+    "displayLink": "https://files.mors.technology/QUINTESSENTIAL_MEDIUM/270g-375c-51a-180i-T-38c229a5.mp4",
+    "dataLink": "https://zlbb.faendir.com/l/om/62423af8/P107/270g-180i-375c-51a-7h-8w-6b-60r-51a-7h-8w-6b-TL",
+    "dataPath": "JOURNAL_IX/QUINTESSENTIAL_MEDIUM/QUINTESSENTIAL_MEDIUM_270g-180i-375c-51a-7h-8w-6b-60r-51a-7h-8w-6b-TL.solution",
+    "lastModified": "2027-01-02T08:07:24.784362699Z"
 }
